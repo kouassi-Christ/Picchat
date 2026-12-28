@@ -1,0 +1,15 @@
+{
+  "name": "Picchat build",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "hostRequirements": {
+    "cpus": 8,
+    "memory": "32gb",
+    "storage": "32gb"
+  },
+  "postCreateCommand": "chmod +x .github/scripts/codespace-build.sh && bash .github/scripts/codespace-build.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": []
+    }
+  }
+}
