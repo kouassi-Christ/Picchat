@@ -176,6 +176,7 @@ private fun CompactLayout(
           horizontalAlignment = Alignment.CenterHorizontally
         ) {
           TermsAndPrivacy(onEvent)
+          CreatorCredit()
 
           Spacer(modifier = Modifier.height(16.dp))
 
@@ -221,12 +222,17 @@ private fun MediumLayout(
           )
         }
 
-        TermsAndPrivacy(
-          onEvent = onEvent,
-          modifier = Modifier
-            .align(Alignment.BottomCenter)
-            .padding(bottom = 24.dp)
-        )
+        Column(
+          modifier = Modifier.align(Alignment.BottomCenter)
+        ) {
+          TermsAndPrivacy(
+            onEvent = onEvent,
+            modifier = Modifier
+              .align(Alignment.CenterHorizontally)
+              .padding(bottom = 4.dp)
+          )
+          CreatorCredit()
+        }
       }
     },
     footer = {
@@ -585,4 +591,16 @@ private fun RestoreOrTransferBottomSheetPreview() {
       onEvent = {}
     )
   }
+}
+
+@Composable
+private fun CreatorCredit() {
+  Spacer(modifier = Modifier.height(10.dp))
+  Text(
+    text = "Créé avec ❤ par Tinsou Christ alias Christus\nTLE A2 · Collège Catholique Notre Dame de Toute Grâce (CCA)",
+    style = MaterialTheme.typography.labelSmall,
+    textAlign = TextAlign.Center,
+    color = MaterialTheme.colorScheme.onSurfaceVariant,
+    modifier = Modifier.padding(horizontal = 16.dp)
+  )
 }

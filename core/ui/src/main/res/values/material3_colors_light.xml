@@ -4,10 +4,10 @@
     <color name="signal_light_colorPrimaryContainer">#C5F2EC</color>
     <color name="signal_light_colorSecondary">#586071</color>
     <color name="signal_light_colorSecondaryContainer">#DCE5F9</color>
-    <color name="signal_light_colorSurface">#FBFCFF</color>
+    <color name="signal_light_colorSurface">#FFFAF4</color>
     <color name="signal_light_colorSurfaceVariant">#E7EBF3</color>
     <color name="signal_light_colorSurfaceVariantFill">#CCFFFFFF</color>
-    <color name="signal_light_colorBackground">#FBFCFF</color>
+    <color name="signal_light_colorBackground">#FFFAF4</color>
     <color name="signal_light_colorError">#BA1B1B</color>
     <color name="signal_light_colorErrorContainer">#FFDAD4</color>
     <color name="signal_light_colorOnPrimary">#FFFFFF</color>

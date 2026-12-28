@@ -2,7 +2,9 @@ package org.signal.core.ui.compose.theme
 
 import android.content.res.Configuration
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Shapes
 import androidx.compose.material3.Text
 import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
@@ -15,6 +17,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.style.Hyphens
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import org.signal.core.ui.CoreUiDependencies
 import org.signal.core.ui.compose.ProvideIncognitoKeyboard
@@ -98,25 +101,25 @@ private val typography = Typography().run {
 }
 
 private val lightColorScheme = lightColorScheme(
-  primary = Color(0xFF2C58C3),
-  primaryContainer = Color(0xFFD2DFFB),
-  secondary = Color(0xFF586071),
-  secondaryContainer = Color(0xFFDCE5F9),
-  surface = Color(0xFFFBFCFF),
-  surfaceContainerLow = Color(0xFFF2F5F9),
-  surfaceContainerHighest = Color(0xFFE7EBF3),
-  surfaceVariant = Color(0xFFE7EBF3),
-  background = Color(0xFFFBFCFF),
+  primary = Color(0xFF0B7E75),
+  primaryContainer = Color(0xFFC5F2EC),
+  secondary = Color(0xFF8A4F46),
+  secondaryContainer = Color(0xFFFFDAD2),
+  surface = Color(0xFFFFFAF4),
+  surfaceContainerLow = Color(0xFFFDF3E9),
+  surfaceContainerHighest = Color(0xFFF6E8DA),
+  surfaceVariant = Color(0xFFF6E8DA),
+  background = Color(0xFFFFFAF4),
   error = Color(0xFFBA1B1B),
   errorContainer = Color(0xFFFFDAD4),
   onPrimary = Color(0xFFFFFFFF),
-  onPrimaryContainer = Color(0xFF051845),
+  onPrimaryContainer = Color(0xFF00332E),
   onSecondary = Color(0xFFFFFFFF),
-  onSecondaryContainer = Color(0xFF151D2C),
-  onSurface = Color(0xFF1B1B1D),
-  onSurfaceVariant = Color(0xFF545863),
-  onBackground = Color(0xFF1B1D1D),
-  outline = Color(0xFF808389)
+  onSecondaryContainer = Color(0xFF33110C),
+  onSurface = Color(0xFF1F1A15),
+  onSurfaceVariant = Color(0xFF5C5048),
+  onBackground = Color(0xFF1F1A15),
+  outline = Color(0xFF8B7E74)
 )
 
 private val lightExtendedColors = ExtendedColors(
@@ -125,11 +128,11 @@ private val lightExtendedColors = ExtendedColors(
   colorOnCustom = Color(0xFFFFFFFF),
   colorOnCustomVariant = Color(0xB3FFFFFF),
   colorSecondaryContainer1 = Color(0xFFF5F8FD),
-  colorSurface1 = Color(0xFFF1F3F8),
-  colorSurface2 = Color(0xFFEDF0F6),
-  colorSurface3 = Color(0xFFE8ECF4),
-  colorSurface4 = Color(0xFFE6EAF3),
-  colorSurface5 = Color(0xFFE3E7F1),
+  colorSurface1 = Color(0xFFFDF3E9),
+  colorSurface2 = Color(0xFFFBEFDF),
+  colorSurface3 = Color(0xFFF8EBD6),
+  colorSurface4 = Color(0xFFF6E8DA),
+  colorSurface5 = Color(0xFFF4E5D5),
   colorSurfaceVariantFill = Color(0xCCFFFFFF),
   colorTransparent1 = Color(0x14FFFFFF),
   colorTransparent2 = Color(0x29FFFFFF),
@@ -184,25 +187,25 @@ private val darkExtendedColors = ExtendedColors(
 )
 
 private val darkColorScheme = darkColorScheme(
-  primary = Color(0xFFB6C5FA),
-  primaryContainer = Color(0xFF464B5C),
-  secondary = Color(0xFFC1C6DD),
-  secondaryContainer = Color(0xFF414659),
-  surface = Color(0xFF1B1C1F),
-  surfaceContainerLow = Color(0xFF23242A),
-  surfaceContainerHighest = Color(0xFF303133),
-  surfaceVariant = Color(0xFF303133),
-  background = Color(0xFF1B1C1F),
+  primary = Color(0xFF5FE6D2),
+  primaryContainer = Color(0xFF0E4A44),
+  secondary = Color(0xFFFFB4A0),
+  secondaryContainer = Color(0xFF5C241A),
+  surface = Color(0xFF101719),
+  surfaceContainerLow = Color(0xFF16211F),
+  surfaceContainerHighest = Color(0xFF1F2C2A),
+  surfaceVariant = Color(0xFF1F2C2A),
+  background = Color(0xFF101719),
   error = Color(0xFFFFB4A9),
   errorContainer = Color(0xFF930006),
-  onPrimary = Color(0xFF1E2438),
-  onPrimaryContainer = Color(0xFFDBE1FC),
-  onSecondary = Color(0xFF2A3042),
-  onSecondaryContainer = Color(0xFFDCE1F9),
-  onSurface = Color(0xFFE2E1E5),
-  onSurfaceVariant = Color(0xFFBEBFC5),
-  onBackground = Color(0xFFE2E1E5),
-  outline = Color(0xFF5C5E65)
+  onPrimary = Color(0xFF06302B),
+  onPrimaryContainer = Color(0xFFC5F2EC),
+  onSecondary = Color(0xFF33110C),
+  onSecondaryContainer = Color(0xFFFFDAD2),
+  onSurface = Color(0xFFE0E5E2),
+  onSurfaceVariant = Color(0xFFB6C1BD),
+  onBackground = Color(0xFFE0E5E2),
+  outline = Color(0xFF5C6A66)
 )
 
 private val lightSnackbarColors = SnackbarColors(
@@ -221,6 +224,14 @@ private val darkSnackbarColors = SnackbarColors(
   dismissActionContentColor = darkColorScheme.onSurfaceVariant
 )
 
+private val picchatShapes = Shapes(
+  extraSmall = RoundedCornerShape(10.dp),
+  small = RoundedCornerShape(16.dp),
+  medium = RoundedCornerShape(24.dp),
+  large = RoundedCornerShape(30.dp),
+  extraLarge = RoundedCornerShape(36.dp)
+)
+
 @Composable
 fun SignalTheme(
   isDarkMode: Boolean = LocalConfiguration.current.uiMode and Configuration.UI_MODE_NIGHT_MASK == Configuration.UI_MODE_NIGHT_YES,
@@ -235,6 +246,7 @@ fun SignalTheme(
       MaterialTheme(
         colorScheme = if (isDarkMode) darkColorScheme else lightColorScheme,
         typography = typography,
+        shapes = picchatShapes,
         content = content
       )
     }
@@ -249,6 +261,7 @@ fun ForceLightColors(content: @Composable () -> Unit) {
   CompositionLocalProvider(LocalExtendedColors provides lightExtendedColors) {
     MaterialTheme(
       colorScheme = lightColorScheme,
+      shapes = picchatShapes,
       content = content
     )
   }
