@@ -1,70 +1,76 @@
-# Signal Android
+# 💬 Picchat — Édition Christus
 
-Signal is a simple, powerful, and secure messenger that uses your phone's data connection (WiFi/4G/5G) to communicate securely.
+**Picchat** est une application de messagerie rapide, sécurisée et 100 % gratuite, créée et personnalisée par **Tinsou Christ alias Christus**, élève en **Terminale A2 (TLE A2)** au **Collège Catholique Notre Dame de Toute Grâce (CCA)**.
 
-Millions of people use Signal every day for free and instantaneous communication anywhere in the world. Send and receive high-fidelity messages, participate in HD voice/video calls, and explore a growing set of new features that help you stay connected. 
+> 💬 « J'ai créé **Picchat** pour converser avec mes proches, simplement et en toute sécurité. »
 
-Signal’s advanced privacy-preserving technology is always enabled, so you can focus on sharing the moments that matter with the people who matter to you.
+- 📱 Package : `im.picchat.app` (**100 % autonome** — cohabite avec n'importe quelle autre messagerie)
+- 🎨 Design : palette unique **turquoise océan + corail** — boutons, bulles, écrans clairs et sombres entièrement recolorés
+- ⚡ Icône exclusive : bulle blanche + éclair corail sur fond turquoise nuit
+- 🛠 Version : 1.0 — basée sur le moteur de messagerie le plus sûr au monde (chiffrement de bout en bout)
 
-Currently available on the [Play Store](https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms) and [signal.org](https://signal.org/android/apk/).
+---
 
-<a href='https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80px'/></a>
+## ✨ Ce qui rend Picchat différent
 
-Also available on [iOS](https://github.com/signalapp/signal-ios) and [Desktop](https://github.com/signalapp/signal-desktop).
+1. **Identité propre** : nom, package, icônes et couleurs — rien à voir avec l'original
+2. **Palette « Océan de minuit »** : turquoise éclatant `#12B3A8` + éclair corail `#FF6B57` sur fonds nuit profond
+3. **Nouvelles icônes** dans toutes les densités (legacy + adaptatives Android 12+)
+4. **Page créateur intégrée** : Réglages → Aide → coordonnées directes WhatsApp / Gmail
+5. **Chiffrement de bout en bout** : tes messages, appels et fichiers ne sont lisibles que par toi et ton correspondant
+6. **Autonome** : installation sans toucher à aucune autre application
 
-## Contributing Bug Reports
-We use GitHub for bug tracking. Please search the existing issues for your bug and create a new one if the issue is not yet tracked!
+---
 
-https://github.com/signalapp/Signal-Android/issues
+## 📂 Structure du dépôt
 
-## Joining the Beta
-Want to live life on the bleeding edge and help out with testing?
+```
+Picchat/
+├── app/               → application principale (Kotlin, interface, logique)
+├── core/              → bibliothèques internes (UI, utilitaires, base de données)
+├── feature/           → modules par fonctionnalité (réglages, appels…)
+├── build-logic/       → configuration de compilation Gradle
+├── .github/
+│   ├── workflows/build-apk.yml → pipeline de compilation (GitHub Actions)
+│   └── scripts/build.sh        → script de build officiel
+└── reproducible-builds/ → image Docker de compilation reproductible
+```
 
-You can subscribe to Signal Android Beta releases here:
-https://play.google.com/apps/testing/org.thoughtcrime.securesms
+---
 
-If you're interested in a life of peace and tranquility, stick with the standard releases.
+## 🔨 Compiler l'APK
 
-## Contributing Translations
-Interested in helping translate Signal? Contribute here:
+La compilation passe par le **pipeline officiel** (GitHub Actions) :
 
-https://community.signalusers.org/c/translation-feedback/
+1. Onglet **Actions** → « Build release » → **Run workflow**
+2. Paramètres : `repo = private`, `ref = main`, `kind = release`, `type = website`
+3. ~1 heure plus tard, l'APK non signé est disponible dans les **Artifacts**
+4. Signature puis installation sur Android
 
-## Contributing Code
+Sur PC (Android Studio) : ouvrir le projet, puis **Build → Build APK(s)**.
 
-If you're new to the Signal codebase, we recommend going through our issues and picking out a simple bug to fix in order to get yourself familiar. Also please have a look at the [CONTRIBUTING.md](https://github.com/signalapp/Signal-Android/blob/main/CONTRIBUTING.md), that might answer some of your questions.
+---
 
-For larger changes and feature ideas, we ask that you propose it on the [unofficial Community Forum](https://community.signalusers.org) for a high-level discussion with the wider community before implementation.
+## ✏️ Personnaliser Picchat
 
-## Contributing Ideas
-Have something you want to say about Signal projects or want to be part of the conversation? Get involved in the [community forum](https://community.signalusers.org).
+Les fichiers clés pour faire évoluer l'app :
 
-Help
-====
-## Support
-For troubleshooting and questions, please visit our support center!
+- `app/src/main/res/values/strings.xml` → textes affichés
+- `core/ui/src/main/res/values/core_colors.xml` → couleurs principales
+- `app/src/main/res/mipmap-*/ic_launcher.png` → icônes
+- `feature/app-settings/.../HelpSettingsScreen.kt` → page créateur
 
-https://support.signal.org/
+---
 
-## Documentation
-Looking for documentation? Check out the wiki!
+## 📬 Contact
 
-https://github.com/signalapp/Signal-Android/wiki
+**Tinsou Christ (Christus)** — créateur de Picchat
+- 💬 WhatsApp : [wa.me/2250546841168](https://wa.me/2250546841168)
+- 📧 Gmail : voldigoanos295@gmail.com
+- 🏫 Terminale A2 · Collège Catholique Notre Dame de Toute Grâce (CCA)
 
-# Legal things
-## Cryptography Notice
+---
 
-This distribution includes cryptographic software. The country in which you currently reside may have restrictions on the import, possession, use, and/or re-export to another country, of encryption software.
-BEFORE using any encryption software, please check your country's laws, regulations and policies concerning the import, possession, or use, and re-export of encryption software, to see if this is permitted.
-See <http://www.wassenaar.org/> for more information.
+## 📄 Note de droits
 
-The U.S. Government Department of Commerce, Bureau of Industry and Security (BIS), has classified this software as Export Commodity Control Number (ECCN) 5D002.C.1, which includes information security software using or performing cryptographic functions with asymmetric algorithms.
-The form and manner of this distribution makes it eligible for export under the License Exception ENC Technology Software Unrestricted (TSU) exception (see the BIS Export Administration Regulations, Section 740.13) for both object code and source code.
-
-## License
-
-Copyright 2013 Signal Messenger, LLC
-
-Licensed under the GNU AGPLv3: https://www.gnu.org/licenses/agpl-3.0.html
-
-Google Play and the Google Play logo are trademarks of Google LLC.
+Picchat est un projet personnel réalisé à des fins privées et familiales, basé sur le code open source de Signal (AGPL v3). Les marques et contenus originaux restent la propriété de leurs auteurs. **Ne pas redistribuer publiquement** sous le nom « Signal » ni sous une identité prêtant à confusion — c'est l'édition Christus, unique et personnelle. 😎
