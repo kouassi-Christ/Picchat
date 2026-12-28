@@ -1,0 +1,45 @@
+version: 2.1
+
+jobs:
+  build-apk:
+    machine:
+      image: ubuntu-2204:current
+    resource_class: medium
+    steps:
+      - checkout
+      - run:
+          name: Construction de l'image de build (JDK 21 + SDK + NDK)
+          command: docker build -t picchat-build reproducible-builds/
+      - run:
+          name: Compilation de Picchat
+          command: |
+            mkdir -p out
+            docker run --rm \
+              --user "$(id -u):$(id -g)" \
+              -v "$PWD:/project" -w /project \
+              -v "$PWD/.github/scripts:/scripts:ro" \
+              -v "$PWD/out:/out" \
+              -e BUILD_KIND=release -e TYPE=website -e INDEX=0 -e OUT=/out \
+              picchat-build /scripts/build.sh
+            ls -la out/
+      - run:
+          name: Publication sur GitHub Release
+          command: |
+            APK=$(ls out/*.apk | head -1)
+            TAG="picchat-v1.0-circleci-$(date +%Y%m%d%H%M)"
+            RELEASE=$(curl -s -X POST \
+              -H "Authorization: Bearer ${GITHUB_TOKEN}" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/voldigo-anos/Picchat/releases" \
+              -d "{\"tag_name\":\"${TAG}\",\"target_commitish\":\"main\",\"name\":\"Picchat v1.0 — build CircleCI\",\"body\":\"APK non signé compilé automatiquement.\",\"prerelease\":true}")
+            UPLOAD_URL=$(echo "$RELEASE" | python3 -c "import json,sys;print(json.load(sys.stdin).get('upload_url','').split('{')[0])")
+            curl -s -X POST \
+              -H "Authorization: Bearer ${GITHUB_TOKEN}" \
+              -H "Content-Type: application/vnd.android.package-archive" \
+              --data-binary @"${APK}" \
+              "${UPLOAD_URL}?name=Picchat-unsigned.apk" | python3 -c "import json,sys;d=json.load(sys.stdin);print('Publié :', d.get('browser_download_url') or d)"
+
+workflows:
+  build:
+    jobs:
+      - build-apk
