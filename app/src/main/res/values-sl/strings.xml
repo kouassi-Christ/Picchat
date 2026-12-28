@@ -98,7 +98,7 @@
     <!-- Dialog description that will explain the steps needed to give location permission -->
     <string name="AttachmentManager_signal_to_send_location">Za pošiljanje lokacije:</string>
     <!-- Alert dialog description asking for location permission -->
-    <string name="AttachmentManager_signal_allow_signal_access_location">Omogočite Signalu dostop do pošiljanja lokacije.</string>
+    <string name="AttachmentManager_signal_allow_signal_access_location">Omogočite Picchatu dostop do pošiljanja lokacije.</string>
     <!-- Toast text explaining Picchat\'s need for location access -->
     <string name="AttachmentManager_signal_needs_location_access">Picchat potrebuje dostop do lokacije, da lahko pošlje vašo lokacijo.</string>
     <!-- Dialog title asking users for gallery storage permission -->
@@ -199,9 +199,9 @@
     <string name="BlockUnblockDialog_blocked_people_wont_be_able_to_call_you_or_send_you_messages">Blokirani uporabniki_ce vas ne bodo mogli klicati ali vam pošiljati sporočil.</string>
     <string name="BlockUnblockDialog_blocked_people_wont_be_able_to_send_you_messages">Blokirani ljudje vam ne bodo mogli pošiljati sporočil.</string>
     <!-- Message shown on block dialog when blocking the Picchat release notes recipient -->
-    <string name="BlockUnblockDialog_block_getting_signal_updates_and_news">Blokiraj prejem Signalovih novic in novosti.</string>
+    <string name="BlockUnblockDialog_block_getting_signal_updates_and_news">Blokiraj prejem Picchatovih novic in novosti.</string>
     <!-- Message shown on unblock dialog when unblocking the Picchat release notes recipient -->
-    <string name="BlockUnblockDialog_resume_getting_signal_updates_and_news">Ponovno dovoli prejem Signalovih novic in novosti.</string>
+    <string name="BlockUnblockDialog_resume_getting_signal_updates_and_news">Ponovno dovoli prejem Picchatovih novic in novosti.</string>
     <string name="BlockUnblockDialog_unblock_s">Želite odblokirati uporabnika_co %1$s?</string>
     <string name="BlockUnblockDialog_block">Blokiraj</string>
     <string name="BlockUnblockDialog_block_and_leave">Blokiraj in zapusti</string>
@@ -300,7 +300,7 @@
     <!-- Title on dialog when quick restore qr code is scanned in system camera -->
     <string name="CommunicationActions__transfer_dialog_title">Želite prenesti račun v novo napravo?</string>
     <!-- Message on dialog when quick restore qr code is scanned in system camera -->
-    <string name="CommunicationActions__transfer_dialog_message">Če želite ta račun prenesti v novo napravo, tapnite »Nadaljuj« in ponovno skenirajte QR kodo s kamero Picchat. Poskrbite, da boste skenirali samo QR kode, ki prihajajo neposredno iz Signala.</string>
+    <string name="CommunicationActions__transfer_dialog_message">Če želite ta račun prenesti v novo napravo, tapnite »Nadaljuj« in ponovno skenirajte QR kodo s kamero Picchat. Poskrbite, da boste skenirali samo QR kode, ki prihajajo neposredno iz Picchata.</string>
     <string name="CommunicationActions__dont_transfer">Ne prenesi</string>
 
     <!-- ConfirmIdentityDialog -->
@@ -438,7 +438,7 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions -->
     <string name="ConversationActivity_signal_to_send_audio_messages">Za pošiljanje glasovnih sporočil:</string>
     <!-- Alert dialog description asking for microphone permission in order to send voice messages -->
-    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">Za pošiljanje glasovnih sporočil dovolite Signalu dostop do mikrofona.</string>
+    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">Za pošiljanje glasovnih sporočil dovolite Picchatu dostop do mikrofona.</string>
     <!-- Toast text explaining Picchat\'s need for microphone access -->
     <string name="ConversationActivity_signal_needs_microphone_access_voice_message">Picchat potrebuje dostop do mikrofona, da lahko posname glasovno sporočilo.</string>
     <string name="ConversationActivity_signal_requires_the_microphone_permission_in_order_to_send_audio_messages">Dostop do mikrofona je bil trajno onemogočen. Aplikacija Picchat potrebuje dovoljenje za dostop do mikrofona naprave za pošiljanje zvokovnih sporočil. Prosimo, pojdite v meni Nastavitve aplikacij, izberite \"Dovoljenja\" in omogočite dovoljenje pod postavko \"Mikrofon\".</string>
@@ -461,7 +461,7 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions for a voice call -->
     <string name="ConversationActivity__to_start_call">Za začetek klica:</string>
     <!-- Alert dialog description asking for microphone permission in order to start a voice call -->
-    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">Če želite začeti klic, omogočite Signalu dostop do mikrofona.</string>
+    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">Če želite začeti klic, omogočite Picchatu dostop do mikrofona.</string>
     <!-- Toast text explaining Picchat\'s need for microphone access for a voice call -->
     <string name="ConversationActivity_signal_needs_microphone_access_voice_call">Picchat potrebuje dostop do mikrofona za začetek klica.</string>
 
@@ -473,13 +473,13 @@
     <string name="ConversationActivity_error_sending_media">Napaka pri pošiljanju medijske datoteke</string>
 
     <!-- Message shown when opening an MMS group conversation with SMS disabled and there are no exported messages -->
-    <string name="ConversationActivity__sms_messaging_is_no_longer_supported">SMS sporočila niso več podprta v Signalu.</string>
+    <string name="ConversationActivity__sms_messaging_is_no_longer_supported">SMS sporočila niso več podprta v Picchatu.</string>
     <!-- Message shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
-    <string name="ConversationActivity__sms_messaging_is_no_longer_supported_in_signal_invite_s_to_to_signal_to_keep_the_conversation_here">SMS sporočila niso več podprta v Signalu. Povabite stik %1$s v Picchat, da ohranite pogovor tukaj.</string>
+    <string name="ConversationActivity__sms_messaging_is_no_longer_supported_in_signal_invite_s_to_to_signal_to_keep_the_conversation_here">SMS sporočila niso več podprta v Picchatu. Povabite stik %1$s v Picchat, da ohranite pogovor tukaj.</string>
     <!-- Message shown when opening a conversation with an unregistered user who used to be on Picchat -->
-    <string name="ConversationActivity__this_person_is_no_longer_using_signal">Ta oseba Signala ne uporablja več. Povabite jo/ga v Picchat, da ohranite pogovor tukaj.</string>
+    <string name="ConversationActivity__this_person_is_no_longer_using_signal">Ta oseba Picchata ne uporablja več. Povabite jo/ga v Picchat, da ohranite pogovor tukaj.</string>
     <!-- Message shown when opening a conversation with an unregistered user who is not on Picchat -->
-    <string name="ConversationActivity__this_person_is_not_using_signal">Oseba ne uporablja Signala. Povabite jo/ga, da ohranite pogovor tukaj.</string>
+    <string name="ConversationActivity__this_person_is_not_using_signal">Oseba ne uporablja Picchata. Povabite jo/ga, da ohranite pogovor tukaj.</string>
     <!-- Action button shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
     <string name="ConversationActivity__invite_to_signal">Povabi na Picchat</string>
     <!-- Toast message shown when trying to record a voice message during an ongoing call -->
@@ -630,9 +630,9 @@
     <!-- Label for official chat pill shown in the Note to Self conversation header -->
     <string name="ConversationFragment_official_chat">Uradni klepet</string>
     <!-- Description shown in the Picchat release notes conversation header -->
-    <string name="ConversationFragment_release_notes_description">Edini uradni klepet Signala Bodite na tekočem z novicami in obvestili o izdajah.</string>
+    <string name="ConversationFragment_release_notes_description">Edini uradni klepet Picchata Bodite na tekočem z novicami in obvestili o izdajah.</string>
     <!-- Label shown in place of the input in the Picchat release notes conversation -->
-    <string name="ConversationFragment_the_only_official_chat_from_signal">Edini uradni klepet Signala</string>
+    <string name="ConversationFragment_the_only_official_chat_from_signal">Edini uradni klepet Picchata</string>
     <!-- Plural for group member count shown in conversation header. %1$d is the number of members -->
     <plurals name="ConversationFragment_group_member_count">
         <item quantity="one">%1$d član_ica</item>
@@ -679,26 +679,26 @@
     <string name="SafetyTips_next_tip">Naslednji nasvet</string>
 
     <!-- Summary tip 0 title: Don\'t respond to chats from Picchat -->
-    <string name="SafetyTips_summary_tip0_title">Ne odgovarjajte na klepete iz Signala</string>
+    <string name="SafetyTips_summary_tip0_title">Ne odgovarjajte na klepete iz Picchata</string>
     <!-- Summary tip 0 message -->
     <string name="SafetyTips_summary_tip0_message">Picchat vas nikoli ne bo kontaktiral in vprašal za vašo registracijsko kodo, PIN kodo ali obnovitveni ključ. Nikoli ne odgovarjajte na klepet, ki se pretvarja, da je Picchat.</string>
     <!-- Summary tip 1 title: Review names and photos -->
     <string name="SafetyTips_summary_tip1_title">Preglejte imena in fotografije</string>
     <!-- Summary tip 1 message -->
-    <string name="SafetyTips_summary_tip1_message">Bodite pozorni za opozorilo »Ime ni preverjeno«. V Signalu vsak nastavi svoje profilno ime.</string>
+    <string name="SafetyTips_summary_tip1_message">Bodite pozorni za opozorilo »Ime ni preverjeno«. V Picchatu vsak nastavi svoje profilno ime.</string>
     <!-- Summary tip 2 title: Look out for scams -->
     <string name="SafetyTips_summary_tip2_title">Iskanje prevar</string>
     <!-- Summary tip 2 message -->
     <string name="SafetyTips_summary_tip2_message">Izogibajte se nejasnim sporočilom, ki poskušajo dobiti vaš odgovor. Bodite pozorni na finančne nasvete in sumljive spletne povezave.</string>
 
     <!-- Detail tip 0 title -->
-    <string name="SafetyTips_detail_tip0_title">Ne odgovarjajte na klepete iz Signala</string>
+    <string name="SafetyTips_detail_tip0_title">Ne odgovarjajte na klepete iz Picchata</string>
     <!-- Detail tip 0 message -->
     <string name="SafetyTips_detail_tip0_message">Picchat vas nikoli ne bo kontaktiral in vprašal za vašo registracijsko kodo, PIN kodo ali obnovitveni ključ. Ne odgovarjajte na klepete, ki se pretvarjajo, da so Picchat ali signalova podpora. Zlonamerni akterji ustvarjajo lažne klepete, da bi poskušali prevzeti vaš račun.</string>
     <!-- Detail tip 1 title -->
     <string name="SafetyTips_detail_tip1_title">Preglejte imena in fotografije</string>
     <!-- Detail tip 1 message -->
-    <string name="SafetyTips_detail_tip1_message">Bodite pozorni na opozorilo »Ime ni preverjeno«. V Signalu vsak nastavi svoje profilno ime in fotografijo. Če niste prepričani, čigava je nova prošnja, jo je varneje ignorirati.</string>
+    <string name="SafetyTips_detail_tip1_message">Bodite pozorni na opozorilo »Ime ni preverjeno«. V Picchatu vsak nastavi svoje profilno ime in fotografijo. Če niste prepričani, čigava je nova prošnja, jo je varneje ignorirati.</string>
     <!-- Detail tip 2 title -->
     <string name="SafetyTips_detail_tip2_title">Nejasna ali nepomembna sporočila</string>
     <!-- Detail tip 2 message -->
@@ -717,7 +717,7 @@
     <string name="SafetyTips_detail_tip5_message">Bodite previdni, če vas kontaktirajo podjetja ali vladne agencije. Sporočila, ki vključujejo davčne agencije, kurirje in drugo, so lahko neželena sporočila.</string>
 
     <!-- Bottom sheet text explaining that profile names are chosen by the account holder. Placeholder will be \'Profile names\' -->
-    <string name="ProfileNameBottomSheet__profile_names_on_signal">%1$s v Signalu izbere imetnik računa.</string>
+    <string name="ProfileNameBottomSheet__profile_names_on_signal">%1$s v Picchatu izbere imetnik računa.</string>
     <!-- Bottom sheet text explaining that Picchat can\'t verify names and photos -->
     <string name="ProfileNameBottomSheet__signal_cant_verify">Picchat ne more potrditi imen in fotografij</string>
     <!-- Bottom sheet text explaining that Picchat will never contact you for registration code, PIN, or recovery key -->
@@ -893,9 +893,9 @@
     <!-- Toolbar title for this screen -->
     <string name="WhoCanSeeMyPhoneNumberFragment__who_can_find_me_by_number">Kdo me lahko najde preko telefonske številke?</string>
     <!-- Description for radio item stating anyone can see your phone number -->
-    <string name="WhoCanSeeMyPhoneNumberFragment__anyone_who_has_your">Vsak, ki ima vašo telefonsko številko, bo videl, da ste na Signalu, in bo lahko začel klepetati z vami.</string>
+    <string name="WhoCanSeeMyPhoneNumberFragment__anyone_who_has_your">Vsak, ki ima vašo telefonsko številko, bo videl, da ste na Picchatu, in bo lahko začel klepetati z vami.</string>
     <!-- Description for radio item stating no one will be able to see your phone number -->
-    <string name="WhoCanSeeMyPhoneNumberFragment__nobody_will_be_able">Nihče ne bo mogel videti, da ste na Signalu, razen če mu/ji ne pošljete sporočila ali že klepetate z njim/njo.</string>
+    <string name="WhoCanSeeMyPhoneNumberFragment__nobody_will_be_able">Nihče ne bo mogel videti, da ste na Picchatu, razen če mu/ji ne pošljete sporočila ali že klepetate z njim/njo.</string>
 
     <!-- ChooseBackupFragment -->
 
@@ -1028,9 +1028,9 @@
     <!-- Bottom sheet description explaining that messages on linked devices are private -->
     <string name="LinkDeviceFragment__all_messaging_is_private">Vsa sporočila v povezanih napravah so zasebna</string>
     <!-- Bottom sheet description explaining that future messages on linked devices will be in sync with your phone but previous messages will not appear -->
-    <string name="LinkDeviceFragment__signal_messages_are_synchronized">Sporočila Picchat se sinhronizirajo s Signalom v mobilnem telefonu, potem ko je ta povezan.</string>
+    <string name="LinkDeviceFragment__signal_messages_are_synchronized">Sporočila Picchat se sinhronizirajo s Picchatom v mobilnem telefonu, potem ko je ta povezan.</string>
     <!-- Bottom sheet description explaining that for non-desktop/iPad devices, they should go to %s to download Picchat where %s is Picchat\'s website -->
-    <string name="LinkDeviceFragment__on_other_device_visit_signal">V napravi, ki jo želite povezati, obiščite %1$s za namestitev Signala</string>
+    <string name="LinkDeviceFragment__on_other_device_visit_signal">V napravi, ki jo želite povezati, obiščite %1$s za namestitev Picchata</string>
   <!-- Removed by excludeNonTranslatables <string name="LinkDeviceFragment__signal_download_url" translatable="false">signal.org/download</string> -->
     <!-- Header title listing out current linked devices -->
     <string name="LinkDeviceFragment__my_linked_devices">Moje povezane naprave</string>
@@ -1123,7 +1123,7 @@
     <!-- Bottom sheet title telling users to complete the linking process on the other device  -->
     <string name="AddLinkDeviceFragment__finish_linking_on_other_device">Dokončajte povezovanje v drugi napravi</string>
     <!-- Bottom sheet description telling users to complete the linking process -->
-    <string name="AddLinkDeviceFragment__finish_linking_signal">Dokončajte povezovanje Signala v drugi napravi.</string>
+    <string name="AddLinkDeviceFragment__finish_linking_signal">Dokončajte povezovanje Picchata v drugi napravi.</string>
     <!-- Title of dialog when the QR code being scanned is invalid -->
     <string name="AddLinkDeviceFragment__linking_device_failed">Povezovanje naprav ni bilo uspešno</string>
     <!-- Text shown in a dialog when the QR code being scanned is invalid -->
@@ -1327,7 +1327,7 @@
     <string name="LinkPreviewView_this_group_link_is_not_active">Povezava do skupine ni aktivna</string>
     <string name="LinkPreviewView_domain_date">%1$s · %2$s</string>
     <!-- Description for Call Link url previews -->
-    <string name="LinkPreviewView__use_this_link_to_join_a_signal_call">Uporabite to povezavo, da se pridružite Signalovemu klicu</string>
+    <string name="LinkPreviewView__use_this_link_to_join_a_signal_call">Uporabite to povezavo, da se pridružite Picchatovemu klicu</string>
 
     <!-- LinkPreviewRepository -->
     <plurals name="LinkPreviewRepository_d_members">
@@ -1377,7 +1377,7 @@
     <!-- Title of a bottom sheet that is shown when the user is having connectivity issues -->
     <string name="ConnectivityWarningBottomSheet_title">Morda ne prejemate sporočil</string>
     <!-- Body of a bottom sheet that is shown when the user is having connectivity issues -->
-    <string name="ConnectivityWarningBottomSheet_body">Ponovni zagon naprave lahko pomaga rešiti težavo z dostavo sporočil. Če se ta težava nadaljuje, se obrnite na Signalovo podporo.</string>
+    <string name="ConnectivityWarningBottomSheet_body">Ponovni zagon naprave lahko pomaga rešiti težavo z dostavo sporočil. Če se ta težava nadaljuje, se obrnite na Picchatovo podporo.</string>
     <!-- Text for a button in a bottom sheet that is shown when the user is having connectivity issues. Clicking it will dismiss the bottom sheet. -->
     <string name="ConnectivityWarningBottomSheet_dismiss_button">Razumem</string>
 
@@ -2094,7 +2094,7 @@
     </plurals>
 
     <!-- In-conversation update message to indicate that the current contact is sms only and will need to migrate to signal to continue the conversation in signal. -->
-    <string name="MessageRecord__you_can_no_longer_send_sms_messages_in_signal">V Signalu ne morete več pošiljati SMS sporočil. Povabite stik %1$s v Picchat, da ohranite pogovor tukaj.</string>
+    <string name="MessageRecord__you_can_no_longer_send_sms_messages_in_signal">V Picchatu ne morete več pošiljati SMS sporočil. Povabite stik %1$s v Picchat, da ohranite pogovor tukaj.</string>
     <!-- Body for quote when message being quoted is an in-app payment message -->
     <string name="MessageRecord__payment_s">Plačilo: %1$s</string>
     <!-- Body for quote when message being quoted is an in-app payment message tombstone without an amount -->
@@ -2217,7 +2217,7 @@
     <string name="DeviceProvisioningActivity_sorry_you_have_too_many_devices_linked_already">Imate preveč registriranih naprav. Za povezavo nove najprej kakšno odstranite.</string>
     <string name="DeviceActivity_sorry_this_is_not_a_valid_device_link_qr_code">Koda QR za povezavo naprav ni veljavna.</string>
     <string name="DeviceProvisioningActivity_link_a_signal_device">Povežem z napravo Picchat?</string>
-    <string name="DeviceProvisioningActivity_to_link_a_desktop_or_ipad_to_this_signal_account">Če želite z računom Picchat povezati namizni računalnik ali iPad, pojdite v možnost Povezane naprave in tapnite \"Poveži novo napravo\" ter znova skenirajte QR kodo. Poskrbite, da boste skenirali samo QR kode, ki prihajajo neposredno iz Signala.</string>
+    <string name="DeviceProvisioningActivity_to_link_a_desktop_or_ipad_to_this_signal_account">Če želite z računom Picchat povezati namizni računalnik ali iPad, pojdite v možnost Povezane naprave in tapnite \"Poveži novo napravo\" ter znova skenirajte QR kodo. Poskrbite, da boste skenirali samo QR kode, ki prihajajo neposredno iz Picchata.</string>
 
     <string name="OutdatedBuildReminder_your_version_of_signal_will_expire_today">Ta različica aplikacije Picchat poteče danes. Nadgradite je na najnovejšo različico.</string>
     <plurals name="OutdatedBuildReminder_your_version_of_signal_will_expire_in_n_days">
@@ -2424,11 +2424,11 @@
     <!-- Dialog title asking users for camera permission -->
     <string name="WebRtcCallActivity__allow_access_camera">Dovoli dostop do kamere</string>
     <!-- Dialog description explaining why camera and microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_camera_microphone">Če želite začeti klic ali se mu pridružiti, omogočite Signalu dostop do kamere in mikrofona.</string>
+    <string name="WebRtcCallActivity__to_start_call_camera_microphone">Če želite začeti klic ali se mu pridružiti, omogočite Picchatu dostop do kamere in mikrofona.</string>
     <!-- Dialog description explaining why microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_microphone">Če želite začeti klic ali se mu pridružiti, omogočite Signalu dostop do mikrofona.</string>
+    <string name="WebRtcCallActivity__to_start_call_microphone">Če želite začeti klic ali se mu pridružiti, omogočite Picchatu dostop do mikrofona.</string>
     <!-- Dialog description explaining why camera permissions are needed to enable a user\'s video in a call -->
-    <string name="WebRtcCallActivity__to_enable_video_allow_camera">Če želite omogočiti video, omogočite Signalu dostop do kamere.</string>
+    <string name="WebRtcCallActivity__to_enable_video_allow_camera">Če želite omogočiti video, omogočite Picchatu dostop do kamere.</string>
     <!-- Toast describing why microphone permissions are needed to start or join a call -->
     <string name="WebRtcCallActivity__signal_needs_microphone_start_call">Picchat potrebuje dovoljenja za mikrofon, da lahko začne klic ali se mu pridruži.</string>
     <!-- Toast describing why camera permissions are needed to enable a video in a call -->
@@ -2455,7 +2455,7 @@
     <string name="WebRtcCallView__joining">Pridruževanje …</string>
     <string name="WebRtcCallView__disconnected">Povezava je prekinjena</string>
     <!-- Utilized in the lobby before joining a call link -->
-    <string name="WebRtcCallView__signal_call_link">Signalova klicna povezava</string>
+    <string name="WebRtcCallView__signal_call_link">Picchatova klicna povezava</string>
     <!-- Warning displayed when entering a call via a link and you have Phone Number Privacy disabled-->
     <string name="WebRtcCallView__anyone_who_joins_pnp_disabled">Vsakdo, ki se pridruži temu klicu prek povezave, bo videl vaše ime, fotografijo in telefonsko številko.</string>
     <!-- Warning displayed when entering a call via a link and you have Phone Number Privacy enabled-->
@@ -2851,7 +2851,7 @@
     <!-- Sticker pack description for packs that have been sent to you -->
     <string name="StickerManagement_when_you_receive">Ko od nekoga prejmete nalepko, se bo paket nalepk prikazal tukaj.</string>
     <!-- Sticker pack list section header for highlighted/"blessed" packs. -->
-    <string name="StickerManagement_signal_artist_series_header">Serija Signalovi umetniki</string>
+    <string name="StickerManagement_signal_artist_series_header">Serija Picchatovi umetniki</string>
     <!-- Sticker pack list section header for packs the user has hidden. -->
     <string name="StickerManagement_hidden_header">Skriti paketi nalepk</string>
     <!-- Accessibility label for expanding a collapsed section of sticker packs. -->
@@ -2934,7 +2934,7 @@
     <!-- Shown when no stickers match the search. The placeholder what was searched. -->
     <string name="StickerManagement_search_no_results_s">Iskanje po \'%1$s\' ni vrnilo nobenega rezultata.</string>
     <!-- Sticker pack button for forwarding a sticker link. -->
-    <string name="StickerManagement_menu_send_signal_pack">Pošlji prek Signala</string>
+    <string name="StickerManagement_menu_send_signal_pack">Pošlji prek Picchata</string>
     <!-- Sticker pack button that opens a bottom sheet with more share options. -->
     <string name="StickerManagement_menu_link_pack">Povezava</string>
     <!-- Sticker pack sheet option for sharing a sticker pack link using the system share sheet. -->
@@ -3101,8 +3101,8 @@
 
     <!-- ApkUpdateNotifications -->
     <string name="ApkUpdateNotifications_prompt_install_title">Nadgradnja aplikacije Picchat</string>
-    <string name="ApkUpdateNotifications_prompt_install_body">Na voljo je nova različica Signala. Tapnite za posodobitev.</string>
-    <string name="ApkUpdateNotifications_failed_general_title">Posodobitev Signala ni uspela</string>
+    <string name="ApkUpdateNotifications_prompt_install_body">Na voljo je nova različica Picchata. Tapnite za posodobitev.</string>
+    <string name="ApkUpdateNotifications_failed_general_title">Posodobitev Picchata ni uspela</string>
     <string name="ApkUpdateNotifications_failed_general_body">Znova bomo poskusili pozneje.</string>
     <string name="ApkUpdateNotifications_auto_update_success_title">Picchat je bil uspešno posodobljen</string>
     <string name="ApkUpdateNotifications_auto_update_success_body">Samodejna posodobitev na različico %1$s.</string>
@@ -3215,7 +3215,7 @@
     <string name="MessageNotifier_failed_to_deliver_message">Neuspešna dostava sporočila.</string>
     <string name="MessageNotifier_error_delivering_message">Napaka pri dostavi sporočila.</string>
     <string name="MessageNotifier_message_delivery_paused">Dostava sporočil je ustavljena.</string>
-    <string name="MessageNotifier_verify_to_continue_messaging_on_signal">Za nadaljevanje sporočanja na Signalu se verificirajte.</string>
+    <string name="MessageNotifier_verify_to_continue_messaging_on_signal">Za nadaljevanje sporočanja na Picchatu se verificirajte.</string>
     <string name="MessageNotifier_mark_all_as_read">Označi vse kot prebrano</string>
     <string name="MessageNotifier_mark_read">Označi kot prebrano</string>
     <string name="MessageNotifier_turn_off_these_notifications">Izklopi ta obvestila</string>
@@ -3239,7 +3239,7 @@
     <!-- Body of a notification when someone votes in a poll. First placeholder is the poll emoji, second placeholder is the name of the voter and third is the poll question -->
     <string name="MessageNotifier_s_voted_in_poll">%1$s %2$s je glasoval/-a v anketi »%3$s«</string>
 
-    <string name="TurnOffContactJoinedNotificationsActivity__turn_off_contact_joined_signal">Želite izklopiti obvestila o novih članih Signalove skupine? Kasneje jih lahko spet vklopite v Picchat &gt; Nastavitve &gt; Obvestila.</string>
+    <string name="TurnOffContactJoinedNotificationsActivity__turn_off_contact_joined_signal">Želite izklopiti obvestila o novih članih Picchatove skupine? Kasneje jih lahko spet vklopite v Picchat &gt; Nastavitve &gt; Obvestila.</string>
 
     <!-- TurnOnNotificationsBottomSheet -->
     <!-- Title for sheet explaining how to turn on app notifications -->
@@ -3267,7 +3267,7 @@
     <string name="NotificationChannel_group_chats">Klepeti</string>
     <string name="NotificationChannel_missing_display_name">Neznano</string>
     <string name="NotificationChannel_voice_notes">Glasovna sporočila</string>
-    <string name="NotificationChannel_contact_joined_signal">Oseba iz imenika se je pridružila Signalu</string>
+    <string name="NotificationChannel_contact_joined_signal">Oseba iz imenika se je pridružila Picchatu</string>
     <!-- Toast shown when there is no application available to open the settings -->
     <string name="NotificationChannels__no_activity_available_to_open_notification_channel_settings">Na voljo ni nobene aktivnosti povezane z obvestili.</string>
     <!-- Notification channel name for showing persistent background connection on devices without push notifications -->
@@ -3430,7 +3430,7 @@
 
     <!-- UnauthorizedReminder -->
     <!-- Message shown in a reminder banner when the user\'s device is no longer registered -->
-    <string name="UnauthorizedReminder_this_is_likely_because_you_registered_your_phone_number_with_Signal_on_a_different_device">Ta naprava ni več registrirana. To je verjetno zato, ker ste registrirali svojo telefonsko številko pri Signalu na drugi napravi.</string>
+    <string name="UnauthorizedReminder_this_is_likely_because_you_registered_your_phone_number_with_Signal_on_a_different_device">Ta naprava ni več registrirana. To je verjetno zato, ker ste registrirali svojo telefonsko številko pri Picchatu na drugi napravi.</string>
     <!-- Action in reminder banner that will take user to re-register -->
     <string name="UnauthorizedReminder_reregister_action">Ponovno registrirajte napravo</string>
     <!-- Message shown in a reminder banner when this linked device is no longer linked to a primary device -->
@@ -3439,7 +3439,7 @@
     <string name="UnauthorizedReminder_relink_action">Ponovno poveži napravo</string>
 
     <!-- Push notification when the app is forcibly logged out by the server. -->
-    <string name="LoggedOutNotification_you_have_been_logged_out">V tej napravi ste bili odjavljeni iz Signala.</string>
+    <string name="LoggedOutNotification_you_have_been_logged_out">V tej napravi ste bili odjavljeni iz Picchata.</string>
 
     <!-- EnclaveFailureReminder -->
     <!-- Banner message to update app to use payments -->
@@ -3492,7 +3492,7 @@
     <!-- Row item description for refreshing contacts -->
     <string name="contact_selection_activity__missing_someone">Pogrešate koga? Poskusite osvežiti</string>
     <!-- Row item title for finding people on Picchat via your contacts -->
-    <string name="contact_selection_activity__find_people_you_know">Poiščite ljudi, ki jih poznate, v Signalu</string>
+    <string name="contact_selection_activity__find_people_you_know">Poiščite ljudi, ki jih poznate, v Picchatu</string>
     <!-- Row item description asking users for access to their contacts to find people they know -->
     <string name="contact_selection_activity__allow_access_to_contacts">Dovolite dostop do svojih stikov</string>
     <!-- Row header title for more section -->
@@ -3533,7 +3533,7 @@
     <!-- Dialog title asking users for contact permission -->
     <string name="ContactSelectionListFragment_allow_access_contacts">Omogoči dostop do stikov</string>
     <!-- Dialog description that will explain the steps needed to give contact permissions -->
-    <string name="ContactSelectionListFragment_to_find_people">Za iskanje ljudi, ki jih poznate, v Signalu:</string>
+    <string name="ContactSelectionListFragment_to_find_people">Za iskanje ljudi, ki jih poznate, v Picchatu:</string>
     <!-- Text on button prompting users to give Picchat contact permissions -->
     <string name="ContactSelectionListFragment__allow_access">Dovoli dostop</string>
     <!-- Text on button to dismiss Picchat\'s request for contact permissions -->
@@ -3932,7 +3932,7 @@
         <item>Drugo</item>
     </string-array>
     <!-- Subject of email when submitting debug logs to help debug slow notifications -->
-    <string name="DebugLogsPromptDialogFragment__signal_android_support_request">Signalova sistemska zabeležba v sistemu Android</string>
+    <string name="DebugLogsPromptDialogFragment__signal_android_support_request">Picchatova sistemska zabeležba v sistemu Android</string>
     <!-- Action to submit logs and take user to send an e-mail -->
     <string name="DebugLogsPromptDialogFragment__submit">Oddaj</string>
     <!-- Action to decline to submit logs -->
@@ -4049,7 +4049,7 @@
     <string name="PaymentsHomeFragment__payments_is_not_available_in_your_region">Plačila v vaši regiji niso na voljo.</string>
     <string name="PaymentsHomeFragment__could_not_enable_payments">Plačil ni bilo mogoče vključiti. Poskusite znova kasneje.</string>
     <string name="PaymentsHomeFragment__deactivate_payments_question">Ali res želite deaktivirati plačila?</string>
-    <string name="PaymentsHomeFragment__you_will_not_be_able_to_send">Če boste deaktivirali plačila, ne boste več mogli pošiljati ali prejemati MobileCoinov preko Signala.</string>
+    <string name="PaymentsHomeFragment__you_will_not_be_able_to_send">Če boste deaktivirali plačila, ne boste več mogli pošiljati ali prejemati MobileCoinov preko Picchata.</string>
     <string name="PaymentsHomeFragment__deactivate">Deaktiviraj</string>
     <string name="PaymentsHomeFragment__continue">Nadaljuj</string>
     <string name="PaymentsHomeFragment__balance_is_not_currently_available">Stanje trenutno ni na voljo.</string>
@@ -4061,7 +4061,7 @@
     <string name="PaymentsHomeFragment__you_can_use_signal_to_send_and">Picchat lahko uporabljate za pošiljanje in prejemanje MobileCoinov. Vsa plačila so izvedena v skladu s Pogoji uporabe za MobileCoin in MobileCoin Wallet. Morda boste naleteli na nekatere težave, plačil ali stanja, ki jih boste morda izgubili, pa ne bo mogoče povrniti. </string>
     <string name="PaymentsHomeFragment__activate">Aktiviraj</string>
     <string name="PaymentsHomeFragment__view_mobile_coin_terms">Pogoji MobileCoin</string>
-    <string name="PaymentsHomeFragment__payments_not_available">Plačila v Signalu niso več na voljo. Še vedno lahko prenesete sredstva v menjalnico, ne morete pa več pošiljati in prejemati plačil ali dodajati sredstev.</string>
+    <string name="PaymentsHomeFragment__payments_not_available">Plačila v Picchatu niso več na voljo. Še vedno lahko prenesete sredstva v menjalnico, ne morete pa več pošiljati in prejemati plačil ali dodajati sredstev.</string>
 
   <!-- Removed by excludeNonTranslatables <string name="PaymentsHomeFragment__mobile_coin_terms_url" translatable="false">https://www.mobilecoin.com/terms-of-use.html</string> -->
     <!-- Alert dialog title which shows up after a payment to turn on payment lock -->
@@ -4263,7 +4263,7 @@
     <!-- Menu item on a message in a group chat. Opens the 1:1 chat with the person who sent the message, with that message quoted and ready to reply to. -->
     <string name="conversation_selection__menu_reply_directly">Neposreden odgovor</string>
     <!-- Toast shown after tapping "Reply directly" on a group message whose author can\'t receive direct replies -->
-    <string name="ConversationFragment_reply_directly_not_supported">Ta uporabnik uporablja različico Signala, ki ne podpira neposrednih odgovorov</string>
+    <string name="ConversationFragment_reply_directly_not_supported">Ta uporabnik uporablja različico Picchata, ki ne podpira neposrednih odgovorov</string>
     <!-- Button to edit a message; Action item with hyphenation. Translation can use soft hyphen - Unicode U+00AD -->
     <string name="conversation_selection__menu_edit">Uredi</string>
     <!-- Button to save a message attachment (image, file etc.); Action item with hyphenation. Translation can use soft hyphen - Unicode U+00AD  -->
@@ -4398,11 +4398,11 @@
     <!-- reminder_header -->
     <string name="reminder_header_service_outage_text">Prihaja do tehničnih težav v omrežju Picchat. Ekipa vzdrževalcev se trudi, da bodo čimprej odpravljene.</string>
     <!-- Body text of a banner that will show at the top of the chat list when we temporarily cannot process the user\'s contacts -->
-    <string name="reminder_cds_warning_body">Signalovo odkrivanje zasebnih stikov začasno ne more obdelati stikov v vašem telefonu.</string>
+    <string name="reminder_cds_warning_body">Picchatovo odkrivanje zasebnih stikov začasno ne more obdelati stikov v vašem telefonu.</string>
     <!-- Label for a button in a banner to learn more about why we temporarily can\'t process the user\'s contacts -->
     <string name="reminder_cds_warning_learn_more">Preberite več</string>
     <!-- Body text of a banner that will show at the top of the chat list when the user has so many contacts that we cannot ever process them -->
-    <string name="reminder_cds_permanent_error_body">Signalovo odkrivanje zasebnih stikov ne more obdelati stikov v vašem telefonu.</string>
+    <string name="reminder_cds_permanent_error_body">Picchatovo odkrivanje zasebnih stikov ne more obdelati stikov v vašem telefonu.</string>
     <!-- Label for a button in a banner to learn more about why we cannot process the user\'s contacts -->
     <string name="reminder_cds_permanent_error_learn_more">Preberite več</string>
 
@@ -4440,7 +4440,7 @@
     <string name="CreateKbsPinFragment__create_a_new_pin">Ustvari nov PIN</string>
     <string name="CreateKbsPinFragment__you_can_choose_a_new_pin_as_long_as_this_device_is_registered">PIN lahko spreminjate dokler je naprava registrirana.</string>
     <string name="CreateKbsPinFragment__create_your_pin">Ustvarite svoj PIN</string>
-    <string name="CreateKbsPinFragment__pins_can_help_you_restore_your_account">PIN koda vam lahko pomaga obnoviti račun in ohraniti podatke v Signalu šifrirane. </string>
+    <string name="CreateKbsPinFragment__pins_can_help_you_restore_your_account">PIN koda vam lahko pomaga obnoviti račun in ohraniti podatke v Picchatu šifrirane. </string>
     <string name="CreateKbsPinFragment__choose_a_stronger_pin">Izberite močnejši PIN</string>
 
     <!-- ConfirmKbsPinFragment -->
@@ -4456,7 +4456,7 @@
 
     <!-- KbsSplashFragment -->
     <string name="KbsSplashFragment__introducing_pins">Predstavljamo vam PIN!</string>
-    <string name="KbsSplashFragment__pins_keep_information_stored_with_signal_encrypted">S kodo PIN zavarujete podatke shranjene na Signalu s šifriranjem, tako da so dostopni le vam. Vaš profil, nastavitve in stiki bodo ob ponovni namestitvi aplikacije Picchat obnovljeni. Vnos PINa ob vsakokratnem zagonu aplikacije ne bo potreben.</string>
+    <string name="KbsSplashFragment__pins_keep_information_stored_with_signal_encrypted">S kodo PIN zavarujete podatke shranjene na Picchatu s šifriranjem, tako da so dostopni le vam. Vaš profil, nastavitve in stiki bodo ob ponovni namestitvi aplikacije Picchat obnovljeni. Vnos PINa ob vsakokratnem zagonu aplikacije ne bo potreben.</string>
     <string name="KbsSplashFragment__learn_more">Več o tem…</string>
   <!-- Removed by excludeNonTranslatables <string name="KbsSplashFragment__learn_more_link" translatable="false">https://support.signal.org/hc/articles/360007059792</string> -->
     <string name="KbsSplashFragment__registration_lock_equals_pin">PIN = koda za zaklep registracije</string>
@@ -4530,7 +4530,7 @@
 
     <!-- KBS Megaphone -->
     <string name="KbsMegaphone__create_a_pin">Ustvari PIN</string>
-    <string name="KbsMegaphone__pins_keep_information_thats_stored_with_signal_encrytped">PIN zavaruje informacije shranjene na Signalu z uporabo šifriranja.</string>
+    <string name="KbsMegaphone__pins_keep_information_thats_stored_with_signal_encrytped">PIN zavaruje informacije shranjene na Picchatu z uporabo šifriranja.</string>
     <string name="KbsMegaphone__create_pin">Ustvari PIN</string>
 
     <!-- CallNotificationBuilder -->
@@ -4553,7 +4553,7 @@
     <!-- Notification body shown when a call was answered from a watch or other device but Picchat needs microphone permission before it can connect -->
     <string name="CallNotificationBuilder__to_answer_this_call_allow_signal_access_to_your_microphone">Za prevzem tega klica omogočite aplikaciji Picchat dostop do svojega mikrofona.</string>
     <!-- Notification body shown during a call when Android blocked microphone access because Picchat was in the background -->
-    <string name="CallNotificationBuilder__the_other_person_cant_hear_you_until_you_open_signal">Druga oseba vas ne sliši, dokler ne odprete Signala.</string>
+    <string name="CallNotificationBuilder__the_other_person_cant_hear_you_until_you_open_signal">Druga oseba vas ne sliši, dokler ne odprete Picchata.</string>
     <string name="enter_backup_passphrase_dialog__backup_passphrase">Geslo varnostne kopije</string>
     <string name="backup_enable_dialog__backups_will_be_saved_to_external_storage_and_encrypted_with_the_passphrase_below_you_must_have_this_passphrase_in_order_to_restore_a_backup">Varnostne kopije bodo shranjene na zunanji pomnilnik in šifrirane s spodnjim geslom. Za obnovitev varnostne kopije morate poznati to geslo.</string>
     <string name="backup_enable_dialog__you_must_have_this_passphrase">Za obnovo iz varnostne kopije morate poznati to geslo.</string>
@@ -4579,7 +4579,7 @@
     <string name="BackupDialog_passphrase_was_not_correct">Geslo ni bilo pravilno</string>
     <string name="LocalBackupJob_creating_signal_backup">Ustvarjanje varnostne kopije Picchat …</string>
     <!-- Title for progress notification shown in a system notification while verifying a recent backup. -->
-    <string name="LocalBackupJob_verifying_signal_backup">Preverjanje Signalove varnostne kopije …</string>
+    <string name="LocalBackupJob_verifying_signal_backup">Preverjanje Picchatove varnostne kopije …</string>
     <string name="LocalBackupJobApi29_backup_failed">Izdelava varnostne kopije ni uspela</string>
     <string name="LocalBackupJobApi29_your_backup_directory_has_been_deleted_or_moved">Mapa za varnostne kopije je bila izbrisana ali premaknjena.</string>
     <string name="LocalBackupJobApi29_your_backup_file_is_too_large">Vaša varnostna kopija je prevelika za to shrambo.</string>
@@ -4610,7 +4610,7 @@
     <!-- Title text shown when Picchat is locked and needs to be unlocked -->
     <string name="prompt_passphrase_activity__unlock_signal">Odkleni Picchat</string>
     <!-- Description text explaining how to unlock Picchat -->
-    <string name="prompt_passphrase_activity__use_your_android_device">Za odklepanje Signala uporabite nastavitve zaklepanja vaše naprave Android.</string>
+    <string name="prompt_passphrase_activity__use_your_android_device">Za odklepanje Picchata uporabite nastavitve zaklepanja vaše naprave Android.</string>
     <!-- Text shown in a dialog that further explains how to unlock Picchat by using the same unlocking methods that are used to unlock their own device -->
     <string name="prompt_passphrase_activity__screen_lock_is_on">Zaklepanje zaslona je vklopljeno in Picchat je zaščiten z nastavitvami zaklepanja naprave. Picchat odklepajte na enak način, kot običajno odklepate svoj telefon, in sicer z odklepanjem z obrazom, prstnim odtisom, PIN kodo, geslom ali vzorcem.</string>
     <!-- Button in a dialog that will contact Picchat support if pressed -->
@@ -4641,7 +4641,7 @@
     <!-- Title of the confirmation dialog shown when deleting app data from a linked device -->
     <string name="LinkedDeviceAccountSettingsFragment__delete_app_data_question">Želite izbrisati podatke aplikacije?</string>
     <!-- Message of the confirmation dialog explaining that only this device\'s data is deleted, not the account -->
-    <string name="LinkedDeviceAccountSettingsFragment__this_will_delete_all_data_and_messages">To bo izbrisalo vse podatke in sporočila iz aplikacije Picchat v tej napravi. Vaš račun v Signalu in podatki v primarni napravi ali drugih povezanih napravah ne bodo izbrisani. Aplikacija se bo zaprla, ko bo postopek končan.</string>
+    <string name="LinkedDeviceAccountSettingsFragment__this_will_delete_all_data_and_messages">To bo izbrisalo vse podatke in sporočila iz aplikacije Picchat v tej napravi. Vaš račun v Picchatu in podatki v primarni napravi ali drugih povezanih napravah ne bodo izbrisani. Aplikacija se bo zaprla, ko bo postopek končan.</string>
 
     <!-- LinkedDeviceAccountLearnMoreBottomSheet -->
     <!-- Emphasized lead-in phrase shown in bold at the start of the learn more sheet body. Must appear verbatim within LinkedDeviceAccountLearnMoreBottomSheet__linked_devices_let_you_access. -->
@@ -4700,7 +4700,7 @@
     <string name="DeviceTransferSetup__on_the_wifi_direct_screen_remove_all_remembered_groups_and_unlink_any_invited_or_connected_devices">V nastavitvah za WI-Fi Direct odstranite vse shranjene skupine in povabljene ali povezane naprave.</string>
     <string name="DeviceTransferSetup__wifi_direct_screen">Nastavitve Wi-Fi Direct</string>
     <string name="DeviceTransferSetup__try_turning_wifi_off_and_on_on_both_devices">Poskusite izklopiti in ponovno vklopiti Wi-Fi na obeh napravah.</string>
-    <string name="DeviceTransferSetup__make_sure_both_devices_are_in_transfer_mode">Na obeh napravah v Signalu vklopite prenos računa.</string>
+    <string name="DeviceTransferSetup__make_sure_both_devices_are_in_transfer_mode">Na obeh napravah v Picchatu vklopite prenos računa.</string>
     <string name="DeviceTransferSetup__go_to_support_page">Podporna stran za Picchat</string>
     <!-- Button text when a device transfer could not occur and to try again -->
     <string name="DeviceTransferSetup__try_again">Poskusi znova</string>
@@ -4823,7 +4823,7 @@
     <!-- GroupLinkBottomSheetDialogFragment -->
     <string name="GroupLinkBottomSheet_share_hint_requiring_approval">Kdorkoli s to povezavo lahko vidi ime in profilno sliko skupine ter zaprosi za pridružitev. Delite povezavo z ljudmi, ki jim zaupate.</string>
     <string name="GroupLinkBottomSheet_share_hint_not_requiring_approval">Kdorkoli s to povezavo lahko vidi ime in profilno sliko skupine ter se ji pridruži. Delite povezavo z ljudmi, ki jim zaupate.</string>
-    <string name="GroupLinkBottomSheet_share_via_signal">Deli preko Signala</string>
+    <string name="GroupLinkBottomSheet_share_via_signal">Deli preko Picchata</string>
     <string name="GroupLinkBottomSheet_copy">Kopiraj</string>
     <string name="GroupLinkBottomSheet_qr_code">Koda QR</string>
     <string name="GroupLinkBottomSheet_share">Deli</string>
@@ -4995,7 +4995,7 @@
     <string name="payment_info_card_about_mobilecoin">Več o MobileCoin</string>
     <string name="payment_info_card_mobilecoin_is_a_new_privacy_focused_digital_currency">MobileCoin je nova digitalna valuta s poudarkom na zasebnosti.</string>
     <string name="payment_info_card_adding_funds">Dodaj sredstva</string>
-    <string name="payment_info_card_you_can_add_funds_for_use_in">Sredstva za uporabo v Signalu lahko dodate z nakazilom MobileCoinov na naslov vaše denarnice.</string>
+    <string name="payment_info_card_you_can_add_funds_for_use_in">Sredstva za uporabo v Picchatu lahko dodate z nakazilom MobileCoinov na naslov vaše denarnice.</string>
     <string name="payment_info_card_cashing_out">Izplačilo</string>
     <string name="payment_info_card_you_can_cash_out_mobilecoin">Vaše MobileCoine si lahko kadarkoli izplačate v menjalnici, ki podpira MobileCoin, tako da naredite prenos sredstev na vaš račun v menjalnici.</string>
     <string name="payment_info_card_hide_this_card">Želite skriti to kartico?</string>
@@ -5016,12 +5016,12 @@
     <!-- DeactivateWalletFragment -->
     <string name="DeactivateWalletFragment__deactivate_wallet">Deaktiviraj denarnico</string>
     <string name="DeactivateWalletFragment__your_balance">Vaše stanje</string>
-    <string name="DeactivateWalletFragment__its_recommended_that_you">Pred deaktivacijo plačil je priporočeno, da prenesete svoja sredstva v drugo denarnico. Če jih ne boste prenesli zdaj, bodo ostala v vaši denarnici, ki je povezana s Signalom, za primer, da boste kdaj ponovno aktivirali plačila.</string>
+    <string name="DeactivateWalletFragment__its_recommended_that_you">Pred deaktivacijo plačil je priporočeno, da prenesete svoja sredstva v drugo denarnico. Če jih ne boste prenesli zdaj, bodo ostala v vaši denarnici, ki je povezana s Picchatom, za primer, da boste kdaj ponovno aktivirali plačila.</string>
     <string name="DeactivateWalletFragment__transfer_remaining_balance">Prenesi preostala sredstva</string>
     <string name="DeactivateWalletFragment__deactivate_without_transferring">Deaktiviraj brez prenosa</string>
     <string name="DeactivateWalletFragment__deactivate">Deaktiviraj</string>
     <string name="DeactivateWalletFragment__deactivate_without_transferring_question">Ali res želite deaktivacijo brez prenosa sredstev?</string>
-    <string name="DeactivateWalletFragment__your_balance_will_remain">Vaše stanje bo ostalo zabeleženo v vaši denarnici, povezani s Signalom, če bi se odločili ponovno aktivirati plačila.</string>
+    <string name="DeactivateWalletFragment__your_balance_will_remain">Vaše stanje bo ostalo zabeleženo v vaši denarnici, povezani s Picchatom, če bi se odločili ponovno aktivirati plačila.</string>
     <string name="DeactivateWalletFragment__error_deactivating_wallet">Napaka pri deaktivaciji denarnice.</string>
   <!-- Removed by excludeNonTranslatables <string name="DeactivateWalletFragment__learn_more__we_recommend_transferring_your_funds" translatable="false">https://support.signal.org/hc/articles/360057625692#payments_deactivate</string> -->
 
@@ -5458,7 +5458,7 @@
     <string name="ConversationSettingsFragment__conversation_muted_forever">Klepet je za vedno utišan</string>
     <!-- Subtitle when conversation is muted forever -->
     <string name="ConversationSettingsFragment__conversation_muted_always">Za vedno</string>
-    <string name="ConversationSettingsFragment__get_badges">S podporo Signalu si pridobite značke za svoj profil. Za več tapnite na značko.</string>
+    <string name="ConversationSettingsFragment__get_badges">S podporo Picchatu si pridobite značke za svoj profil. Za več tapnite na značko.</string>
     <!-- Error message shown when the user is trying to open a media that is not sent yet. -->
     <string name="ConversationSettingsFragment__this_media_is_not_sent_yet">Ta medij še ni poslan.</string>
     <!-- End group option in group conversation settings screen -->
@@ -5544,7 +5544,7 @@
     <!-- Snackbar message after blocking a contact -->
     <string name="NewConversationActivity__s_has_been_blocked">%1$s je bil_a blokiran_a</string>
     <!-- Error message shown when looking up a person by phone number and that phone number is not associated with a signal account -->
-    <string name="RecipientLookup_error__s_is_not_a_signal_user">%1$s ni uporabnik Signala</string>
+    <string name="RecipientLookup_error__s_is_not_a_signal_user">%1$s ni uporabnik Picchata</string>
     <!-- Accessibility label for opening the screen specific dropdown menu. -->
     <string name="NewConversationActivity__accessibility_open_top_bar_menu">Odpri meni</string>
     <!-- Error message shown in a dialog when trying to create a new group with non-signal users (e.g., unregistered or phone number only contacts) -->
@@ -5721,7 +5721,7 @@
 
     <string name="SubscribeThanksForYourSupportBottomSheetDialogFragment__thanks_for_your_support">Hvala za vašo podporo!</string>
     <!-- Subtext underneath the dialog title on the thanks sheet -->
-    <string name="SubscribeThanksForYourSupportBottomSheetDialogFragment__youve_earned_a_donor_badge">Prislužili ste si značko podpornika Signala! Prikažite jo na svojem profilu, da izrazite svojo podporo.</string>
+    <string name="SubscribeThanksForYourSupportBottomSheetDialogFragment__youve_earned_a_donor_badge">Prislužili ste si značko podpornika Picchata! Prikažite jo na svojem profilu, da izrazite svojo podporo.</string>
     <string name="SubscribeThanksForYourSupportBottomSheetDialogFragment__you_can_also">Lahko tudi</string>
     <string name="SubscribeThanksForYourSupportBottomSheetDialogFragment__become_a_montly_sustainer">postanete mesečni podpornik_ca.</string>
     <string name="SubscribeThanksForYourSupportBottomSheetDialogFragment__display_on_profile">Prikazuj na profilu</string>
@@ -5867,7 +5867,7 @@
     <!-- Gift message view title -->
     <string name="GiftMessageView__donation_on_behalf_of_s">Donacija v imenu uporabnika/-ce %1$s</string>
     <!-- Gift message view title for incoming donations -->
-    <string name="GiftMessageView__s_donated_to_signal_on">%1$s je doniral_a Signalu v vašem imenu</string>
+    <string name="GiftMessageView__s_donated_to_signal_on">%1$s je doniral_a Picchatu v vašem imenu</string>
     <!-- Gift badge redeem action label -->
     <string name="GiftMessageView__redeem">Vnovči</string>
     <!-- Gift badge view action label -->
@@ -6062,7 +6062,7 @@
 
 
     <!-- Text description in Picchat Release channel details explaining that it is the only chat from Picchat -->
-    <string name="ReleaseNotes__this_is_official_chat">To je uradni in edini klepet Signala</string>
+    <string name="ReleaseNotes__this_is_official_chat">To je uradni in edini klepet Picchata</string>
     <!-- Text description in Picchat Release channel details explaining what the channel is for -->
     <string name="ReleaseNotes__keep_up_to_date">Bodite na tekočem z novicami in obvestili o izdajah</string>
 
@@ -6562,9 +6562,9 @@
     <!-- Title for sheet shown when opening a sent gift -->
     <string name="ViewSentGiftBottomSheet__thanks_for_your_support">Hvala za vašo podporo!</string>
     <!-- Description for sheet shown when opening a redeemed gift -->
-    <string name="ViewReceivedGiftBottomSheet__s_made_a_donation_to_signal">%1$s je doniral_a Signalu v vašem imenu! Pokažite podporo Signalu na svojem profilu.</string>
+    <string name="ViewReceivedGiftBottomSheet__s_made_a_donation_to_signal">%1$s je doniral_a Picchatu v vašem imenu! Pokažite podporo Picchatu na svojem profilu.</string>
     <!-- Description for sheet shown when opening a sent gift -->
-    <string name="ViewSentGiftBottomSheet__youve_made_a_donation_to_signal">Donirali ste Signalu v imenu uporabnika_ce %1$s. Imel_a bo možnost, da svojo podporo pokaže na svojem profilu.</string>
+    <string name="ViewSentGiftBottomSheet__youve_made_a_donation_to_signal">Donirali ste Picchatu v imenu uporabnika_ce %1$s. Imel_a bo možnost, da svojo podporo pokaže na svojem profilu.</string>
     <!-- Primary action for pending gift sheet to redeem badge now -->
     <string name="ViewReceivedGiftSheet__redeem">Vnovči</string>
     <!-- Primary action for pending gift sheet to redeem badge later -->
@@ -6572,7 +6572,7 @@
     <!-- Dialog text while redeeming a gift -->
     <string name="ViewReceivedGiftSheet__redeeming_badge">Unovčenje značke …</string>
     <!-- Description text in gift thanks sheet -->
-    <string name="GiftThanksSheet__youve_made_a_donation">Donirali ste Signalu v imenu uporabnika_ce %1$s. Imel_a bo možnost, da svojo podporo pokaže na svojem profilu.</string>
+    <string name="GiftThanksSheet__youve_made_a_donation">Donirali ste Picchatu v imenu uporabnika_ce %1$s. Imel_a bo možnost, da svojo podporo pokaže na svojem profilu.</string>
     <!-- Expired gift sheet title -->
     <string name="ExpiredGiftSheetConfiguration__your_badge_has_expired">Vaša značka je potekla</string>
     <!-- Expired gift sheet top description text -->
@@ -6841,7 +6841,7 @@
     <!-- Sheet summary when subscribing -->
     <string name="GatewaySelectorBottomSheet__get_a_s_badge">Podari značko uporabniku_ci %1$s</string>
     <!-- Sheet title when giving a one-time donation -->
-    <string name="GatewaySelectorBottomSheet__donate_s_to_signal">Donirajte %1$s Signalu</string>
+    <string name="GatewaySelectorBottomSheet__donate_s_to_signal">Donirajte %1$s Picchatu</string>
     <!-- Sheet summary when giving a one-time donation -->
     <plurals name="GatewaySelectorBottomSheet__get_a_s_badge_for_d_days">
         <item quantity="one">Pridobite značko %1$s za %2$d dan</item>
@@ -6980,7 +6980,7 @@
     <!-- The title of a bottom sheet dialog that tells the user we can\'t process their contacts. -->
     <string name="CdsPermanentErrorBottomSheet_title">Vaših stikov ni mogoče obdelati</string>
     <!-- The first part of the body text in a bottom sheet dialog that tells the user we can\'t process their contacts. -->
-    <string name="CdsPermanentErrorBottomSheet_body">Število stikov v vašem telefonu presega omejitev, ki jo Picchat lahko obdela. Če želite najti stike v Signalu, razmislite o odstranitvi stikov ali računov v telefonu, ki sinhronizirajo veliko stikov.</string>
+    <string name="CdsPermanentErrorBottomSheet_body">Število stikov v vašem telefonu presega omejitev, ki jo Picchat lahko obdela. Če želite najti stike v Picchatu, razmislite o odstranitvi stikov ali računov v telefonu, ki sinhronizirajo veliko stikov.</string>
     <!-- The first part of the body text in a bottom sheet dialog that tells the user we can\'t process their contacts. -->
     <string name="CdsPermanentErrorBottomSheet_learn_more">Preberite več</string>
     <!-- A button label in a bottom sheet that will navigate the user to their contacts settings. -->
@@ -7205,7 +7205,7 @@
     <!-- Call link creation item description on calls tab -->
     <string name="CreateCallLink__share_a_link_for">Deli povezavo do klica Picchat</string>
     <!-- Text inserted when sharing a call link within Picchat. Placeholder is a call link url. -->
-    <string name="CreateCallLink__use_this_link_to_join_a_signal_call">Uporabite to povezavo, da se pridružite Signalovemu klicu: %1$s</string>
+    <string name="CreateCallLink__use_this_link_to_join_a_signal_call">Uporabite to povezavo, da se pridružite Picchatovemu klicu: %1$s</string>
 
     <!-- CallLinkInfoSheet -->
     <!-- Sheet title -->
@@ -7239,7 +7239,7 @@
     <!-- Toggle to require approval for all members before joining -->
     <string name="CreateCallLinkBottomSheetDialogFragment__require_admin_approval">Zahtevajte odobritev administratorja</string>
     <!-- Row label to share the link via Picchat -->
-    <string name="CreateCallLinkBottomSheetDialogFragment__share_link_via_signal">Deli povezavo prek Signala</string>
+    <string name="CreateCallLinkBottomSheetDialogFragment__share_link_via_signal">Deli povezavo prek Picchata</string>
     <!-- Row label to copy the link to the clipboard -->
     <string name="CreateCallLinkBottomSheetDialogFragment__copy_link">Kopiraj povezavo</string>
     <!-- Row label to share the link with the external share sheet -->
@@ -7297,7 +7297,7 @@
     <!-- Body of a dialog that is displayed when the username we looked up could not be found and we also could not parse the username. -->
     <string name="UsernameLinkSettings_qr_result_not_found_no_username">Tega uporabnika ni bilo mogoče najti.</string>
     <!-- Shown on the generated username qr code image to explain how to use it. -->
-    <string name="UsernameLinkSettings_scan_this_qr_code">S svojim telefonom skeniraj to QR kodo in klepetaj z mano na Signalu.</string>
+    <string name="UsernameLinkSettings_scan_this_qr_code">S svojim telefonom skeniraj to QR kodo in klepetaj z mano na Picchatu.</string>
 
 
     <!-- PendingParticipantsView -->
@@ -7385,7 +7385,7 @@
     <!-- Feature bullet: save on-device storage -->
     <string name="BackupUpsellBottomSheet__save_on_device_storage">Prihranite prostor v svoji napravi</string>
     <!-- Feature bullet: thanks for supporting Picchat -->
-    <string name="BackupUpsellBottomSheet__thanks_for_supporting">Hvala za podporo Signalu</string>
+    <string name="BackupUpsellBottomSheet__thanks_for_supporting">Hvala za podporo Picchatu</string>
     <!-- Primary button for the upsell bottom sheet. The %s is replaced by the subscription price, e.g. "$1.99/month" -->
     <string name="BackupUpsellBottomSheet__subscribe_for">Naročite se za %1$s/mesec</string>
     <!-- Secondary/dismiss button for the upsell bottom sheet -->
@@ -7412,7 +7412,7 @@
     <string name="InactivePrimary__got_it">Razumem</string>
 
     <!-- Text describing how to restore a backup displayed on the on-device backups screen -->
-    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"Za obnovo varnostne kopije morate najprej namestiti novo kopijo Signala. Nato odprite aplikacijo, tapnite »Obnovi varnostno kopijo« in poiščite mapo varnostne kopije."</string>
+    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"Za obnovo varnostne kopije morate najprej namestiti novo kopijo Picchata. Nato odprite aplikacijo, tapnite »Obnovi varnostno kopijo« in poiščite mapo varnostne kopije."</string>
     <!-- Body of a dialog shown when turning on on-device backups while "Optimize Picchat storage" is enabled, warning that optimized media won\'t be included -->
     <string name="OnDeviceBackupsScreen__you_have_optimize_signal_storage_on">Vklopljeno imate možnost »Optimiziraj pomnilnik Picchat«. Če želite v varnostno kopijo na svoji napravi shraniti vse medije, izklopite to nastavitev.</string>
     <!-- Dialog action that takes the user to the "Optimize Picchat storage" setting -->
@@ -7513,7 +7513,7 @@
     <!-- Dialog body for not found username -->
     <string name="FindByActivity__s_is_not_a_signal_user">\"%1$s\" ni uporabnik_ca storitve Picchat. Preverite uporabniško ime in poskusite znova.</string>
     <!-- Dialog body for not found phone number -->
-    <string name="FindByActivity__s_is_not_a_signal_user_would">%1$s ni uporabnik_ca Signala. Želite povabiti to številko?</string>
+    <string name="FindByActivity__s_is_not_a_signal_user_would">%1$s ni uporabnik_ca Picchata. Želite povabiti to številko?</string>
     <!-- Dialog action to invite the phone number to Picchat -->
     <string name="FindByActivity__invite">Povabi</string>
     <!-- Button label for a button that will launch a camera to scan a username QR code -->
@@ -7539,7 +7539,7 @@
     <!-- Title displayed at the top of the screen -->
     <string name="NicknameActivity__nickname">Vzdevek</string>
     <!-- Subtitle displayed under title -->
-    <string name="NicknameActivity__nicknames_amp_notes">Vzdevki in zaznamki so shranjeni v Signalu in šifrirani od konca do konca. Vidni so samo vam.</string>
+    <string name="NicknameActivity__nicknames_amp_notes">Vzdevki in zaznamki so shranjeni v Picchatu in šifrirani od konca do konca. Vidni so samo vam.</string>
     <!-- Field label for given name -->
     <string name="NicknameActivity__first_name">Ime</string>
     <!-- Content description for first name clear button -->
@@ -7647,7 +7647,7 @@
     <!-- Dialog title when a backup redemption fails -->
     <string name="BackupAlertBottomSheet__couldnt_redeem_your_backups_subscription">Nismo mogli unovčiti vaše naročnine na varnostne kopije</string>
     <!-- Dialog text for when a backup fails to be created and ways to fix it -->
-    <string name="BackupAlertBottomSheet__an_error_occurred">Zgodila se je napaka in varnostnega kopiranja ni bilo mogoče dokončati. Prepričajte se, da uporabljate najnovejšo različico Signala, in poskusite znova. Če se ta težava nadaljuje, se obrnite na podporo.</string>
+    <string name="BackupAlertBottomSheet__an_error_occurred">Zgodila se je napaka in varnostnega kopiranja ni bilo mogoče dokončati. Prepričajte se, da uporabljate najnovejšo različico Picchata, in poskusite znova. Če se ta težava nadaljuje, se obrnite na podporo.</string>
     <!-- Dialog text for when a backup fails to be created and ways to fix it. Used for out of remote storage space error. -->
     <string name="BackupAlertBottomSheet__an_error_occurred_and">Zgodila se je napaka in varnostnega kopiranja ni bilo mogoče dokončati. Če se ta težava nadaljuje, se obrnite na podporo.</string>
     <!-- Dialog action button that will allow you to check for any Picchat version updates -->
@@ -7729,7 +7729,7 @@
     <!-- Text displayed when a backup could not be completed -->
     <string name="BackupStatusRow__your_last_backup">Zadnje varnostne kopije ni bilo mogoče dokončati. Prepričajte se, da je vaš telefon povezan na Wi-Fi, in tapnite \"Izdelaj varnostno kopijo\", da poskusite znova.</string>
     <!-- Text displayed when a backup could not be completed and to check that they are on the latest version of Picchat -->
-    <string name="BackupStatusRow__your_last_backup_latest_version">Zadnje varnostne kopije ni bilo mogoče dokončati. Prepričajte se, da uporabljate najnovejšo različico Signala, in poskusite znova.</string>
+    <string name="BackupStatusRow__your_last_backup_latest_version">Zadnje varnostne kopije ni bilo mogoče dokončati. Prepričajte se, da uporabljate najnovejšo različico Picchata, in poskusite znova.</string>
     <!-- Text displayed when a backup file exceeds the storage limit during upload. -->
     <string name="BackupStatusRow__backup_file_too_large">Število vaših sporočil presega omejitev shrambe. Izbrišite nekaj sporočil in poskusite znova.</string>
     <!-- Text displayed when we\'re not backing up all messages. The placeholder represents the cutoff date for the messages we\'re backing up. -->
@@ -7874,9 +7874,9 @@
     <!-- Subtitle for row for canceled backup -->
     <string name="BackupsSettingsFragment__subscription_canceled">Naročnina je prekinjena</string>
     <!-- Subtitle for row for no backup ever created -->
-    <string name="BackupsSettingsFragment_automatic_backups_with_signals">Samodejno varnostno kopiranje s Signalovo varno storitvijo šifriranega shranjevanja od konca do konca.</string>
+    <string name="BackupsSettingsFragment_automatic_backups_with_signals">Samodejno varnostno kopiranje s Picchatovo varno storitvijo šifriranega shranjevanja od konca do konca.</string>
     <!-- Subtitle shown on a linked device when backups are off, directing the user to set them up on their phone -->
-    <string name="BackupsSettingsFragment__automatic_backups_get_started_on_your_phone">Samodejno varnostno kopiranje s Signalovo varno storitvijo šifriranega shranjevanja od konca do konca. Začnite v telefonu.</string>
+    <string name="BackupsSettingsFragment__automatic_backups_get_started_on_your_phone">Samodejno varnostno kopiranje s Picchatovo varno storitvijo šifriranega shranjevanja od konca do konca. Začnite v telefonu.</string>
     <!-- Subtitle for row for backups that are active but subscription not found -->
     <string name="BackupsSettingsFragment_subscription_not_found_on_this_device">"Naročnina ni bila najdena v tej napravi."</string>
     <!-- Action button label to set up backups -->
@@ -7999,7 +7999,7 @@
     <!-- Button label to re-enable backups (launches into checkout flow) -->
     <string name="RemoteBackupsSettingsFragment__reenable_backups">Ponovna vključitev varnostnih kopij</string>
     <!-- Notice displayed when backups have been disabled and deleted -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off">Varnostne kopije so bile izklopljene, vaši podatki pa izbrisani iz Signalove storitve varnega shranjevanja.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off">Varnostne kopije so bile izklopljene, vaši podatki pa izbrisani iz Picchatove storitve varnega shranjevanja.</string>
     <!-- Dialog title for dialog which alerts user their optimized media will be downloaded -->
     <string name="RemoteBackupsSettingsFragment__downloading_your_backup">Prenos varnostne kopije</string>
     <!-- Dialog message for dialog which alerts user their optimized media will be downloaded -->
@@ -8070,17 +8070,17 @@
     <!-- Button label to see more details about redemption error -->
     <string name="RemoteBackupsSettingsFragment__details">Podrobnosti</string>
     <!-- Text displayed when there was an error deleting backup -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_but_there_was_an_error">Varnostne kopije so bile izklopljene, vendar je prišlo do napake pri brisanju vaših podatkov iz Signalove storitve varnega shranjevanja.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_but_there_was_an_error">Varnostne kopije so bile izklopljene, vendar je prišlo do napake pri brisanju vaših podatkov iz Picchatove storitve varnega shranjevanja.</string>
     <!-- Text displayed as the title in a card when backup fails to delete -->
     <string name="RemoteBackupsSettingsFragment__failed_to_delete_backup">Ni uspelo izbrisati varnostne kopije</string>
     <!-- Text displayed as the body in a card when backup fails to delete -->
     <string name="RemoteBackupsSettingsFragment__an_error_occurred_please_contact_support">Prišlo je do napake. Obrnite se na podporo uporabnikom.</string>
     <!-- Text displayed while we are processing a backup delete but are or need to download optimized media -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_your_data_will_be">Če so varnostne kopije izklopljene, se bodo vaši podatki prenesli v napravo in nato izbrisali iz Signalove storitve varnega shranjevanja.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_your_data_will_be">Če so varnostne kopije izklopljene, se bodo vaši podatki prenesli v napravo in nato izbrisali iz Picchatove storitve varnega shranjevanja.</string>
     <!-- Text displayed while we are processing a backup delete -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_and_your_data">Varnostne kopije so bile izklopljene, vaši podatki pa bodo izbrisani iz Signalove storitve varnega shranjevanja.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_and_your_data">Varnostne kopije so bile izklopljene, vaši podatki pa bodo izbrisani iz Picchatove storitve varnega shranjevanja.</string>
     <!-- Text displayed after we have deleted a user\'s backup -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_and_your_data_has_been_deleted">Varnostne kopije so bile izklopljene, vaši podatki pa izbrisani iz Signalove storitve varnega shranjevanja.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_and_your_data_has_been_deleted">Varnostne kopije so bile izklopljene, vaši podatki pa izbrisani iz Picchatove storitve varnega shranjevanja.</string>
     <!-- Text displayed when user is out of storage space. Placeholder is storage limit in human readable form (ex. 1GB) -->
     <string name="RemoteBackupsSettingsFragment__youve_reached_the_s_storage_limit">Dosegli ste omejitev shranjevanja %1$s, ki je vključena v vaš načrt varnostnega kopiranja. Sprostite prostor za varnostno kopiranje novih klepetov in medijev.</string>
     <!-- Button label to open storage management screen -->
@@ -8165,7 +8165,7 @@
 
     <!-- MessageBackupsEducationScreen -->
     <!-- Screen subtitle underneath large headline title -->
-    <string name="MessageBackupsEducationScreen__backup_your_messages_and_media">Varnostno kopirajte svoja sporočila in medije z uporabo Signalove varne, celovito šifrirane storitve shranjevanja. Nikoli ne izgubite sporočila, ko dobite nov telefon ali ponovno namestite Picchat.</string>
+    <string name="MessageBackupsEducationScreen__backup_your_messages_and_media">Varnostno kopirajte svoja sporočila in medije z uporabo Picchatove varne, celovito šifrirane storitve shranjevanja. Nikoli ne izgubite sporočila, ko dobite nov telefon ali ponovno namestite Picchat.</string>
     <!-- Backups feature label for e2e encryption -->
     <string name="MessageBackupsEducationScreen__end_to_end_encrypted">Šifrirano od konca do konca</string>
     <!-- Backups feature label for informing the user that this feature is completely optional -->
@@ -8370,7 +8370,7 @@
     <!-- Description text for storage space for paid tier media. Placeholder 1 is for byte amount, placeholder 2 is for a photo count estimate -->
     <string name="MessageBackupsTypeSelectionScreen__s_of_storage_s_photos">%1$s prostora za shranjevanje (fotografije: %2$s)</string>
     <!-- Description text for thanks -->
-    <string name="MessageBackupsTypeSelectionScreen__thanks_for_supporting_signal">Hvala za podporo Signalu!</string>
+    <string name="MessageBackupsTypeSelectionScreen__thanks_for_supporting_signal">Hvala za podporo Picchatu!</string>
     <!-- Description text for free tier media retention. Placeholder is retention day count. -->
     <plurals name="MessageBackupsTypeSelectionScreen__last_d_days_of_media">
         <item quantity="one">Zadnji %1$d dan medijev</item>
@@ -8386,7 +8386,7 @@
     <!-- Email subject when contacting support on a create backup failure -->
     <string name="BackupAlertBottomSheet_network_failure_support_email">Napaka omrežja ob izvozu varnostne kopije Picchat Android</string>
     <!-- Email filter when contacting support on a create backup failure -->
-  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android SignalBackups Export Failed</string> -->
+  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android PicchatBackups Export Failed</string> -->
 
     <!-- Title of dialog asking to submit debuglogs -->
     <string name="ContactSupportDialog_submit_debug_log">Želite poslati sistemsko zabeležbo?</string>
@@ -8492,7 +8492,7 @@
     <!-- Notification title for when user is out of remote storage -->
     <string name="Notification_backup_storage_full">Pomnilnik za shranjevanje varnostne kopije je poln</string>
     <!-- Notification body for when user is out of remote storage -->
-    <string name="Notification_youve_reached_your_backup_storage_limit">Dosegli ste omejitev shranjevanja varnostne kopije. Sprostite prostor v Signalu za nadaljevanje varnostnega kopiranja klepetov in medijev.</string>
+    <string name="Notification_youve_reached_your_backup_storage_limit">Dosegli ste omejitev shranjevanja varnostne kopije. Sprostite prostor v Picchatu za nadaljevanje varnostnega kopiranja klepetov in medijev.</string>
     <!-- Notification title for when initial backup failed -->
     <string name="Notification_backup_failed">Izdelava varnostne kopije ni uspela</string>
     <!-- Notification body for when initial backup failed -->
@@ -8608,7 +8608,7 @@
     <!-- Label for text field where user describes their call quality issue -->
     <string name="CallQualitySomethingElseScreen__describe_your_issue">Opišite svojo težavo</string>
     <!-- Privacy notice explaining that issue details will be kept private and used to improve Picchat calls -->
-    <string name="CallQualitySomethingElseScreen__privacy_notice">Prosimo, vključite vse podrobnosti, povezane s težavo. Vse, kar boste tukaj delili, bo ostalo zasebno in bo uporabljeno le za izboljšanje klicev v Signalu.</string>
+    <string name="CallQualitySomethingElseScreen__privacy_notice">Prosimo, vključite vse podrobnosti, povezane s težavo. Vse, kar boste tukaj delili, bo ostalo zasebno in bo uporabljeno le za izboljšanje klicev v Picchatu.</string>
     <!-- Button to save the call quality issue description -->
     <string name="CallQualitySomethingElseScreen__save">Shrani</string>
     <!-- Content description for the back navigation button -->
@@ -8618,7 +8618,7 @@
     <!-- Title asking user how their call was -->
     <string name="CallQualitySheet__how_was_your_call">Kakšen je bil vaš klic?</string>
     <!-- Subtitle explaining that feedback helps improve Picchat and no PII is stored -->
-    <string name="CallQualitySheet__how_was_your_call_subtitle">To nam pomaga izboljšati klice v Signalu. Osebno prepoznavni podatki ne bodo shranjeni.</string>
+    <string name="CallQualitySheet__how_was_your_call_subtitle">To nam pomaga izboljšati klice v Picchatu. Osebno prepoznavni podatki ne bodo shranjeni.</string>
     <!-- Button label indicating the call had issues -->
     <string name="CallQualitySheet__had_issues">Imel_a sem težave</string>
     <!-- Button label indicating the call was great -->
@@ -8803,7 +8803,7 @@
     <!-- Title of the safety tips screen within the verification code requested sheet -->
     <string name="SafetyTipsBottomSheet__title">Varnostni nasveti</string>
     <!-- Title of the first safety tip: don\'t respond to chats claiming to be Picchat -->
-    <string name="SafetyTipsBottomSheet__tip_1_title">Ne odgovarjajte na sporočila Signala</string>
+    <string name="SafetyTipsBottomSheet__tip_1_title">Ne odgovarjajte na sporočila Picchata</string>
     <!-- Body of the first safety tip -->
     <string name="SafetyTipsBottomSheet__tip_1_body">Picchat vas nikoli ne bo kontaktiral in vprašal za vašo registracijsko kodo, PIN kodo ali obnovitveni ključ. Nikoli ne odgovarjajte na sporočilo, ki se pretvarja, da je Picchat.</string>
     <!-- Title of the second safety tip: keep your verification code safe -->
@@ -8813,7 +8813,7 @@
     <!-- Title of the third safety tip: enable registration lock -->
     <string name="SafetyTipsBottomSheet__tip_3_title">V nastavitvah računa vklopite zaklep registracije</string>
     <!-- Body of the third safety tip -->
-    <string name="SafetyTipsBottomSheet__tip_3_body">Svoj račun zaščitite tako, da ob registraciji v Picchat poleg potrditvene kode zahtevate še vaš Signalov PIN.</string>
+    <string name="SafetyTipsBottomSheet__tip_3_body">Svoj račun zaščitite tako, da ob registraciji v Picchat poleg potrditvene kode zahtevate še vaš Picchatov PIN.</string>
     <!-- Button on the safety tips screen that opens account settings -->
     <string name="SafetyTipsBottomSheet__open_account_settings">Odpri nastavitve računa</string>
 
@@ -8899,7 +8899,7 @@
     <!-- Content description for the badge shown next to a contact that is in the phone\'s address book -->
     <string name="SelectContactScreen__in_your_contacts">V vaših stikih</string>
     <!-- Title of the prompt asking for permission to read the user\'s phone contacts -->
-    <string name="SelectContactScreen__find_people_you_know_on_signal">Poiščite ljudi, ki jih poznate, v Signalu</string>
+    <string name="SelectContactScreen__find_people_you_know_on_signal">Poiščite ljudi, ki jih poznate, v Picchatu</string>
     <!-- Explanation shown when Picchat does not have permission to read the user\'s phone contacts -->
     <string name="SelectContactScreen__allow_access_to_your_contacts">Dovolite dostop do svojih stikov. Vaši stiki so šifrirani in niso vidni storitvi Picchat.</string>
     <!-- Button that asks the system for permission to read the user\'s phone contacts -->
@@ -8915,7 +8915,7 @@
     <!-- Title of the sheet explaining how to grant contacts permission from the device settings -->
     <string name="SelectContactScreen__allow_access_to_contacts">Omogoči dostop do stikov</string>
     <!-- Subtitle of the sheet explaining how to grant contacts permission from the device settings -->
-    <string name="SelectContactScreen__to_find_people_you_know_on_signal">Za iskanje ljudi, ki jih poznate, v Signalu:</string>
+    <string name="SelectContactScreen__to_find_people_you_know_on_signal">Za iskanje ljudi, ki jih poznate, v Picchatu:</string>
     <!-- Toast shown when a selected contact can no longer be read -->
     <string name="SelectContactScreen__couldnt_open_contact">Stika ni bilo mogoče odpreti</string>
 
@@ -8970,7 +8970,7 @@
     <!-- Toast shown when there is no map app to open a shared address in -->
     <string name="SharedContactDetailsScreen__couldnt_open_maps">Zemljevida ni bilo mogoče odpreti</string>
     <!-- Subject line of an email invitation to Picchat -->
-    <string name="SharedContactDetailsScreen__join_me_on_signal">Pridruži se mi v Signalu</string>
+    <string name="SharedContactDetailsScreen__join_me_on_signal">Pridruži se mi v Picchatu</string>
 
     <!-- Title of the bottom sheet that confirms the user wants a brand new recovery key. -->
     <string name="ResetRecoveryKeyBottomSheet__reset_your_recovery_key">Ponastavite obnovitveni ključ</string>

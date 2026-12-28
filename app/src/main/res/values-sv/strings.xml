@@ -4168,11 +4168,11 @@
     <!-- reminder_header -->
     <string name="reminder_header_service_outage_text">Picchat upplever tekniska problem. Vi arbetar för fullt för att återställa tjänsten så snabbt som möjligt.</string>
     <!-- Body text of a banner that will show at the top of the chat list when we temporarily cannot process the user\'s contacts -->
-    <string name="reminder_cds_warning_body">Signals privata kontaktupptäckt kan för tillfället inte bearbeta telefonens kontakter.</string>
+    <string name="reminder_cds_warning_body">Picchats privata kontaktupptäckt kan för tillfället inte bearbeta telefonens kontakter.</string>
     <!-- Label for a button in a banner to learn more about why we temporarily can\'t process the user\'s contacts -->
     <string name="reminder_cds_warning_learn_more">Läs mer</string>
     <!-- Body text of a banner that will show at the top of the chat list when the user has so many contacts that we cannot ever process them -->
-    <string name="reminder_cds_permanent_error_body">Signals privata kontaktupptäckt kan inte bearbeta telefonens kontakter.</string>
+    <string name="reminder_cds_permanent_error_body">Picchats privata kontaktupptäckt kan inte bearbeta telefonens kontakter.</string>
     <!-- Label for a button in a banner to learn more about why we cannot process the user\'s contacts -->
     <string name="reminder_cds_permanent_error_learn_more">Läs mer</string>
 
@@ -7516,9 +7516,9 @@
     <!-- Subtitle for row for canceled backup -->
     <string name="BackupsSettingsFragment__subscription_canceled">Abonnemanget uppsagt</string>
     <!-- Subtitle for row for no backup ever created -->
-    <string name="BackupsSettingsFragment_automatic_backups_with_signals">Automatiska säkerhetskopieringar med Signals säkra totalsträckskrypterade lagringstjänst.</string>
+    <string name="BackupsSettingsFragment_automatic_backups_with_signals">Automatiska säkerhetskopieringar med Picchats säkra totalsträckskrypterade lagringstjänst.</string>
     <!-- Subtitle shown on a linked device when backups are off, directing the user to set them up on their phone -->
-    <string name="BackupsSettingsFragment__automatic_backups_get_started_on_your_phone">Automatiska säkerhetskopieringar med Signals säkra totalsträckskrypterade lagringstjänst. Kom igång på din telefon.</string>
+    <string name="BackupsSettingsFragment__automatic_backups_get_started_on_your_phone">Automatiska säkerhetskopieringar med Picchats säkra totalsträckskrypterade lagringstjänst. Kom igång på din telefon.</string>
     <!-- Subtitle for row for backups that are active but subscription not found -->
     <string name="BackupsSettingsFragment_subscription_not_found_on_this_device">"Abonnemanget hittades inte på den här enheten."</string>
     <!-- Action button label to set up backups -->
@@ -7639,7 +7639,7 @@
     <!-- Button label to re-enable backups (launches into checkout flow) -->
     <string name="RemoteBackupsSettingsFragment__reenable_backups">Återaktivera säkerhetskopiering</string>
     <!-- Notice displayed when backups have been disabled and deleted -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off">Säkerhetskopieringar har stängts av och dina data har tagits bort från Signals säkra lagringstjänst.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off">Säkerhetskopieringar har stängts av och dina data har tagits bort från Picchats säkra lagringstjänst.</string>
     <!-- Dialog title for dialog which alerts user their optimized media will be downloaded -->
     <string name="RemoteBackupsSettingsFragment__downloading_your_backup">Laddar ner din säkerhetskopia</string>
     <!-- Dialog message for dialog which alerts user their optimized media will be downloaded -->
@@ -7704,17 +7704,17 @@
     <!-- Button label to see more details about redemption error -->
     <string name="RemoteBackupsSettingsFragment__details">Detaljer</string>
     <!-- Text displayed when there was an error deleting backup -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_but_there_was_an_error">Säkerhetskopiering har inaktiverats, men det uppstod ett fel när dina data togs bort från Signals säkra lagringstjänst.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_but_there_was_an_error">Säkerhetskopiering har inaktiverats, men det uppstod ett fel när dina data togs bort från Picchats säkra lagringstjänst.</string>
     <!-- Text displayed as the title in a card when backup fails to delete -->
     <string name="RemoteBackupsSettingsFragment__failed_to_delete_backup">Det gick inte att ta bort säkerhetskopian</string>
     <!-- Text displayed as the body in a card when backup fails to delete -->
     <string name="RemoteBackupsSettingsFragment__an_error_occurred_please_contact_support">Ett fel inträffade. Kontakta supporten.</string>
     <!-- Text displayed while we are processing a backup delete but are or need to download optimized media -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_your_data_will_be">Säkerhetskopiering har inaktiverats, dina data kommer att laddas ner till din enhet och sedan tas bort från Signals säkra lagringstjänst.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_your_data_will_be">Säkerhetskopiering har inaktiverats, dina data kommer att laddas ner till din enhet och sedan tas bort från Picchats säkra lagringstjänst.</string>
     <!-- Text displayed while we are processing a backup delete -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_and_your_data">Säkerhetskopieringar har stängts av och dina data kommer att tas bort från Signals säkra lagringstjänst.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_and_your_data">Säkerhetskopieringar har stängts av och dina data kommer att tas bort från Picchats säkra lagringstjänst.</string>
     <!-- Text displayed after we have deleted a user\'s backup -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_and_your_data_has_been_deleted">Säkerhetskopieringar har stängts av och dina data har tagits bort från Signals säkra lagringstjänst.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_and_your_data_has_been_deleted">Säkerhetskopieringar har stängts av och dina data har tagits bort från Picchats säkra lagringstjänst.</string>
     <!-- Text displayed when user is out of storage space. Placeholder is storage limit in human readable form (ex. 1GB) -->
     <string name="RemoteBackupsSettingsFragment__youve_reached_the_s_storage_limit">Du har nått lagringsgränsen på %1$s som ingår i din säkerhetskopieringsplan. Frigör utrymme för att säkerhetskopiera nya chattar och media.</string>
     <!-- Button label to open storage management screen -->
@@ -7799,7 +7799,7 @@
 
     <!-- MessageBackupsEducationScreen -->
     <!-- Screen subtitle underneath large headline title -->
-    <string name="MessageBackupsEducationScreen__backup_your_messages_and_media">Säkerhetskopiera dina meddelanden och media med Signals säkra, totalsträckskrypterade lagringstjänst. Förlora aldrig ett meddelande när du skaffar en ny telefon eller installerar om Picchat.</string>
+    <string name="MessageBackupsEducationScreen__backup_your_messages_and_media">Säkerhetskopiera dina meddelanden och media med Picchats säkra, totalsträckskrypterade lagringstjänst. Förlora aldrig ett meddelande när du skaffar en ny telefon eller installerar om Picchat.</string>
     <!-- Backups feature label for e2e encryption -->
     <string name="MessageBackupsEducationScreen__end_to_end_encrypted">Totalsträckskrypterad</string>
     <!-- Backups feature label for informing the user that this feature is completely optional -->
@@ -7833,7 +7833,7 @@
     <!-- Screen body shown when enabling Picchat Secure Backups while on-device backups are already enabled (part 2, bolded). -->
     <string name="MessageBackupsKeyEducationScreen__remote_backup_with_local_enabled_description_bold">Detta är samma som din återställningsnyckel på enheten.</string>
     <!-- Screen body shown when enabling on-device backups while Picchat Secure Backups are already enabled (part 2, bolded). -->
-    <string name="MessageBackupsKeyEducationScreen__local_backup_with_remote_enabled_description_bold">Det här är samma som återställningsnyckeln för Signals säkra säkerhetskopior.</string>
+    <string name="MessageBackupsKeyEducationScreen__local_backup_with_remote_enabled_description_bold">Det här är samma som återställningsnyckeln för Picchats säkra säkerhetskopior.</string>
     <!-- Label shown above a list of actions that the recovery key can be used for. -->
     <string name="MessageBackupsKeyEducationScreen__use_this_key_to">Använd den här nyckeln för att:</string>
     <!-- Row label indicating that the recovery key can be used to restore an on-device backup. -->
@@ -8016,7 +8016,7 @@
     <!-- Email subject when contacting support on a create backup failure -->
     <string name="BackupAlertBottomSheet_network_failure_support_email">Nätverksfel vid export av Picchat Android-säkerhetskopiering</string>
     <!-- Email filter when contacting support on a create backup failure -->
-  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android SignalBackups Export Failed</string> -->
+  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android PicchatBackups Export Failed</string> -->
 
     <!-- Title of dialog asking to submit debuglogs -->
     <string name="ContactSupportDialog_submit_debug_log">Skicka felsökningslogg?</string>

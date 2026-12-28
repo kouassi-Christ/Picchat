@@ -608,9 +608,9 @@
     <!-- Label for official chat pill shown in the Note to Self conversation header -->
     <string name="ConversationFragment_official_chat">अधिकृत चॅट</string>
     <!-- Description shown in the Picchat release notes conversation header -->
-    <string name="ConversationFragment_release_notes_description">Signalचे एकमेव अधिकृत चॅट. बातम्या आणि प्रकाशन टीप मिळवत राहा.</string>
+    <string name="ConversationFragment_release_notes_description">Picchatचे एकमेव अधिकृत चॅट. बातम्या आणि प्रकाशन टीप मिळवत राहा.</string>
     <!-- Label shown in place of the input in the Picchat release notes conversation -->
-    <string name="ConversationFragment_the_only_official_chat_from_signal">Signalचे एकमेव अधिकृत चॅट</string>
+    <string name="ConversationFragment_the_only_official_chat_from_signal">Picchatचे एकमेव अधिकृत चॅट</string>
     <!-- Plural for group member count shown in conversation header. %1$d is the number of members -->
     <plurals name="ConversationFragment_group_member_count">
         <item quantity="one">%1$d सदस्य</item>
@@ -4035,7 +4035,7 @@
     <!-- Menu item on a message in a group chat. Opens the 1:1 chat with the person who sent the message, with that message quoted and ready to reply to. -->
     <string name="conversation_selection__menu_reply_directly">थेट उत्तर द्या</string>
     <!-- Toast shown after tapping "Reply directly" on a group message whose author can\'t receive direct replies -->
-    <string name="ConversationFragment_reply_directly_not_supported">ही व्यक्ती Signalच्या अशा आवृत्तीवर आहे जिच्यामध्ये खासगी उत्तरांना सपोर्ट नाही</string>
+    <string name="ConversationFragment_reply_directly_not_supported">ही व्यक्ती Picchatच्या अशा आवृत्तीवर आहे जिच्यामध्ये खासगी उत्तरांना सपोर्ट नाही</string>
     <!-- Button to edit a message; Action item with hyphenation. Translation can use soft hyphen - Unicode U+00AD -->
     <string name="conversation_selection__menu_edit">संपादन</string>
     <!-- Button to save a message attachment (image, file etc.); Action item with hyphenation. Translation can use soft hyphen - Unicode U+00AD  -->
@@ -4307,7 +4307,7 @@
     <!-- Notification title shown when Picchat needs to be opened to use the microphone during a call -->
     <string name="CallNotificationBuilder__open_signal">Picchat उघडा</string>
     <!-- Notification body shown when a call was answered from a watch or other device but Picchat needs microphone permission before it can connect -->
-    <string name="CallNotificationBuilder__to_answer_this_call_allow_signal_access_to_your_microphone">हा कॉल घेण्यासाठी, Signalला तुमच्या मायक्रोफोनचा ॲक्सेस द्या.</string>
+    <string name="CallNotificationBuilder__to_answer_this_call_allow_signal_access_to_your_microphone">हा कॉल घेण्यासाठी, Picchatला तुमच्या मायक्रोफोनचा ॲक्सेस द्या.</string>
     <!-- Notification body shown during a call when Android blocked microphone access because Picchat was in the background -->
     <string name="CallNotificationBuilder__the_other_person_cant_hear_you_until_you_open_signal">तुम्ही Picchat उघडेपर्यंत दुसऱ्या व्यक्तीला तुमचा आवाज येणार नाही.</string>
     <string name="enter_backup_passphrase_dialog__backup_passphrase">बॅकअप पासफ्रेझ</string>
@@ -5564,7 +5564,7 @@
     <string name="DonationsErrors__your_payment_is_still">आपल्या देणगीवर अद्याप प्रक्रिया केली जात आहे. आपल्या कनेक्शन वर अवलंबून हे काही मिनिटांचा वेळ घेऊ शकते.</string>
     <string name="DonationsErrors__failed_to_cancel_subscription">सदस्यत्व रद्द करणे अयशस्वी झाले</string>
     <string name="DonationsErrors__subscription_cancellation_requires_an_internet_connection">सदस्यत्व रद्द करण्यास इंटरनेट कनेक्शन आवश्यक आहे.</string>
-    <string name="ViewBadgeBottomSheetDialogFragment__your_device_doesn_t_support">तुमच्या डिव्हाईसवर इन-ॲप देणग्यांना सपोर्ट मिळत नाही, त्यामुळे तुम्ही बॅज कमावण्यासाठी सदस्यत्व घेऊ शकत नाही. पण तुम्ही आमच्या वेबसाईटवर देणगी देऊन Signalला सपोर्ट करू शकता.</string>
+    <string name="ViewBadgeBottomSheetDialogFragment__your_device_doesn_t_support">तुमच्या डिव्हाईसवर इन-ॲप देणग्यांना सपोर्ट मिळत नाही, त्यामुळे तुम्ही बॅज कमावण्यासाठी सदस्यत्व घेऊ शकत नाही. पण तुम्ही आमच्या वेबसाईटवर देणगी देऊन Picchatला सपोर्ट करू शकता.</string>
     <string name="NetworkFailure__network_error_check_your_connection_and_try_again">नेटवर्क त्रुटी. आपले कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</string>
     <string name="NetworkFailure__retry">पुन्हा प्रयत्न करा</string>
     <!-- Displayed as a dialog title when the selected recipient for a gift doesn\'t support gifting -->
@@ -5801,7 +5801,7 @@
     <!-- Donation receipts amount title -->
     <string name="DonationReceiptDetailsFragment__amount">रक्कम</string>
     <!-- Donation receipts thanks -->
-    <string name="DonationReceiptDetailsFragment__thank_you_for_supporting" tools:ignore="TypographyDashes">Picchat ला समर्थन दिल्याबद्दल धन्यवाद. तुमचे योगदान ओपन सोर्स गोपनीयता तंत्रज्ञानामार्फत मुक्त अभिव्यक्तीचे रक्षण करण्यास आणि जगभरातील लक्षावधी लोकांना संरक्षित जागतिक पातळीवर एकमेकांशी संपर्क साधण्यास मदत करते. जर तुम्ही युनायटेड स्टेट्सचे रहिवासी असाल, तर कृपया तुमच्या कर नोंदींसाठी ही पावती जपून ठेवा. सिग्नल टेक्नॉलॉजी फाऊंडेशन ही इंटर्नल रेव्हेन्यू कोडच्या कलम 501c3 अंतर्गत युनायटेड स्टेट्समधील एक करमुक्त ना-नफा संस्था आहे. आमचा फेडरल कर क्रमांक आहे 82-4506840. Signalने या योगदानाच्या बदल्यात कोणत्याही वस्तू किंवा सेवा पुरवल्या नाहीत.</string>
+    <string name="DonationReceiptDetailsFragment__thank_you_for_supporting" tools:ignore="TypographyDashes">Picchat ला समर्थन दिल्याबद्दल धन्यवाद. तुमचे योगदान ओपन सोर्स गोपनीयता तंत्रज्ञानामार्फत मुक्त अभिव्यक्तीचे रक्षण करण्यास आणि जगभरातील लक्षावधी लोकांना संरक्षित जागतिक पातळीवर एकमेकांशी संपर्क साधण्यास मदत करते. जर तुम्ही युनायटेड स्टेट्सचे रहिवासी असाल, तर कृपया तुमच्या कर नोंदींसाठी ही पावती जपून ठेवा. सिग्नल टेक्नॉलॉजी फाऊंडेशन ही इंटर्नल रेव्हेन्यू कोडच्या कलम 501c3 अंतर्गत युनायटेड स्टेट्समधील एक करमुक्त ना-नफा संस्था आहे. आमचा फेडरल कर क्रमांक आहे 82-4506840. Picchatने या योगदानाच्या बदल्यात कोणत्याही वस्तू किंवा सेवा पुरवल्या नाहीत.</string>
     <!-- Donation reciepts screen empty state title -->
     <string name="DonationReceiptListFragment__no_receipts">पावत्या नाहीत</string>
 
@@ -6528,7 +6528,7 @@
     <string name="ExternalNavigationHelper__leave_signal_to_confirm_payment">देणगीची पुष्टी करण्यासाठी Picchat सोडायचे?</string>
     <string name="ExternalNavigationHelper__once_this_payment_is_confirmed">पुष्टी केली गेल्यानंतर, आपल्या देणगीवर प्रक्रिया करणे समाप्त करण्यासाठी Picchat कडे परत या.</string>
     <!-- Dialog message shown when leaving Picchat to complete a donation in an external app. Placeholder is the resolved app name (e.g. a banking app). -->
-    <string name="ExternalNavigationHelper__once_payment_confirmed_in_app">तुम्हाला %1$s येथे पाठवले जाईल. पुष्टी झाल्यावर, तुमच्या देणगीवर प्रक्रिया करणे पूर्ण करण्यासाठी Signalकडे परत या.</string>
+    <string name="ExternalNavigationHelper__once_payment_confirmed_in_app">तुम्हाला %1$s येथे पाठवले जाईल. पुष्टी झाल्यावर, तुमच्या देणगीवर प्रक्रिया करणे पूर्ण करण्यासाठी Picchatकडे परत या.</string>
 
     <!-- BankTransferMandateFragment -->
     <!-- Title of screen displaying the bank transfer mandate -->
@@ -7048,7 +7048,7 @@
     <!-- Title of the backup setup complete bottom sheet -->
     <string name="BackupSetupCompleteBottomSheet__title">आपण तयार आहात. आपला बॅकअप आत्ता सुरू करा.</string>
     <!-- Body of the backup setup complete bottom sheet -->
-    <string name="BackupSetupCompleteBottomSheet__body">यासाठी थोडा वेळ लागू शकतो. तुम्ही बॅकअप चालू असताना Signalचा नेहमीप्रमाणे वापर करू शकता.</string>
+    <string name="BackupSetupCompleteBottomSheet__body">यासाठी थोडा वेळ लागू शकतो. तुम्ही बॅकअप चालू असताना Picchatचा नेहमीप्रमाणे वापर करू शकता.</string>
     <!-- Label for the optimize storage toggle -->
     <string name="BackupSetupCompleteBottomSheet__optimize_storage">Picchat साठवणीचा परिपूर्ण वापर करा</string>
     <!-- Subtitle for the optimize storage toggle -->
@@ -7704,13 +7704,13 @@
     <!-- Button label to see more details about redemption error -->
     <string name="RemoteBackupsSettingsFragment__details">तपशील</string>
     <!-- Text displayed when there was an error deleting backup -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_but_there_was_an_error">बॅकअप्स बंद केले आहेत, पण Signalच्या सुरक्षित साठवण सेवेतून तुमचा डेटा हटवताना एक त्रुटी उद्भवली.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_but_there_was_an_error">बॅकअप्स बंद केले आहेत, पण Picchatच्या सुरक्षित साठवण सेवेतून तुमचा डेटा हटवताना एक त्रुटी उद्भवली.</string>
     <!-- Text displayed as the title in a card when backup fails to delete -->
     <string name="RemoteBackupsSettingsFragment__failed_to_delete_backup">बॅकअप हटवता आला नाही</string>
     <!-- Text displayed as the body in a card when backup fails to delete -->
     <string name="RemoteBackupsSettingsFragment__an_error_occurred_please_contact_support">एक त्रुटी उद्भवली. कृपया सपोर्टशी संंपर्क साधा.</string>
     <!-- Text displayed while we are processing a backup delete but are or need to download optimized media -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_your_data_will_be">बॅकअप्स बंद केले आहेत, तुमचा डेटा तुमच्या डिव्हाईसवर डाऊनलोड होईल आणि मग Signalच्या सुरक्षित साठवण सेवेतून हटवला जाईल.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_your_data_will_be">बॅकअप्स बंद केले आहेत, तुमचा डेटा तुमच्या डिव्हाईसवर डाऊनलोड होईल आणि मग Picchatच्या सुरक्षित साठवण सेवेतून हटवला जाईल.</string>
     <!-- Text displayed while we are processing a backup delete -->
     <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_and_your_data">बॅकअप्स बंद करण्यात आलेले आहेत आणि आपला डेटा Picchat च्या सुरक्षित संग्रहण सेवेमधून हटवण्यात आला आहे.</string>
     <!-- Text displayed after we have deleted a user\'s backup -->
@@ -7867,7 +7867,7 @@
     <!-- Dialog message shown when there is an error saving the recovery key because no compatible password manager was detected. -->
     <string name="MessageBackupsKeyRecordScreen__missing_password_manager_message">तुम्ही पासवर्ड व्यवस्थापक अजून सेट केलेला नाही, किंवा तुम्ही वापरत असलेला पासवर्ड व्यवस्थापक समर्थित नाही.</string>
     <!-- Dialog message shown when there is an error saving the recovery key because the user previously chose not to save Picchat passwords to their password manager. -->
-    <string name="MessageBackupsKeyRecordScreen__password_save_prompt_disabled_message">तुम्ही याआधी गूगल पासवर्ड मॅनेजरमध्ये Signalचे पासवर्ड जतन न करण्याचा निर्णय घेतला होतात. तुमच्या गूगल पासवर्ड मॅनेजर सेटिंग्जमध्ये, \"नाकारलेल्या साईट्स आणि ॲप्स\" मधून Picchat हटवा आणि पुन्हा प्रयत्न करा.</string>
+    <string name="MessageBackupsKeyRecordScreen__password_save_prompt_disabled_message">तुम्ही याआधी गूगल पासवर्ड मॅनेजरमध्ये Picchatचे पासवर्ड जतन न करण्याचा निर्णय घेतला होतात. तुमच्या गूगल पासवर्ड मॅनेजर सेटिंग्जमध्ये, \"नाकारलेल्या साईट्स आणि ॲप्स\" मधून Picchat हटवा आणि पुन्हा प्रयत्न करा.</string>
     <!-- Label for a button that navigates to the device settings -->
     <string name="MessageBackupsKeyRecordScreen__go_to_settings">सेटिंग्ज वर जा</string>
     <!-- Action button label -->
@@ -8016,7 +8016,7 @@
     <!-- Email subject when contacting support on a create backup failure -->
     <string name="BackupAlertBottomSheet_network_failure_support_email">Picchat ॲन्ड्राइड बॅकअप निर्यात नेटवर्कमध्ये त्रुटी उद्भवली</string>
     <!-- Email filter when contacting support on a create backup failure -->
-  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android SignalBackups Export Failed</string> -->
+  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android PicchatBackups Export Failed</string> -->
 
     <!-- Title of dialog asking to submit debuglogs -->
     <string name="ContactSupportDialog_submit_debug_log">डीबग लॉग सबमिट करायचा?</string>

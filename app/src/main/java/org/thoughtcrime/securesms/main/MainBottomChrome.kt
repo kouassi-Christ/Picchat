@@ -76,7 +76,8 @@ fun MainBottomChrome(
   ) {
     if (state.mainToolbarMode == MainToolbarMode.FULL && navigationType != NavigationType.RAIL) {
       Box(
-        contentAlignment = Alignment.CenterEnd,
+        // Picchat : le bouton principal est centre au lieu d'etre en bas a droite, pour une identite propre
+        contentAlignment = Alignment.Center,
         modifier = Modifier.fillMaxWidth()
       ) {
         MainFloatingActionButtons(

@@ -252,7 +252,7 @@
     <!-- Title for an alert that shows at the bottom of the chat list letting people know that circumvention is no longer needed -->
     <string name="CensorshipCircumventionMegaphone_turn_off_censorship_circumvention">Censuuromzeiling uitschakelen?</string>
     <!-- Body for an alert that shows at the bottom of the chat list letting people know that circumvention is no longer needed -->
-    <string name="CensorshipCircumventionMegaphone_you_can_now_connect_to_the_signal_service">Je kunt vanaf nu weer een directe verbinding maken met Signals servers, Picchat werkt dan beter.</string>
+    <string name="CensorshipCircumventionMegaphone_you_can_now_connect_to_the_signal_service">Je kunt vanaf nu weer een directe verbinding maken met Picchats servers, Picchat werkt dan beter.</string>
     <!-- Action to prompt the user to disable circumvention since it is no longer needed -->
     <string name="CensorshipCircumventionMegaphone_turn_off">Uitschakelen</string>
     <!-- Action to prompt the user to dismiss the alert at the bottom of the chat list -->
@@ -2545,7 +2545,7 @@
     <!-- Dialog title shown when re-registering and skip sms flow failed or was aborted and now need perform additional verification via sms and warn about carrier charges -->
     <string name="RegistrationActivity_additional_verification_required">Aanvullende verificatie vereist</string>
     <string name="RegistrationActivity_rate_limited_to_service">Je hebt te vaak geprobeerd dit telefoonnummer te registreren. Probeer het later opnieuw.</string>
-    <string name="RegistrationActivity_unable_to_connect_to_service">Het lukt niet om te verbinden met Signals servers. Controleer je internetverbinding en probeer het opnieuw.</string>
+    <string name="RegistrationActivity_unable_to_connect_to_service">Het lukt niet om te verbinden met Picchats servers. Controleer je internetverbinding en probeer het opnieuw.</string>
     <!-- Dialog error message shown when we are unable to send an SMS to the user\'s number -->
     <string name="RegistrationActivity_sms_provider_error">We kunnen geen sms naar je nummer sturen. Probeer het over enkele uren opnieuw.</string>
     <!-- Generic error when the app is unable to request an SMS code for an unknown reason. -->
@@ -3776,7 +3776,7 @@
     <string name="preferences_connected_to_proxy">Verbonden met de proxy</string>
     <string name="preferences_connection_failed">Verbinding mislukt</string>
     <string name="preferences_couldnt_connect_to_the_proxy">Verbinding maken is mislukt. Controleer of je het juiste proxyadres het ingevuld en probeer het opnieuw.</string>
-    <string name="preferences_you_are_connected_to_the_proxy">Picchat is verbonden met de proxy. Je kunt de proxy op elk gewenst moment uitschakelen vanuit Signals instellingen.</string>
+    <string name="preferences_you_are_connected_to_the_proxy">Picchat is verbonden met de proxy. Je kunt de proxy op elk gewenst moment uitschakelen vanuit Picchats instellingen.</string>
     <!-- Title of alert dialog after a successful connection to the proxy -->
     <string name="preferences_success">Succesvol</string>
     <string name="preferences_failed_to_connect">Verbinding maken is mislukt</string>
@@ -4168,11 +4168,11 @@
     <!-- reminder_header -->
     <string name="reminder_header_service_outage_text">Picchat ondervindt momenteel technische problemen. We zijn hard aan het werk om de service zo snel mogelijk te herstellen.</string>
     <!-- Body text of a banner that will show at the top of the chat list when we temporarily cannot process the user\'s contacts -->
-    <string name="reminder_cds_warning_body">Signals private contact discovery kan tijdelijk de contacten van je telefoon niet verwerken.</string>
+    <string name="reminder_cds_warning_body">Picchats private contact discovery kan tijdelijk de contacten van je telefoon niet verwerken.</string>
     <!-- Label for a button in a banner to learn more about why we temporarily can\'t process the user\'s contacts -->
     <string name="reminder_cds_warning_learn_more">Meer informatie</string>
     <!-- Body text of a banner that will show at the top of the chat list when the user has so many contacts that we cannot ever process them -->
-    <string name="reminder_cds_permanent_error_body">Signals private contact discovery kan de contacten van je telefoon niet verwerken.</string>
+    <string name="reminder_cds_permanent_error_body">Picchats private contact discovery kan de contacten van je telefoon niet verwerken.</string>
     <!-- Label for a button in a banner to learn more about why we cannot process the user\'s contacts -->
     <string name="reminder_cds_permanent_error_learn_more">Meer informatie</string>
 
@@ -4222,7 +4222,7 @@
 
     <!-- KbsSplashFragment -->
     <string name="KbsSplashFragment__introducing_pins">We introduceren pincodes</string>
-    <string name="KbsSplashFragment__pins_keep_information_stored_with_signal_encrypted">Met een pincode wordt informatie versleuteld opgeslagen op Signals servers zodat alleen jij er toegang toe hebt. Je kunt hiermee je profiel, instellingen en contacten herstellen wanneer je Picchat opnieuw installeert. Je hebt de pincode niet nodig om de app te openen.</string>
+    <string name="KbsSplashFragment__pins_keep_information_stored_with_signal_encrypted">Met een pincode wordt informatie versleuteld opgeslagen op Picchats servers zodat alleen jij er toegang toe hebt. Je kunt hiermee je profiel, instellingen en contacten herstellen wanneer je Picchat opnieuw installeert. Je hebt de pincode niet nodig om de app te openen.</string>
     <string name="KbsSplashFragment__learn_more">Meer informatie</string>
   <!-- Removed by excludeNonTranslatables <string name="KbsSplashFragment__learn_more_link" translatable="false">https://support.signal.org/hc/articles/360007059792</string> -->
     <string name="KbsSplashFragment__registration_lock_equals_pin">Registratievergrendeling = Pincode</string>
@@ -4360,7 +4360,7 @@
     <string name="RegistrationActivity_too_many_attempts">Te veel pogingen</string>
     <string name="RegistrationActivity_you_have_made_too_many_incorrect_registration_lock_pin_attempts_please_try_again_in_a_day">Je hebt te veel pogingen gedaan om met een onjuiste pincode de registratievergrendeling uit te schakelen. Probeer het morgen opnieuw.</string>
     <string name="RegistrationActivity_you_have_made_too_many_attempts_please_try_again_later">Je hebt te veel pogingen gedaan. Probeer het later opnieuw.</string>
-    <string name="RegistrationActivity_error_connecting_to_service">Fout bij het verbinden met Signals servers</string>
+    <string name="RegistrationActivity_error_connecting_to_service">Fout bij het verbinden met Picchats servers</string>
     <string name="preferences_chats__backups">Back-ups</string>
 
     <!-- Title text shown when Picchat is locked and needs to be unlocked -->
@@ -4922,7 +4922,7 @@
 
     <!-- ChangeNumberLockActivity -->
     <!-- Info message shown to user if something crashed the app during the change number attempt and we were unable to confirm the change so we force them into this screen to check before letting them use the app -->
-    <string name="ChangeNumberLockActivity__it_looks_like_you_tried_to_change_your_number_but_we_were_unable_to_determine_if_it_was_successful_rechecking_now">Het lijkt er op dat je hebt geprobeerd om je telefoonnummer te wijzigen, maar Picchat kan niet vaststellen of dat is geslaagd.\n\nSignal controleert nu opnieuw of je telefoonnummer is gewijzigd…</string>
+    <string name="ChangeNumberLockActivity__it_looks_like_you_tried_to_change_your_number_but_we_were_unable_to_determine_if_it_was_successful_rechecking_now">Het lijkt er op dat je hebt geprobeerd om je telefoonnummer te wijzigen, maar Picchat kan niet vaststellen of dat is geslaagd.\n\nPicchat controleert nu opnieuw of je telefoonnummer is gewijzigd…</string>
     <!-- Dialog title shown if we were able to confirm your change number status (meaning we now know what the server thinks our number is) after a crash during the regular flow -->
     <string name="ChangeNumberLockActivity__change_status_confirmed">Telefoonnummer is succesvol gewijzigd</string>
     <!-- Dialog message shown if we were able to confirm your change number status (meaning we now know what the server thinks our number is) after a crash during the regular flow -->
@@ -8016,7 +8016,7 @@
     <!-- Email subject when contacting support on a create backup failure -->
     <string name="BackupAlertBottomSheet_network_failure_support_email">Netwerkfout bij het exporteren van back-up in Picchat Android</string>
     <!-- Email filter when contacting support on a create backup failure -->
-  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android SignalBackups Export Failed</string> -->
+  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android PicchatBackups Export Failed</string> -->
 
     <!-- Title of dialog asking to submit debuglogs -->
     <string name="ContactSupportDialog_submit_debug_log">Foutopsporingslog indienen?</string>

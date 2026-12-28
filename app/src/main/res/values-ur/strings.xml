@@ -3504,7 +3504,7 @@
     <string name="IdentityUtil_unverified_banner_two">آپ کا حفاظتی نمبر %1$s اور %2$sکے ساتھ مزید تصدیق شدہ نہیں ہیں</string>
     <string name="IdentityUtil_unverified_banner_many">آپ کا حفاظتی نمبر %1$s ،%2$s، اور %3$s کے ساتھ مزید تصدیق شدہ نہیں ہیں</string>
 
-    <string name="IdentityUtil_unverified_dialog_one">آپ کا تصدیقی نمبر %1$sکے ساتھ تبدیل ہو چکا ہےاور مزید تصدیق شدہ نہیں ہے۔اس کا دوسرا مطلب یہ ہےکہ کوئی آپ کے ذرائع ابلاغ کو روکنے کی کوشش کر رہا ہے،یا یہ %1$sSignal سادگی سے دوبارہ نصب کریں۔</string>
+    <string name="IdentityUtil_unverified_dialog_one">آپ کا تصدیقی نمبر %1$sکے ساتھ تبدیل ہو چکا ہےاور مزید تصدیق شدہ نہیں ہے۔اس کا دوسرا مطلب یہ ہےکہ کوئی آپ کے ذرائع ابلاغ کو روکنے کی کوشش کر رہا ہے،یا یہ %1$sPicchat سادگی سے دوبارہ نصب کریں۔</string>
     <string name="IdentityUtil_unverified_dialog_two">آپ کا حفاظتی نمبر %1$sاور %2$sکے ساتھ مزید تصدیق شدہ نہیں ہے۔اس کا دوسرا مطلب یہ ہےکہ کوئی آپ کے ذرائع ابلاغ کو روکنے کی کوشش کر رہا ہے۔یا یہ Picchat سادگی سے دوبارہ نصب کریں۔</string>
     <string name="IdentityUtil_unverified_dialog_many">آپ کا حفاظتی نمبر %1$s،%2$s،اور %3$sکے ساتھ مزید تصدیق شدہ نہیں ہے۔اس کا دوسرا مطلب یہ ہےکہ کوئی آپ کے ذرائع ابلاغ کو روکنے کی کوشش کر رہا ہے۔یا یہ Picchat سادگی سے دوبارہ نصب کریں۔</string>
 
@@ -3687,7 +3687,7 @@
   <!-- Removed by excludeNonTranslatables <string name="HelpFragment__link__faq" translatable="false">https://support.signal.org</string> -->
     <!-- Heading used within support email that lists additional information to help with debugging -->
     <string name="HelpFragment__support_info">مدد کی معلومات</string>
-    <string name="HelpFragment__signal_android_support_request">Signalا Android کی مدد کی درخواست</string>
+    <string name="HelpFragment__signal_android_support_request">Picchatا Android کی مدد کی درخواست</string>
   <!-- Removed by excludeNonTranslatables <string name="HelpFragment__debug_log" translatable="false">Debug Log:</string> -->
     <string name="HelpFragment__could_not_upload_logs">لوگز اپ لوڈ نہیں کیا جاسکا</string>
     <string name="HelpFragment__please_be_as_descriptive_as_possible">براہ کرم اس مسئلے کو سمجھنے میں ہماری مدد کرنے کے لئے زیادہ سے زیادہ وضاحتی بیان کریں۔</string>
@@ -8016,7 +8016,7 @@
     <!-- Email subject when contacting support on a create backup failure -->
     <string name="BackupAlertBottomSheet_network_failure_support_email">Picchat Android کے بیک اپ کی منتقلی میں نیٹ ورک کی خرابی</string>
     <!-- Email filter when contacting support on a create backup failure -->
-  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android SignalBackups Export Failed</string> -->
+  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android PicchatBackups Export Failed</string> -->
 
     <!-- Title of dialog asking to submit debuglogs -->
     <string name="ContactSupportDialog_submit_debug_log">ڈی بگ لاگ جمع کروائیں؟</string>

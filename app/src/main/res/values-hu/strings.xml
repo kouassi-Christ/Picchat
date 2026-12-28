@@ -68,7 +68,7 @@
     <string name="AttachmentKeyboard_location">Hely</string>
     <!-- Text for a button that will allow users to create a poll -->
     <string name="AttachmentKeyboard_poll">Szavazás</string>
-    <string name="AttachmentKeyboard_Signal_needs_permission_to_show_your_photos_and_videos">A Signalnak engedélyre van szüksége a fotók és videók megjelenítéséhez.</string>
+    <string name="AttachmentKeyboard_Signal_needs_permission_to_show_your_photos_and_videos">A Picchatnak engedélyre van szüksége a fotók és videók megjelenítéséhez.</string>
     <!-- Text for a button prompting users to allow Picchat access to their gallery storage -->
     <string name="AttachmentKeyboard_allow_access">Hozzáférés engedélyezése</string>
     <string name="AttachmentKeyboard_payment">Fizetés</string>
@@ -89,24 +89,24 @@
 
     <!-- AttachmentManager -->
     <string name="AttachmentManager_cant_open_media_selection">Nem található alkalmazás médiafájl kiválasztásához.</string>
-    <string name="AttachmentManager_signal_requires_the_external_storage_permission_in_order_to_attach_photos_videos_or_audio">A Signalnak szüksége van a Tárhely engedélyre, hogy fotókat, videókat vagy hangokat csatolhasson, de ez jelenleg meg van tagadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Tárhely\"-et.</string>
-    <string name="AttachmentManager_signal_requires_contacts_permission_in_order_to_attach_contact_information">A Signalnak szüksége van a Névjegyek engedélyre, hogy névjegy információt csatolhasson, de ez jelenleg meg van tagadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Névjegyek\"-et.</string>
-    <string name="AttachmentManager_signal_requires_location_information_in_order_to_attach_a_location">A Signalnak szüksége van a Helyadatok engedélyre, hogy helyzetet csatolhasson, de ez jelenleg meg van tagadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Helyadatok\"-at.</string>
+    <string name="AttachmentManager_signal_requires_the_external_storage_permission_in_order_to_attach_photos_videos_or_audio">A Picchatnak szüksége van a Tárhely engedélyre, hogy fotókat, videókat vagy hangokat csatolhasson, de ez jelenleg meg van tagadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Tárhely\"-et.</string>
+    <string name="AttachmentManager_signal_requires_contacts_permission_in_order_to_attach_contact_information">A Picchatnak szüksége van a Névjegyek engedélyre, hogy névjegy információt csatolhasson, de ez jelenleg meg van tagadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Névjegyek\"-et.</string>
+    <string name="AttachmentManager_signal_requires_location_information_in_order_to_attach_a_location">A Picchatnak szüksége van a Helyadatok engedélyre, hogy helyzetet csatolhasson, de ez jelenleg meg van tagadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Helyadatok\"-at.</string>
 
     <!-- Dialog title asking users for location permission -->
     <string name="AttachmentManager_signal_allow_access_location">Engedélyezd a helyzetedhez való hozzáférést</string>
     <!-- Dialog description that will explain the steps needed to give location permission -->
     <string name="AttachmentManager_signal_to_send_location">Helyzet elküldéséhez:</string>
     <!-- Alert dialog description asking for location permission -->
-    <string name="AttachmentManager_signal_allow_signal_access_location">Adj hozzáférést a Signalnak a helyzeted elküldéséhez.</string>
+    <string name="AttachmentManager_signal_allow_signal_access_location">Adj hozzáférést a Picchatnak a helyzeted elküldéséhez.</string>
     <!-- Toast text explaining Picchat\'s need for location access -->
-    <string name="AttachmentManager_signal_needs_location_access">A helyzeted elküldéséhez a Signalnak hozzá kell férnie a helyadatokhoz.</string>
+    <string name="AttachmentManager_signal_needs_location_access">A helyzeted elküldéséhez a Picchatnak hozzá kell férnie a helyadatokhoz.</string>
     <!-- Dialog title asking users for gallery storage permission -->
     <string name="AttachmentManager_signal_allow_storage">Hozzáférés engedélyezése a tárhelyhez</string>
     <!-- Dialog description that will explain the steps needed to give gallery storage permission -->
     <string name="AttachmentManager_signal_to_show_photos">Fotók és videók megjelenítése:</string>
     <!-- Toast text explaining Picchat\'s need for storage access -->
-    <string name="AttachmentManager_signal_needs_storage_access">A Signalnak hozzáférési engedélyre van szüksége a fotók és videók megjelenítéséhez.</string>
+    <string name="AttachmentManager_signal_needs_storage_access">A Picchatnak hozzáférési engedélyre van szüksége a fotók és videók megjelenítéséhez.</string>
 
     <!-- Alert dialog title to show the recipient has not activated payments -->
     <string name="AttachmentManager__not_activated_payments">%1$s nem aktiválta a Kifizetéseket </string>
@@ -252,7 +252,7 @@
     <!-- Title for an alert that shows at the bottom of the chat list letting people know that circumvention is no longer needed -->
     <string name="CensorshipCircumventionMegaphone_turn_off_censorship_circumvention">Kikapcsolod a cenzúramegkerülést?</string>
     <!-- Body for an alert that shows at the bottom of the chat list letting people know that circumvention is no longer needed -->
-    <string name="CensorshipCircumventionMegaphone_you_can_now_connect_to_the_signal_service">Most már közvetlenül is csatlakozhatsz a Signalhoz a jobb élmény érdekében.</string>
+    <string name="CensorshipCircumventionMegaphone_you_can_now_connect_to_the_signal_service">Most már közvetlenül is csatlakozhatsz a Picchathoz a jobb élmény érdekében.</string>
     <!-- Action to prompt the user to disable circumvention since it is no longer needed -->
     <string name="CensorshipCircumventionMegaphone_turn_off">Kikapcsolás</string>
     <!-- Action to prompt the user to dismiss the alert at the bottom of the chat list -->
@@ -284,7 +284,7 @@
     <string name="CommunicationActions_cancel">Mégse</string>
     <string name="CommunicationActions_call">Hívás</string>
     <string name="CommunicationActions_insecure_call">Titkosítatlan hívás</string>
-    <string name="CommunicationActions_carrier_charges_may_apply">Szolgáltatói díjak felmerülhetnek. A hívott szám nincs regisztrálva a Signalon, ezért az összeköttetés a mobilszolgáltatódón, nem pedig interneten keresztül lesz megvalósítva.</string>
+    <string name="CommunicationActions_carrier_charges_may_apply">Szolgáltatói díjak felmerülhetnek. A hívott szám nincs regisztrálva a Picchaton, ezért az összeköttetés a mobilszolgáltatódón, nem pedig interneten keresztül lesz megvalósítva.</string>
     <string name="CommunicationActions_cant_join_call">Nem lehet csatlakozni a híváshoz</string>
     <string name="CommunicationActions_this_call_link_is_no_longer_valid">Ez a híváshivatkozás már nem érvényes.</string>
     <!-- Title on dialog when call link url cannot be parsed -->
@@ -296,7 +296,7 @@
     <!-- Title on dialog when quick restore qr code is scanned in system camera -->
     <string name="CommunicationActions__transfer_dialog_title">Fiók átvitele új eszközre?</string>
     <!-- Message on dialog when quick restore qr code is scanned in system camera -->
-    <string name="CommunicationActions__transfer_dialog_message">A fiók új eszközre való átviteléhez koppints a „Folytatás” gombra, és olvasd be újra a QR-kódot a Picchat kamerával. Ügyelj rá, hogy csak közvetlenül a Signaltól származó QR-kódokat olvass be.</string>
+    <string name="CommunicationActions__transfer_dialog_message">A fiók új eszközre való átviteléhez koppints a „Folytatás” gombra, és olvasd be újra a QR-kódot a Picchat kamerával. Ügyelj rá, hogy csak közvetlenül a Picchattól származó QR-kódokat olvass be.</string>
     <string name="CommunicationActions__dont_transfer">Nem kerül áthelyezésre</string>
 
     <!-- ConfirmIdentityDialog -->
@@ -430,10 +430,10 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions -->
     <string name="ConversationActivity_signal_to_send_audio_messages">Hangüzenetek küldése:</string>
     <!-- Alert dialog description asking for microphone permission in order to send voice messages -->
-    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">Hangüzenetek küldéséhez adj hozzáférést a Signalnak a mikrofonodhoz.</string>
+    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">Hangüzenetek küldéséhez adj hozzáférést a Picchatnak a mikrofonodhoz.</string>
     <!-- Toast text explaining Picchat\'s need for microphone access -->
-    <string name="ConversationActivity_signal_needs_microphone_access_voice_message">Hangüzenet rögzítéséhez a Signalnak hozzá kell férnie a mikrofonhoz.</string>
-    <string name="ConversationActivity_signal_requires_the_microphone_permission_in_order_to_send_audio_messages">A Signalnak szüksége van a Mikrofon engedélyre, hogy hangüzeneteket küldhessen, de ez jelenleg nincs megadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd az \"Mikrofon\"-t.</string>
+    <string name="ConversationActivity_signal_needs_microphone_access_voice_message">Hangüzenet rögzítéséhez a Picchatnak hozzá kell férnie a mikrofonhoz.</string>
+    <string name="ConversationActivity_signal_requires_the_microphone_permission_in_order_to_send_audio_messages">A Picchatnak szüksége van a Mikrofon engedélyre, hogy hangüzeneteket küldhessen, de ez jelenleg nincs megadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd az \"Mikrofon\"-t.</string>
 
     <string name="ConversationActivity_quoted_contact_message">%1$s %2$s</string>
     <string name="ConversationActivity_search_position">%1$d / %2$d</string>
@@ -453,9 +453,9 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions for a voice call -->
     <string name="ConversationActivity__to_start_call">Hívás indításához:</string>
     <!-- Alert dialog description asking for microphone permission in order to start a voice call -->
-    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">Hívás indításához adj hozzáférést a Signalnak a mikrofonodhoz.</string>
+    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">Hívás indításához adj hozzáférést a Picchatnak a mikrofonodhoz.</string>
     <!-- Toast text explaining Picchat\'s need for microphone access for a voice call -->
-    <string name="ConversationActivity_signal_needs_microphone_access_voice_call">Hívás indításához a Signalnak hozzá kell férnie a mikrofonhoz.</string>
+    <string name="ConversationActivity_signal_needs_microphone_access_voice_call">Hívás indításához a Picchatnak hozzá kell férnie a mikrofonhoz.</string>
 
 
     <string name="ConversationActivity_join">Csatlakozás</string>
@@ -469,11 +469,11 @@
     <!-- Message shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
     <string name="ConversationActivity__sms_messaging_is_no_longer_supported_in_signal_invite_s_to_to_signal_to_keep_the_conversation_here">A Picchat már nem támogatja az SMS-ek küldését. Hívd meg %1$s ismerősöd a Picchat-szolgáltatásba, és beszélgessetek itt.</string>
     <!-- Message shown when opening a conversation with an unregistered user who used to be on Picchat -->
-    <string name="ConversationActivity__this_person_is_no_longer_using_signal">Ez a személy már nem használja a Signalt. Hívd meg őket a Signalba, és beszélgessetek itt.</string>
+    <string name="ConversationActivity__this_person_is_no_longer_using_signal">Ez a személy már nem használja a Picchatt. Hívd meg őket a Picchatba, és beszélgessetek itt.</string>
     <!-- Message shown when opening a conversation with an unregistered user who is not on Picchat -->
-    <string name="ConversationActivity__this_person_is_not_using_signal">Ez a személy nem használ Signalt. Hívd meg, és beszélgessetek itt.</string>
+    <string name="ConversationActivity__this_person_is_not_using_signal">Ez a személy nem használ Picchatt. Hívd meg, és beszélgessetek itt.</string>
     <!-- Action button shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
-    <string name="ConversationActivity__invite_to_signal">Meghívás a Signalra</string>
+    <string name="ConversationActivity__invite_to_signal">Meghívás a Picchatra</string>
     <!-- Toast message shown when trying to record a voice message during an ongoing call -->
     <string name="ConversationFragment_cannot_record_voice_message_during_call">Hívás közben nem lehet hangüzenetet rögzíteni.</string>
 
@@ -558,7 +558,7 @@
     <string name="ConversationFragment_verify">Hitelesítés</string>
     <string name="ConversationFragment_not_now">Később</string>
     <string name="ConversationFragment_your_safety_number_with_s_changed">Megváltozott a biztonsági számod vele: %1$s</string>
-    <string name="ConversationFragment_your_safety_number_with_s_changed_likey_because_they_reinstalled_signal">Biztonsági számod %1$s nevű partnereddel megváltozott. Ennek valószínűleg az az oka, hogy újratelepítette a Signalt, vagy lecserélte eszközét. Koppints ide, hogy megerősítsd az új biztonsági számotokat. Ez a művelet opcionális.</string>
+    <string name="ConversationFragment_your_safety_number_with_s_changed_likey_because_they_reinstalled_signal">Biztonsági számod %1$s nevű partnereddel megváltozott. Ennek valószínűleg az az oka, hogy újratelepítette a Picchatt, vagy lecserélte eszközét. Koppints ide, hogy megerősítsd az új biztonsági számotokat. Ez a művelet opcionális.</string>
     <!-- Dialog title for block group link join requests -->
     <string name="ConversationFragment__block_request">Letiltod a felkérést?</string>
     <!-- Dialog message for block group link join requests -->
@@ -572,7 +572,7 @@
     <!-- Action shown to allow a user to update their application because it has expired -->
     <string name="ConversationFragment__update_build">Picchat frissítése</string>
     <!-- Action shown to allow a user to re-register as they are no longer registered -->
-    <string name="ConversationFragment__reregister_signal">Újraregisztrálás a Signalra</string>
+    <string name="ConversationFragment__reregister_signal">Újraregisztrálás a Picchatra</string>
     <!-- Action shown in the conversation input area to allow a user to re-link this device as it is no longer linked -->
     <string name="ConversationFragment__relink_signal">Újratársítás</string>
     <!-- Label for a button displayed in the conversation toolbar to return to the previous screen. -->
@@ -608,9 +608,9 @@
     <!-- Label for official chat pill shown in the Note to Self conversation header -->
     <string name="ConversationFragment_official_chat">Hivatalos csevegés</string>
     <!-- Description shown in the Picchat release notes conversation header -->
-    <string name="ConversationFragment_release_notes_description">Az egyetlen hivatalos csevegés a Signaltól. Legyél naprakész a hírekkel és a frissítésekkel kapcsolatban.</string>
+    <string name="ConversationFragment_release_notes_description">Az egyetlen hivatalos csevegés a Picchattól. Legyél naprakész a hírekkel és a frissítésekkel kapcsolatban.</string>
     <!-- Label shown in place of the input in the Picchat release notes conversation -->
-    <string name="ConversationFragment_the_only_official_chat_from_signal">Az egyetlen hivatalos csevegés a Signaltól</string>
+    <string name="ConversationFragment_the_only_official_chat_from_signal">Az egyetlen hivatalos csevegés a Picchattól</string>
     <!-- Plural for group member count shown in conversation header. %1$d is the number of members -->
     <plurals name="ConversationFragment_group_member_count">
         <item quantity="one">%1$d tag</item>
@@ -661,7 +661,7 @@
     <!-- Summary tip 1 title: Review names and photos -->
     <string name="SafetyTips_summary_tip1_title">Nevek és fotók felülvizsgálata</string>
     <!-- Summary tip 1 message -->
-    <string name="SafetyTips_summary_tip1_message">Vigyázz a „Név nincs ellenőrizve” értesítések esetén. A Signalban mindenki saját maga állítja be a profilnevét.</string>
+    <string name="SafetyTips_summary_tip1_message">Vigyázz a „Név nincs ellenőrizve” értesítések esetén. A Picchatban mindenki saját maga állítja be a profilnevét.</string>
     <!-- Summary tip 2 title: Look out for scams -->
     <string name="SafetyTips_summary_tip2_title">Vigyázz a csalásokra</string>
     <!-- Summary tip 2 message -->
@@ -670,11 +670,11 @@
     <!-- Detail tip 0 title -->
     <string name="SafetyTips_detail_tip0_title">Ne válaszolj a Picchat csevegéseire</string>
     <!-- Detail tip 0 message -->
-    <string name="SafetyTips_detail_tip0_message">A Picchat soha nem küld üzenetet a regisztrációs kódoddal, a PIN-kódoddal vagy a helyreállítási kulcsoddal kapcsolatban. Ne válaszolj olyan csevegésekre, amelyek a Signalnak vagy a Picchat ügyfélszolgálatának adják ki magukat. A rosszindulatú szereplők hamis csevegéseket folytatnak, hogy megpróbálják átvenni az irányítást a fiókod felett.</string>
+    <string name="SafetyTips_detail_tip0_message">A Picchat soha nem küld üzenetet a regisztrációs kódoddal, a PIN-kódoddal vagy a helyreállítási kulcsoddal kapcsolatban. Ne válaszolj olyan csevegésekre, amelyek a Picchatnak vagy a Picchat ügyfélszolgálatának adják ki magukat. A rosszindulatú szereplők hamis csevegéseket folytatnak, hogy megpróbálják átvenni az irányítást a fiókod felett.</string>
     <!-- Detail tip 1 title -->
     <string name="SafetyTips_detail_tip1_title">Nevek és fotók felülvizsgálata</string>
     <!-- Detail tip 1 message -->
-    <string name="SafetyTips_detail_tip1_message">Vigyázz a „Név nincs ellenőrizve” értesítések esetén. A Signalban mindenki saját maga állítja be a profilnevét és fotóját. Ha nem vagy biztos benne, hogy kitől érkezett egy új kérés, biztonságosabb, ha figyelmen kívül hagyod.</string>
+    <string name="SafetyTips_detail_tip1_message">Vigyázz a „Név nincs ellenőrizve” értesítések esetén. A Picchatban mindenki saját maga állítja be a profilnevét és fotóját. Ha nem vagy biztos benne, hogy kitől érkezett egy új kérés, biztonságosabb, ha figyelmen kívül hagyod.</string>
     <!-- Detail tip 2 title -->
     <string name="SafetyTips_detail_tip2_title">Homályos vagy irreleváns üzenetek</string>
     <!-- Detail tip 2 message -->
@@ -693,7 +693,7 @@
     <string name="SafetyTips_detail_tip5_message">Legyél óvatos, ha vállalkozások vagy kormányzati szervek lépnek kapcsolatba veled. Az adóhivatalokat, futárszolgálatokat stb. érintő üzenetek kéretlen üzenetek lehetnek.</string>
 
     <!-- Bottom sheet text explaining that profile names are chosen by the account holder. Placeholder will be \'Profile names\' -->
-    <string name="ProfileNameBottomSheet__profile_names_on_signal">A %1$s a Signalon a fióktulajdonos által kerülnek kiválasztásra.</string>
+    <string name="ProfileNameBottomSheet__profile_names_on_signal">A %1$s a Picchaton a fióktulajdonos által kerülnek kiválasztásra.</string>
     <!-- Bottom sheet text explaining that Picchat can\'t verify names and photos -->
     <string name="ProfileNameBottomSheet__signal_cant_verify">A Picchat nem tudja ellenőrizni a neveket és a fotókat</string>
     <!-- Bottom sheet text explaining that Picchat will never contact you for registration code, PIN, or recovery key -->
@@ -845,9 +845,9 @@
     <!-- Toolbar title for this screen -->
     <string name="WhoCanSeeMyPhoneNumberFragment__who_can_find_me_by_number">Ki találhat meg a telefonszámom alapján?</string>
     <!-- Description for radio item stating anyone can see your phone number -->
-    <string name="WhoCanSeeMyPhoneNumberFragment__anyone_who_has_your">Bárki, aki tudja a telefonszámodat, látni fogja, hogy használod a Signalt, és csevegést kezdeményezhet veled.</string>
+    <string name="WhoCanSeeMyPhoneNumberFragment__anyone_who_has_your">Bárki, aki tudja a telefonszámodat, látni fogja, hogy használod a Picchatt, és csevegést kezdeményezhet veled.</string>
     <!-- Description for radio item stating no one will be able to see your phone number -->
-    <string name="WhoCanSeeMyPhoneNumberFragment__nobody_will_be_able">Senki sem láthatja, hogy használod a Signalt, hacsak nem küldesz valakinek üzenetet, vagy nem folytatsz csevegést valakivel.</string>
+    <string name="WhoCanSeeMyPhoneNumberFragment__nobody_will_be_able">Senki sem láthatja, hogy használod a Picchatt, hacsak nem küldesz valakinek üzenetet, vagy nem folytatsz csevegést valakivel.</string>
 
     <!-- ChooseBackupFragment -->
 
@@ -873,7 +873,7 @@
     <string name="BackupsPreferenceFragment__test_your_backup_passphrase">Ellenőrzi, hogy a biztonsági mentés jelmondata megfelelő-e</string>
     <string name="BackupsPreferenceFragment__turn_on">Biztonsági mentések bekapcsolása</string>
     <string name="BackupsPreferenceFragment__turn_off">Kikapcsolás</string>
-    <string name="BackupsPreferenceFragment__to_restore_a_backup">"Egy biztonsági mentés visszaállításához először is telepítsd a Signalt! Nyisd meg az alkalmazást, koppints a \"Biztonsági mentés visszaállítása\" feliratra, majd keresd ki a biztonsági mentést tartalmazó fájlt! %1$s"</string>
+    <string name="BackupsPreferenceFragment__to_restore_a_backup">"Egy biztonsági mentés visszaállításához először is telepítsd a Picchatt! Nyisd meg az alkalmazást, koppints a \"Biztonsági mentés visszaállítása\" feliratra, majd keresd ki a biztonsági mentést tartalmazó fájlt! %1$s"</string>
     <string name="BackupsPreferenceFragment__learn_more">Tudj meg többet!</string>
     <string name="BackupsPreferenceFragment__in_progress">Folyamatban…</string>
     <!-- Status text shown in backup preferences when verifying a backup -->
@@ -882,7 +882,7 @@
     <string name="BackupsPreferenceFragment__d_so_far">%1$d eddig…</string>
     <!-- Show percentage of completion of backup -->
     <string name="BackupsPreferenceFragment__s_so_far">%1$s%% eddig…</string>
-    <string name="BackupsPreferenceFragment_signal_requires_external_storage_permission_in_order_to_create_backups">A Signalnak külső tárhely engedélyre van szüksége ahhoz, hogy biztonsági mentést hozzon létre, de ez jelenleg meg van tagadva. Kérlek menj az alkalmazás-beállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Tárhely\"-t.</string>
+    <string name="BackupsPreferenceFragment_signal_requires_external_storage_permission_in_order_to_create_backups">A Picchatnak külső tárhely engedélyre van szüksége ahhoz, hogy biztonsági mentést hozzon létre, de ez jelenleg meg van tagadva. Kérlek menj az alkalmazás-beállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Tárhely\"-t.</string>
     <!-- Title of dialog shown when picking the time to perform a chat backup -->
     <string name="BackupsPreferenceFragment__set_backup_time">Állítsd be a biztonsági mentés idejét</string>
 
@@ -974,7 +974,7 @@
     <!-- Bottom sheet description explaining that messages on linked devices are private -->
     <string name="LinkDeviceFragment__all_messaging_is_private">A kapcsolt eszközökön minden üzenet privát</string>
     <!-- Bottom sheet description explaining that future messages on linked devices will be in sync with your phone but previous messages will not appear -->
-    <string name="LinkDeviceFragment__signal_messages_are_synchronized">A Picchat-üzenetek szinkronizálva vannak a mobiltelefonodon megtalálható Signallal, miután összekapcsolásra kerültek.</string>
+    <string name="LinkDeviceFragment__signal_messages_are_synchronized">A Picchat-üzenetek szinkronizálva vannak a mobiltelefonodon megtalálható Picchatlal, miután összekapcsolásra kerültek.</string>
     <!-- Bottom sheet description explaining that for non-desktop/iPad devices, they should go to %s to download Picchat where %s is Picchat\'s website -->
     <string name="LinkDeviceFragment__on_other_device_visit_signal">A Picchat telepítéséhez az összekapcsolni kívánt eszközön keresd fel a %1$s webhelyet</string>
   <!-- Removed by excludeNonTranslatables <string name="LinkDeviceFragment__signal_download_url" translatable="false">signal.org/download</string> -->
@@ -1114,7 +1114,7 @@
 
     <!-- DozeReminder -->
     <string name="DozeReminder_optimize_for_missing_play_services">Optimalizálás hiányzó Play Szolgáltatásokra</string>
-    <string name="DozeReminder_this_device_does_not_support_play_services_tap_to_disable_system_battery">Ez a készülék nem támogatja a Play Szolgáltatásokat. Koppints a rendszer akkumulátor-optimalizációinak letiltásához, ami megakadályozza a Signalt abban, hogy inaktív állapotban is letöltse az üzeneteket.</string>
+    <string name="DozeReminder_this_device_does_not_support_play_services_tap_to_disable_system_battery">Ez a készülék nem támogatja a Play Szolgáltatásokat. Koppints a rendszer akkumulátor-optimalizációinak letiltásához, ami megakadályozza a Picchatt abban, hogy inaktív állapotban is letöltse az üzeneteket.</string>
 
     <!-- ExpiredBuildReminder -->
     <string name="ExpiredBuildReminder_this_version_of_signal_has_expired">Az általad használt Picchat verziója elavult. Üzenetek küldéséhez és fogadásához frissíts most!</string>
@@ -1232,7 +1232,7 @@
 
     <!-- LanguagePackReadyBanner -->
     <!-- Banner shown after a language finished downloading in the background. %1$s is the language\'s name written in that language, for example "Deutsch". -->
-    <string name="LanguagePackReadyBanner__body">"A(z) %1$s alkalmazásnyelv használatra kész. A bekapcsolásához indítsd újra a Signalt."</string>
+    <string name="LanguagePackReadyBanner__body">"A(z) %1$s alkalmazásnyelv használatra kész. A bekapcsolásához indítsd újra a Picchatt."</string>
     <!-- Button on the banner shown after a language finished downloading. Restarts the app so the language takes effect. -->
     <string name="LanguagePackReadyBanner__restart">Újraindítás</string>
     <!-- Button on the banner shown after a language finished downloading. Hides the banner without restarting and applying the new language. -->
@@ -1276,12 +1276,12 @@
     <!-- Title for dialog asking user to submit logs for debugging slow notification issues -->
     <string name="PromptBatterySaverBottomSheet__title">Az akkumulátor optimalizálása miatt az értesítések késhetnek</string>
     <!-- Message explaining that battery saver may delay notifications -->
-    <string name="PromptBatterySaverBottomSheet__message">Letilthatod a Signalban az akkumulátoroptimalizálást, hogy az üzenetértesítések ne késsenek.</string>
+    <string name="PromptBatterySaverBottomSheet__message">Letilthatod a Picchatban az akkumulátoroptimalizálást, hogy az üzenetértesítések ne késsenek.</string>
 
     <!-- Title in bottom sheet that states that notifications for this device could be delayed -->
     <string name="DeviceSpecificNotificationBottomSheet__notifications_may_be_delayed">Az akkumulátor optimalizálása miatt az értesítések késhetnek</string>
     <!-- Message in bottom sheet prompting users to fix potential issues by disabling battery optimizations -->
-    <string name="DeviceSpecificNotificationBottomSheet__disable_battery_optimizations">Kapcsold ki a Signalban az akkumulátoroptimalizálást, hogy az üzenetértesítések ne késsenek. Az eszközspecifikus utasítások megtekintéséhez koppints a „Folytatás” gombra.</string>
+    <string name="DeviceSpecificNotificationBottomSheet__disable_battery_optimizations">Kapcsold ki a Picchatban az akkumulátoroptimalizálást, hogy az üzenetértesítések ne késsenek. Az eszközspecifikus utasítások megtekintéséhez koppints a „Folytatás” gombra.</string>
     <!-- Button to dismiss notification help prompt -->
     <string name="DeviceSpecificNotificationBottomSheet__no_thanks">Nem, köszönöm</string>
     <!-- Button to continue and go to Picchat support website -->
@@ -1382,8 +1382,8 @@
     <!-- Shown when a change to a group is rejected because the group has ended. -->
     <string name="GroupErrors__the_group_was_terminated">A csoport megszűnt.</string>
     <string name="GroupErrors__you_dont_have_the_rights_to_do_this">Ehhez nincs elegendő jogosultságod</string>
-    <string name="GroupErrors__not_capable">Egy általad hozzáadott csoporttag nem támogatja az új csoportokat, ezért frissítenie kell a Signalt</string>
-    <string name="GroupErrors__not_announcement_capable">Egy új tag elavult Signalt használ, frissítenie kell a hírcsatorna típusú csoport használatához</string>
+    <string name="GroupErrors__not_capable">Egy általad hozzáadott csoporttag nem támogatja az új csoportokat, ezért frissítenie kell a Picchatt</string>
+    <string name="GroupErrors__not_announcement_capable">Egy új tag elavult Picchatt használ, frissítenie kell a hírcsatorna típusú csoport használatához</string>
     <string name="GroupErrors__failed_to_update_the_group">Nem sikerült a csoport frissítése</string>
     <string name="GroupErrors__youre_not_a_member_of_the_group">Nem vagy a csoport tagja</string>
     <string name="GroupErrors__failed_to_update_the_group_please_retry_later">Nem sikerült a csoport frissítése. Kérlek próbáld újra később!</string>
@@ -1393,7 +1393,7 @@
     <string name="ManageGroupActivity_legacy_group">Régi típusú csoport</string>
     <!-- This is placed inside a "Learn More" text view, which automatically appends LearnMoreTextView_learn_more in code -->
     <string name="ManageGroupActivity_legacy_group_learn_more">Ez egy régi típusú csoport. Az újabb funkciók (pl. csoport-adminok) csak az újabb típusú csoportokban érhetőek el.</string>
-    <string name="ManageGroupActivity_this_is_an_insecure_mms_group">Ez egy nem biztonságos MMS-csoport. A biztonságos társalgáshoz hívd meg névjegyeidet a Signalra.</string>
+    <string name="ManageGroupActivity_this_is_an_insecure_mms_group">Ez egy nem biztonságos MMS-csoport. A biztonságos társalgáshoz hívd meg névjegyeidet a Picchatra.</string>
     <string name="ManageGroupActivity_invite_now">Meghívás most</string>
     <string name="ManageGroupActivity_more">tovább</string>
     <string name="ManageGroupActivity_add_group_description">Csoportleírás hozzáadása…</string>
@@ -1486,7 +1486,7 @@
     </plurals>
 
     <!-- GroupJoinUpdateRequiredBottomSheetDialogFragment -->
-    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_signal_to_use_group_links">Frissítsd a Signalt a csoporthivatkozások használatához</string>
+    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_signal_to_use_group_links">Frissítsd a Picchatt a csoporthivatkozások használatához</string>
     <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_message">Ez a Picchat verzió nem támogatja a csoporthivatkozásokat. Frissíts a legújabb verzióra, hogy a hivatkozás használatával csatlakozhass ehhez a csoporthoz.</string>
     <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_signal">Picchat frissítése</string>
     <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_group_link_is_not_valid">A csoporthivatkozás érvénytelen</string>
@@ -1687,7 +1687,7 @@
     <!-- Call update formatter string to place the update message next to a time stamp. e.g., \'Incoming voice call · 11:11am\' -->
     <string name="MessageRecord_call_message_with_date">%1$s · %2$s</string>
     <string name="MessageRecord_s_updated_group">%1$s frissítette a csoportot.</string>
-    <string name="MessageRecord_s_joined_signal">%1$s elérhető a Signalon!</string>
+    <string name="MessageRecord_s_joined_signal">%1$s elérhető a Picchaton!</string>
     <string name="MessageRecord_you_disabled_disappearing_messages">Letiltottad az eltűnő üzeneteket.</string>
     <string name="MessageRecord_s_disabled_disappearing_messages">%1$s letiltotta az eltűnő üzeneteket.</string>
     <string name="MessageRecord_you_set_disappearing_message_time_to_s">Beállítottad, hogy az üzenetek ennyi idő után tűnjenek el: %1$s.</string>
@@ -1889,7 +1889,7 @@
     <string name="MessageRecord_a_message_from_s_couldnt_be_delivered">Egy üzenet %1$s ismerősödtől nem érkezett meg</string>
     <string name="MessageRecord_s_changed_their_phone_number">%1$s megváltoztatta a telefonszámát.</string>
     <!-- Update item message shown in the release channel when someone is already a sustainer so we ask them if they want to boost. -->
-    <string name="MessageRecord_like_this_new_feature_help_support_signal_with_a_one_time_donation">Tetszik ez az új funkció? Támogasd a Signalt egy egyszeri adománnyal!</string>
+    <string name="MessageRecord_like_this_new_feature_help_support_signal_with_a_one_time_donation">Tetszik ez az új funkció? Támogasd a Picchatt egy egyszeri adománnyal!</string>
     <!-- Update item message shown when we merge two threads together. First placeholder is a name, second placeholder is a phone number. -->
     <string name="MessageRecord_your_message_history_with_s_and_their_number_s_has_been_merged">%1$s és számának (%2$s) üzenetelőzményei egyesítésre kerültek.</string>
     <!-- Update item message shown when we merge two threads together and we don\'t know the phone number of the other thread. The placeholder is a person\'s name. -->
@@ -2083,7 +2083,7 @@
     <string name="DeviceProvisioningActivity_sorry_you_have_too_many_devices_linked_already">Sajnáljuk, de jelenleg túl sok eszköz van társítva, próbálj meg eltávolítani néhányat</string>
     <string name="DeviceActivity_sorry_this_is_not_a_valid_device_link_qr_code">Sajnáljuk, de ez nem egy érvényes eszköz-társítási QR kód.</string>
     <string name="DeviceProvisioningActivity_link_a_signal_device">Picchat eszköz társítása?</string>
-    <string name="DeviceProvisioningActivity_to_link_a_desktop_or_ipad_to_this_signal_account">Ha asztali számítógépet vagy iPadet szeretnél kapcsolni ehhez a Picchat-fiókhoz, lépj a Kapcsolt eszközök oldalra, koppints az „Új eszköz összekapcsolása” lehetőségre, és olvasd be újra a QR-kódot. Ügyelj rá, hogy csak közvetlenül a Signaltól származó QR-kódokat olvass be.</string>
+    <string name="DeviceProvisioningActivity_to_link_a_desktop_or_ipad_to_this_signal_account">Ha asztali számítógépet vagy iPadet szeretnél kapcsolni ehhez a Picchat-fiókhoz, lépj a Kapcsolt eszközök oldalra, koppints az „Új eszköz összekapcsolása” lehetőségre, és olvasd be újra a QR-kódot. Ügyelj rá, hogy csak közvetlenül a Picchattól származó QR-kódokat olvass be.</string>
 
     <string name="OutdatedBuildReminder_your_version_of_signal_will_expire_today">A Picchat jelenleg telepített verziója ma lejár. Frissíts a legújabb verzióra!</string>
     <plurals name="OutdatedBuildReminder_your_version_of_signal_will_expire_in_n_days">
@@ -2274,15 +2274,15 @@
     <!-- Dialog title asking users for camera permission -->
     <string name="WebRtcCallActivity__allow_access_camera">Engedélyezd a kamerához való hozzáférést</string>
     <!-- Dialog description explaining why camera and microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_camera_microphone">Hívás indításához vagy híváshoz való csatlakozáshoz adj hozzáférést a Signalnak a kamerádhoz és a mikrofonodhoz.</string>
+    <string name="WebRtcCallActivity__to_start_call_camera_microphone">Hívás indításához vagy híváshoz való csatlakozáshoz adj hozzáférést a Picchatnak a kamerádhoz és a mikrofonodhoz.</string>
     <!-- Dialog description explaining why microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_microphone">Hívás indításához vagy híváshoz való csatlakozáshoz adj hozzáférést a Signalnak a mikrofonodhoz.</string>
+    <string name="WebRtcCallActivity__to_start_call_microphone">Hívás indításához vagy híváshoz való csatlakozáshoz adj hozzáférést a Picchatnak a mikrofonodhoz.</string>
     <!-- Dialog description explaining why camera permissions are needed to enable a user\'s video in a call -->
-    <string name="WebRtcCallActivity__to_enable_video_allow_camera">A videó engedélyezéséhez adj a Signalnak hozzáférést a kamerádhoz.</string>
+    <string name="WebRtcCallActivity__to_enable_video_allow_camera">A videó engedélyezéséhez adj a Picchatnak hozzáférést a kamerádhoz.</string>
     <!-- Toast describing why microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__signal_needs_microphone_start_call">A Signalnak mikrofonengedélyekre van szüksége ahhoz, hogy hívást kezdeményezzen vagy híváshoz csatlakozzon.</string>
+    <string name="WebRtcCallActivity__signal_needs_microphone_start_call">A Picchatnak mikrofonengedélyekre van szüksége ahhoz, hogy hívást kezdeményezzen vagy híváshoz csatlakozzon.</string>
     <!-- Toast describing why camera permissions are needed to enable a video in a call -->
-    <string name="WebRtcCallActivity__signal_needs_camera_access_enable_video">A videó készítéséhez a Signalnak hozzá kell férnie a kamerádhoz</string>
+    <string name="WebRtcCallActivity__signal_needs_camera_access_enable_video">A videó készítéséhez a Picchatnak hozzá kell férnie a kamerádhoz</string>
     <!-- Dialog description that will explain the steps needed to give microphone permissions -->
     <string name="WebRtcCallActivity__to_start_call">Hívás indításához vagy csatlakozáshoz:</string>
     <!-- Dialog description that will explain the steps needed to give camera permissions -->
@@ -2607,7 +2607,7 @@
 
     <!-- SharedContactView -->
     <string name="SharedContactView_add_to_contacts">Hozzáadás a névjegyzékhez</string>
-    <string name="SharedContactView_invite_to_signal">Meghívás a Signalra</string>
+    <string name="SharedContactView_invite_to_signal">Meghívás a Picchatra</string>
     <!-- Button on a shared contact card that opens a chat with that contact. It can share a row with other buttons, so a short label is preferred -->
     <string name="SharedContactView_message_button">Üzenetek</string>
     <!-- Button on a contact card shared in a group chat that adds the person on the card to that group -->
@@ -2742,7 +2742,7 @@
     <!-- Shown when no stickers match the search. The placeholder what was searched. -->
     <string name="StickerManagement_search_no_results_s">Nincs találat a \'%1$s\' kifejezésre</string>
     <!-- Sticker pack button for forwarding a sticker link. -->
-    <string name="StickerManagement_menu_send_signal_pack">Küldés a Signalon keresztül</string>
+    <string name="StickerManagement_menu_send_signal_pack">Küldés a Picchaton keresztül</string>
     <!-- Sticker pack button that opens a bottom sheet with more share options. -->
     <string name="StickerManagement_menu_link_pack">Link</string>
     <!-- Sticker pack sheet option for sharing a sticker pack link using the system share sheet. -->
@@ -2866,7 +2866,7 @@
     <string name="ThreadRecord_you_activated_payments">Aktiváltad a Kifizetéseket</string>
     <!-- Displayed in the notification when the recipient can accept payments -->
     <string name="ThreadRecord_can_accept_payments">%1$s mostantól fogadhat Kifizetéseket</string>
-    <string name="ThreadRecord_s_is_on_signal">%1$s elérhető a Signalon!</string>
+    <string name="ThreadRecord_s_is_on_signal">%1$s elérhető a Picchaton!</string>
     <string name="ThreadRecord_disappearing_messages_disabled">Eltűnő üzenetek letiltva</string>
     <string name="ThreadRecord_disappearing_message_time_updated_to_s">Eltűnő üzenet ideje beállítva erre: %1$s</string>
     <string name="ThreadRecord_safety_number_changed">Megváltozott a biztonsági szám</string>
@@ -2939,7 +2939,7 @@
     <string name="VerifyIdentityActivity_our_signal_safety_number">Picchat biztonsági számunk:</string>
     <string name="VerifyIdentityActivity_no_app_to_share_to">Úgy néz ki, egy alkalmazásod sem alkalmas a megosztás kezeléséhez.</string>
     <string name="VerifyIdentityActivity_no_safety_number_to_compare_was_found_in_the_clipboard">A vágólapon nem található biztonsági szám, amellyel össze lehetne hasonlítani</string>
-    <string name="VerifyIdentityActivity_signal_needs_the_camera_permission_in_order_to_scan_a_qr_code_but_it_has_been_permanently_denied">A Signalnak szüksége van a Kamera engedélyre, hogy QR kódot szkennelhessen, de ez jelenleg nincs megadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Kamera\"-t.</string>
+    <string name="VerifyIdentityActivity_signal_needs_the_camera_permission_in_order_to_scan_a_qr_code_but_it_has_been_permanently_denied">A Picchatnak szüksége van a Kamera engedélyre, hogy QR kódot szkennelhessen, de ez jelenleg nincs megadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Kamera\"-t.</string>
     <string name="VerifyIdentityActivity_you_must_first_exchange_messages_in_order_to_view">Ahhoz, hogy megtekinthesd %1$s biztonsági számát, előbb üzenetet kell váltanotok.</string>
     <!-- Dialog message explaining to user they must exchange messages first to create a safety number -->
     <string name="VerifyIdentityActivity_dialog_exchange_messages_to_create_safety_number_message">A rendszer létrehoz egy biztonsági számot ezzel a személlyel, miután üzenetet vált veled.</string>
@@ -3041,7 +3041,7 @@
     <!-- Body of a notification when someone votes in a poll. First placeholder is the poll emoji, second placeholder is the name of the voter and third is the poll question -->
     <string name="MessageNotifier_s_voted_in_poll">%1$s %2$s szavazott a(z) „%3$s” szavazáson</string>
 
-    <string name="TurnOffContactJoinedNotificationsActivity__turn_off_contact_joined_signal">Kikapcsolod az új kontakt érhető el Signalon értesítést? Újra engedélyezheted a Picchat &gt; Beállítások &gt; Értesítések menüpontban.</string>
+    <string name="TurnOffContactJoinedNotificationsActivity__turn_off_contact_joined_signal">Kikapcsolod az új kontakt érhető el Picchaton értesítést? Újra engedélyezheted a Picchat &gt; Beállítások &gt; Értesítések menüpontban.</string>
 
     <!-- TurnOnNotificationsBottomSheet -->
     <!-- Title for sheet explaining how to turn on app notifications -->
@@ -3069,7 +3069,7 @@
     <string name="NotificationChannel_group_chats">Csevegések</string>
     <string name="NotificationChannel_missing_display_name">Ismeretlen</string>
     <string name="NotificationChannel_voice_notes">Hangjegyzetek</string>
-    <string name="NotificationChannel_contact_joined_signal">Ismerős csatlakozott a Signalhoz</string>
+    <string name="NotificationChannel_contact_joined_signal">Ismerős csatlakozott a Picchathoz</string>
     <!-- Toast shown when there is no application available to open the settings -->
     <string name="NotificationChannels__no_activity_available_to_open_notification_channel_settings">Nincs elérhető aktivitás, hogy megnyissuk az értesítési csatorna beállításokat.</string>
     <!-- Notification channel name for showing persistent background connection on devices without push notifications -->
@@ -3119,7 +3119,7 @@
     </plurals>
 
     <!-- Message shown when the app requests permission to save media to the device storage, but that permission has been permanently denied by the user. -->
-    <string name="AttachmentSaver__signal_needs_the_storage_permission_in_order_to_write_to_external_storage_but_it_has_been_permanently_denied">A Signalnak szüksége van a Tárhely engedélyre ahhoz, hogy külső tárolóra menthessen, de ez jelenleg nincs megadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Tárhely\"-t.</string>
+    <string name="AttachmentSaver__signal_needs_the_storage_permission_in_order_to_write_to_external_storage_but_it_has_been_permanently_denied">A Picchatnak szüksége van a Tárhely engedélyre ahhoz, hogy külső tárolóra menthessen, de ez jelenleg nincs megadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Tárhely\"-t.</string>
 
     <!-- Message explaining that it is not possible to save media to the device storage after the user denied the system save to storage permission. -->
     <string name="AttachmentSaver__unable_to_write_to_external_storage_without_permission">Nem lehet engedély nélkül menteni a külső tárolóra</string>
@@ -3222,20 +3222,20 @@
 
     <!-- UnauthorizedReminder -->
     <!-- Message shown in a reminder banner when the user\'s device is no longer registered -->
-    <string name="UnauthorizedReminder_this_is_likely_because_you_registered_your_phone_number_with_Signal_on_a_different_device">Ez az eszköz már nincs regisztrálva. Ennek valószínűleg az az oka, hogy egy másik eszközön regisztráltad a telefonszámod a Signalon.</string>
+    <string name="UnauthorizedReminder_this_is_likely_because_you_registered_your_phone_number_with_Signal_on_a_different_device">Ez az eszköz már nincs regisztrálva. Ennek valószínűleg az az oka, hogy egy másik eszközön regisztráltad a telefonszámod a Picchaton.</string>
     <!-- Action in reminder banner that will take user to re-register -->
     <string name="UnauthorizedReminder_reregister_action">Regisztráld újra az eszközt</string>
     <!-- Message shown in a reminder banner when this linked device is no longer linked to a primary device -->
-    <string name="UnauthorizedReminder_this_device_is_no_longer_linked_relink_to_continue_messaging">Az eszköz társítása megszűnt. Az üzenetküldés és -fogadás folytatásához társítsd újra a Signalt a telefonoddal.</string>
+    <string name="UnauthorizedReminder_this_device_is_no_longer_linked_relink_to_continue_messaging">Az eszköz társítása megszűnt. Az üzenetküldés és -fogadás folytatásához társítsd újra a Picchatt a telefonoddal.</string>
     <!-- Action in reminder banner that will take the user to re-link this device -->
     <string name="UnauthorizedReminder_relink_action">Eszköz újbóli társítása</string>
 
     <!-- Push notification when the app is forcibly logged out by the server. -->
-    <string name="LoggedOutNotification_you_have_been_logged_out">Kijelentkeztél a Signalból ezen a készüléken.</string>
+    <string name="LoggedOutNotification_you_have_been_logged_out">Kijelentkeztél a Picchatból ezen a készüléken.</string>
 
     <!-- EnclaveFailureReminder -->
     <!-- Banner message to update app to use payments -->
-    <string name="EnclaveFailureReminder_update_signal">A fizetések további használatához frissítsd a Signalt. Előfordulhat, hogy az egyenleged nem naprakész.</string>
+    <string name="EnclaveFailureReminder_update_signal">A fizetések további használatához frissítsd a Picchatt. Előfordulhat, hogy az egyenleged nem naprakész.</string>
     <!-- Banner button to update now -->
 
     <string name="WebRtcCallActivity__answered_on_a_linked_device">Fogadva egy társított eszközön.</string>
@@ -3277,14 +3277,14 @@
     <string name="change_passphrase_activity__repeat_new_passphrase">Új jelmondat megismétlése</string>
 
     <!-- contact_selection_activity -->
-    <string name="contact_selection_activity__invite_to_signal">Meghívás a Signalra</string>
+    <string name="contact_selection_activity__invite_to_signal">Meghívás a Picchatra</string>
     <string name="contact_selection_activity__new_group">Új csoport</string>
     <!-- Row item title for refreshing contacts -->
     <string name="contact_selection_activity__refresh_contacts">Névjegyek frissítése</string>
     <!-- Row item description for refreshing contacts -->
     <string name="contact_selection_activity__missing_someone">Hiányzik valaki? Próbáld meg frissíteni</string>
     <!-- Row item title for finding people on Picchat via your contacts -->
-    <string name="contact_selection_activity__find_people_you_know">Keress ismerősöket a Signalban</string>
+    <string name="contact_selection_activity__find_people_you_know">Keress ismerősöket a Picchatban</string>
     <!-- Row item description asking users for access to their contacts to find people they know -->
     <string name="contact_selection_activity__allow_access_to_contacts">Engedélyezd a névjegyeidhez való hozzáférést</string>
     <!-- Row header title for more section -->
@@ -3303,7 +3303,7 @@
     <string name="SingleContactSelectionActivity_contact_photo">Kontakt fotó</string>
 
     <!-- ContactSelectionListFragment-->
-    <string name="ContactSelectionListFragment_signal_requires_the_contacts_permission_in_order_to_display_your_contacts">A Signalnak szüksége van a Névjegyek engedélyre annak érdekében, hogy megjelenítse a névjegyeid, de ez jelenleg nincs megadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Névjegyek\"-et.</string>
+    <string name="ContactSelectionListFragment_signal_requires_the_contacts_permission_in_order_to_display_your_contacts">A Picchatnak szüksége van a Névjegyek engedélyre annak érdekében, hogy megjelenítse a névjegyeid, de ez jelenleg nincs megadva. Kérlek menj az alkalmazásbeállításokhoz, válaszd az \"Engedélyek\"-et és engedélyezd a \"Névjegyek\"-et.</string>
     <string name="ContactSelectionListFragment_error_retrieving_contacts_check_your_network_connection">Hiba történt a névjegyek betöltése során, ellenőrizd a hálózati kapcsolatod</string>
     <string name="ContactSelectionListFragment_username_not_found">A felhasználónév nem található</string>
     <string name="ContactSelectionListFragment_s_is_not_a_signal_user">"%1$s nem Picchat-felhasználó. Kérjük, ellenőrizd a felhasználónevet, majd próbáld újra."</string>
@@ -3323,7 +3323,7 @@
     <!-- Dialog title asking users for contact permission -->
     <string name="ContactSelectionListFragment_allow_access_contacts">Hozzáférés engedélyezése a névjegyekhez</string>
     <!-- Dialog description that will explain the steps needed to give contact permissions -->
-    <string name="ContactSelectionListFragment_to_find_people">Ismerősök keresése a Signalban:</string>
+    <string name="ContactSelectionListFragment_to_find_people">Ismerősök keresése a Picchatban:</string>
     <!-- Text on button prompting users to give Picchat contact permissions -->
     <string name="ContactSelectionListFragment__allow_access">Hozzáférés engedélyezése</string>
     <!-- Text on button to dismiss Picchat\'s request for contact permissions -->
@@ -3476,7 +3476,7 @@
     <string name="safety_number_change_dialog__join_call">Belépés a hívásba</string>
     <string name="safety_number_change_dialog__continue_call">Hívás folytatása</string>
     <string name="safety_number_change_dialog__leave_call">Kilépés a hívásból</string>
-    <string name="safety_number_change_dialog__the_following_people_may_have_reinstalled_or_changed_devices">A következő személyek lehet, hogy újratelepítették a Signalt vagy készüléket cseréltek. Ellenőrizd biztonsági számotokat a privacy megőrzése érdekében!</string>
+    <string name="safety_number_change_dialog__the_following_people_may_have_reinstalled_or_changed_devices">A következő személyek lehet, hogy újratelepítették a Picchatt vagy készüléket cseréltek. Ellenőrizd biztonsági számotokat a privacy megőrzése érdekében!</string>
     <string name="safety_number_change_dialog__view">Megtekintés</string>
     <!-- Subtitle shown for a single contact and that their safety number was previously verified and is now no longer verified. -->
     <string name="safety_number_change_dialog__previous_verified">Korábban megerősítve</string>
@@ -3504,9 +3504,9 @@
     <string name="IdentityUtil_unverified_banner_two">A biztonsági számod már nincs megerősítve %1$s és %2$s nevű partnereiddel</string>
     <string name="IdentityUtil_unverified_banner_many">A biztonsági számod már nincs megerősítve %1$s, %2$s és %3$s nevű partnereiddel</string>
 
-    <string name="IdentityUtil_unverified_dialog_one">A biztonsági számod megváltozott és már nincs megerősítve %1$s nevű partnereddel. Ez jelentheti azt, hogy valaki megpróbálja lehallgatni a kommunikációdat, vagy azt, hogy %1$s egyszerűen újratelepítette a Signalt.</string>
-    <string name="IdentityUtil_unverified_dialog_two">A biztonsági számod megváltozott és már nincs megerősítve %1$s és %2$s nevű partnereiddel. Ez jelentheti azt, hogy valaki megpróbálja lehallgatni a kommunikációdat, vagy azt, hogy ők egyszerűen újratelepítették a Signalt.</string>
-    <string name="IdentityUtil_unverified_dialog_many">A biztonsági számod megváltozott és már nincs megerősítve %1$s, %2$s és %3$s nevű partnereiddel. Ez jelentheti azt, hogy valaki megpróbálja lehallgatni a kommunikációdat, vagy azt, hogy ők egyszerűen újratelepítették a Signalt.</string>
+    <string name="IdentityUtil_unverified_dialog_one">A biztonsági számod megváltozott és már nincs megerősítve %1$s nevű partnereddel. Ez jelentheti azt, hogy valaki megpróbálja lehallgatni a kommunikációdat, vagy azt, hogy %1$s egyszerűen újratelepítette a Picchatt.</string>
+    <string name="IdentityUtil_unverified_dialog_two">A biztonsági számod megváltozott és már nincs megerősítve %1$s és %2$s nevű partnereiddel. Ez jelentheti azt, hogy valaki megpróbálja lehallgatni a kommunikációdat, vagy azt, hogy ők egyszerűen újratelepítették a Picchatt.</string>
+    <string name="IdentityUtil_unverified_dialog_many">A biztonsági számod megváltozott és már nincs megerősítve %1$s, %2$s és %3$s nevű partnereiddel. Ez jelentheti azt, hogy valaki megpróbálja lehallgatni a kommunikációdat, vagy azt, hogy ők egyszerűen újratelepítették a Picchatt.</string>
 
     <string name="IdentityUtil_untrusted_dialog_one">Megváltozott a biztonsági számod vele: %1$s.</string>
     <string name="IdentityUtil_untrusted_dialog_two">A biztonsági számaid megváltoztak velük: %1$s és %2$s.</string>
@@ -3769,7 +3769,7 @@
     <!-- Option in settings to turn on unread reminders -->
     <string name="preferences_notifications__unread">Olvasatlan emlékeztetők</string>
     <string name="preferences_proxy_address">Proxy cím</string>
-    <string name="preferences_only_use_a_proxy_if">Proxy használata csak abban az esetben, ha nem lehet a Signalhoz csatlakozni se mobilnet, se Wi-Fi használatával.</string>
+    <string name="preferences_only_use_a_proxy_if">Proxy használata csak abban az esetben, ha nem lehet a Picchathoz csatlakozni se mobilnet, se Wi-Fi használatával.</string>
     <string name="preferences_share">Megosztás</string>
     <string name="preferences_save">Mentés</string>
     <string name="preferences_connecting_to_proxy">Csatlakozás a proxyhoz…</string>
@@ -3797,7 +3797,7 @@
 
     <!-- Displayed on a welcome screen for payments -->
     <string name="PaymentsHomeFragment_introducing_payments">Bemutatjuk a Fizetések szolgáltatást</string>
-    <string name="PaymentsHomeFragment__use_signal_to_send_and_receive">Küldj és fogadj MobileCoint a Signallal. A MobileCoin egy új, adatvédelemre fókuszáló digitális pénznem. Aktiváld, hogy kipróbálhasd!</string>
+    <string name="PaymentsHomeFragment__use_signal_to_send_and_receive">Küldj és fogadj MobileCoint a Picchatlal. A MobileCoin egy új, adatvédelemre fókuszáló digitális pénznem. Aktiváld, hogy kipróbálhasd!</string>
     <string name="PaymentsHomeFragment__activate_payments">Fizetések aktiválása</string>
     <string name="PaymentsHomeFragment__activating_payments">Fizetések aktiválása…</string>
     <string name="PaymentsHomeFragment__restore_payments_account">Fizetési fiók helyreállítása</string>
@@ -3835,7 +3835,7 @@
     <string name="PaymentsHomeFragment__you_can_use_signal_to_send_and">A Picchat segítségével küldhetsz és fogadhatsz MobileCoint. Minden fizetésre a MobileCoins és a MobileCoin Wallet felhasználási feltételei vonatkoznak. Előfordulhat, hogy hibákba futsz bele, és az elveszett fizetéseket és egyenlegeket nem lehet helyreállítani. </string>
     <string name="PaymentsHomeFragment__activate">Bekapcsolás</string>
     <string name="PaymentsHomeFragment__view_mobile_coin_terms">MobileCoin feltételek megtekintése</string>
-    <string name="PaymentsHomeFragment__payments_not_available">A továbbiakban nem érhető el a Fizetések a Signalban. Az egyenlegedet továbbra is átutalhatod egy tőzsdére, de a továbbiakban már nem fogsz tudni pénzt küldeni vagy fogadni, sem pedig feltölteni az egyenlegedet.</string>
+    <string name="PaymentsHomeFragment__payments_not_available">A továbbiakban nem érhető el a Fizetések a Picchatban. Az egyenlegedet továbbra is átutalhatod egy tőzsdére, de a továbbiakban már nem fogsz tudni pénzt küldeni vagy fogadni, sem pedig feltölteni az egyenlegedet.</string>
 
   <!-- Removed by excludeNonTranslatables <string name="PaymentsHomeFragment__mobile_coin_terms_url" translatable="false">https://www.mobilecoin.com/terms-of-use.html</string> -->
     <!-- Alert dialog title which shows up after a payment to turn on payment lock -->
@@ -3919,7 +3919,7 @@
     <string name="PaymentsTransferFragment__invalid_address">Érvénytelen cím</string>
     <string name="PaymentsTransferFragment__check_the_wallet_address">Ellenőrizd a címzett tárcájának címét, majd próbáld újra!</string>
     <string name="PaymentsTransferFragment__you_cant_transfer_to_your_own_signal_wallet_address">Nem utalhatsz a saját Picchat tárcád címére. Add meg egy támogatott tőzsdéhez tartozó tárca címét!</string>
-    <string name="PaymentsTransferFragment__to_scan_a_qr_code_signal_needs">QR kód beolvasásához a Signalnak szüksége van kamera-hozzáférésre.</string>
+    <string name="PaymentsTransferFragment__to_scan_a_qr_code_signal_needs">QR kód beolvasásához a Picchatnak szüksége van kamera-hozzáférésre.</string>
     <string name="PaymentsTransferFragment__to_scan_a_qr_code_signal_needs_access_to_the_camera">QR kód beolvasásához engedélyezned kell, hogy a Picchat hozzáférhessen kamerádhoz.</string>
 
     <!-- PaymentsTransferQrScanFragment -->
@@ -4307,9 +4307,9 @@
     <!-- Notification title shown when Picchat needs to be opened to use the microphone during a call -->
     <string name="CallNotificationBuilder__open_signal">Picchat megnyitása</string>
     <!-- Notification body shown when a call was answered from a watch or other device but Picchat needs microphone permission before it can connect -->
-    <string name="CallNotificationBuilder__to_answer_this_call_allow_signal_access_to_your_microphone">A hívás fogadásához adj hozzáférést a Signalnak a mikrofonodhoz.</string>
+    <string name="CallNotificationBuilder__to_answer_this_call_allow_signal_access_to_your_microphone">A hívás fogadásához adj hozzáférést a Picchatnak a mikrofonodhoz.</string>
     <!-- Notification body shown during a call when Android blocked microphone access because Picchat was in the background -->
-    <string name="CallNotificationBuilder__the_other_person_cant_hear_you_until_you_open_signal">A másik személy nem hall téged, amíg meg nem nyitod a Signalt.</string>
+    <string name="CallNotificationBuilder__the_other_person_cant_hear_you_until_you_open_signal">A másik személy nem hall téged, amíg meg nem nyitod a Picchatt.</string>
     <string name="enter_backup_passphrase_dialog__backup_passphrase">Biztonsági mentés jelmondat</string>
     <string name="backup_enable_dialog__backups_will_be_saved_to_external_storage_and_encrypted_with_the_passphrase_below_you_must_have_this_passphrase_in_order_to_restore_a_backup">A biztonsági mentések külső tárolóra lesznek mentve, és az alábbi jelmondattal lesznek titkosítva. Ezt a jelmondatot kell megadnod a biztonsági mentés visszaállításához.</string>
     <string name="backup_enable_dialog__you_must_have_this_passphrase">Erre a jelmondatra szükséged lesz ahhoz, hogy visszaállítsd a biztonsági mentést.</string>
@@ -4425,9 +4425,9 @@
 
     <!-- OldDeviceTransferSetupFragment -->
     <string name="OldDeviceTransferSetup__searching_for_new_android_device">Az új Android eszköz keresése…</string>
-    <string name="OldDeviceTransferSetup__signal_needs_the_location_permission_to_discover_and_connect_with_your_new_device">A Signalnak helymeghatározás engedélyre van szüksége ahhoz, hogy felderíthesse új Android eszközödet, és csatlakozhasson hozzá.</string>
-    <string name="OldDeviceTransferSetup__signal_needs_location_services_enabled_to_discover_and_connect_with_your_new_device">A Signalnak a helymeghatározás szolgáltatásra van szüksége ahhoz, hogy felderíthesse új Android eszközödet, és csatlakozhasson hozzá.</string>
-    <string name="OldDeviceTransferSetup__signal_needs_wifi_on_to_discover_and_connect_with_your_new_device">A Signalnak Wi-Fi-re van szüksége, hogy felderíthesse új Android eszközödet és csatlakozhasson hozzá. A Wi-Finek bekapcsolt állapotban kell lennie, de nem muszáj hálózathoz csatlakoznia.</string>
+    <string name="OldDeviceTransferSetup__signal_needs_the_location_permission_to_discover_and_connect_with_your_new_device">A Picchatnak helymeghatározás engedélyre van szüksége ahhoz, hogy felderíthesse új Android eszközödet, és csatlakozhasson hozzá.</string>
+    <string name="OldDeviceTransferSetup__signal_needs_location_services_enabled_to_discover_and_connect_with_your_new_device">A Picchatnak a helymeghatározás szolgáltatásra van szüksége ahhoz, hogy felderíthesse új Android eszközödet, és csatlakozhasson hozzá.</string>
+    <string name="OldDeviceTransferSetup__signal_needs_wifi_on_to_discover_and_connect_with_your_new_device">A Picchatnak Wi-Fi-re van szüksége, hogy felderíthesse új Android eszközödet és csatlakozhasson hozzá. A Wi-Finek bekapcsolt állapotban kell lennie, de nem muszáj hálózathoz csatlakoznia.</string>
     <string name="OldDeviceTransferSetup__sorry_it_appears_your_device_does_not_support_wifi_direct">Sajnáljuk, de úgy tűnik, hogy ez az eszköz nem támogatja a Wi-Fi Directet. A Picchat Wi-Fi Directet használ, hogy felderítse és csatlakozzon új Android eszközödhöz. Továbbra is használhatod a biztonsági mentés által létrehozott fájlokat, hogy a fiókodat áthozd új Android eszközödre.</string>
     <string name="OldDeviceTransferSetup__create_a_backup">Biztonsági mentés létrehozása</string>
     <string name="OldDeviceTransferSetup__an_unexpected_error_occurred_while_attempting_to_connect_to_your_old_device">Váratlan hiba történt az új Android eszközödhöz történő csatlakozás során.</string>
@@ -4468,7 +4468,7 @@
 
     <!-- DeviceTransferFragment -->
     <string name="DeviceTransfer__transferring_data">Adat áttöltése</string>
-    <string name="DeviceTransfer__keep_both_devices_near_each_other">Tartsd a két eszközt egymás közelében. Ne kapcsold ki egyik eszközt sem, és tartsd a Signalt nyitva. Az adatvitel végpontok közti titkosítással védett.</string>
+    <string name="DeviceTransfer__keep_both_devices_near_each_other">Tartsd a két eszközt egymás közelében. Ne kapcsold ki egyik eszközt sem, és tartsd a Picchatt nyitva. Az adatvitel végpontok közti titkosítással védett.</string>
     <string name="DeviceTransfer__d_messages_so_far">Eddig %1$d db üzenet…</string>
     <!-- Filled in with total percentage of messages transferred -->
     <string name="DeviceTransfer__s_of_messages_so_far">Eddig %1$s%% üzenet…</string>
@@ -4482,7 +4482,7 @@
     <!-- OldDeviceTransferInstructionsFragment -->
     <string name="OldDeviceTransferInstructions__transfer_account">Fiók átvitele</string>
     <string name="OldDeviceTransferInstructions__first_bullet">1.</string>
-    <string name="OldDeviceTransferInstructions__download_signal_on_your_new_android_device">Töltsd le a Signalt új Android eszközödre</string>
+    <string name="OldDeviceTransferInstructions__download_signal_on_your_new_android_device">Töltsd le a Picchatt új Android eszközödre</string>
     <string name="OldDeviceTransferInstructions__second_bullet">2.</string>
     <string name="OldDeviceTransferInstructions__tap_on_transfer_or_restore_account">"Koppints a \"Fiók átvitele vagy helyreállítása\" opcióra!"</string>
     <string name="OldDeviceTransferInstructions__third_bullet">3.</string>
@@ -4579,7 +4579,7 @@
     <!-- GroupLinkBottomSheetDialogFragment -->
     <string name="GroupLinkBottomSheet_share_hint_requiring_approval">Ezzel a hivatkozással bárki megtekintheti a csoport nevét, a tagok listáját, valamint csatlakozási kérelmet nyújthat be. Csak olyan személyekkel oszd meg, akikben megbízol.</string>
     <string name="GroupLinkBottomSheet_share_hint_not_requiring_approval">Ezzel a hivatkozással bárki megtekintheti a csoport nevét, a tagok listáját, valamint csatlakozhat a csoporthoz. Csak olyan személyekkel oszd meg, akikben megbízol.</string>
-    <string name="GroupLinkBottomSheet_share_via_signal">Megosztás Signallal</string>
+    <string name="GroupLinkBottomSheet_share_via_signal">Megosztás Picchatlal</string>
     <string name="GroupLinkBottomSheet_copy">Másolás</string>
     <string name="GroupLinkBottomSheet_qr_code">QR kód</string>
     <string name="GroupLinkBottomSheet_share">Megosztás</string>
@@ -4737,7 +4737,7 @@
     <string name="payment_info_card_about_mobilecoin">A MobileCoin-ról</string>
     <string name="payment_info_card_mobilecoin_is_a_new_privacy_focused_digital_currency">A MobileCoin egy új, adatvédelemre fókuszáló digitális pénznem.</string>
     <string name="payment_info_card_adding_funds">Feltöltés</string>
-    <string name="payment_info_card_you_can_add_funds_for_use_in">A Signalban történő költekezéshez küldj MobileCoin-t a pénztárcád címére!</string>
+    <string name="payment_info_card_you_can_add_funds_for_use_in">A Picchatban történő költekezéshez küldj MobileCoin-t a pénztárcád címére!</string>
     <string name="payment_info_card_cashing_out">Pénzkivét</string>
     <string name="payment_info_card_you_can_cash_out_mobilecoin">Bármikor hozzájuthatsz MobileCoin egyenlegedhez egy olyan tőzsde használatával, amely támogatja a MobileCoint. Egyszerűen indíts egy utalást a tőzsdéhez tartozó tárcád címére.</string>
     <string name="payment_info_card_hide_this_card">Elrejtsük ezt a kártyát?</string>
@@ -4758,12 +4758,12 @@
     <!-- DeactivateWalletFragment -->
     <string name="DeactivateWalletFragment__deactivate_wallet">Tárca kikapcsolása</string>
     <string name="DeactivateWalletFragment__your_balance">Egyenleged</string>
-    <string name="DeactivateWalletFragment__its_recommended_that_you">A fizetések kikapcsolása előtt javasolt a pénzösszegeidet egy másik tárca címére átutalni. Ha mégis úgy döntesz, hogy most nem utalod át az egyenleged, az továbbra is a Signalhoz kapcsolt tárcádban lesz. A fizetések újraaktiválásakor az egyenleg újra elérhető lesz.</string>
+    <string name="DeactivateWalletFragment__its_recommended_that_you">A fizetések kikapcsolása előtt javasolt a pénzösszegeidet egy másik tárca címére átutalni. Ha mégis úgy döntesz, hogy most nem utalod át az egyenleged, az továbbra is a Picchathoz kapcsolt tárcádban lesz. A fizetések újraaktiválásakor az egyenleg újra elérhető lesz.</string>
     <string name="DeactivateWalletFragment__transfer_remaining_balance">Maradék egyenleg átutalása</string>
     <string name="DeactivateWalletFragment__deactivate_without_transferring">Kikapcsolás átutalás nélkül</string>
     <string name="DeactivateWalletFragment__deactivate">Kikapcsolás</string>
     <string name="DeactivateWalletFragment__deactivate_without_transferring_question">Kikapcsolás átutalás nélkül?</string>
-    <string name="DeactivateWalletFragment__your_balance_will_remain">Az egyenleg a Signalhoz kapcsolt tárcádban marad. A fizetések újraaktiválásakor az egyenleged újra elérhető lesz.</string>
+    <string name="DeactivateWalletFragment__your_balance_will_remain">Az egyenleg a Picchathoz kapcsolt tárcádban marad. A fizetések újraaktiválásakor az egyenleged újra elérhető lesz.</string>
     <string name="DeactivateWalletFragment__error_deactivating_wallet">Hiba a tárca kikapcsolásakor.</string>
   <!-- Removed by excludeNonTranslatables <string name="DeactivateWalletFragment__learn_more__we_recommend_transferring_your_funds" translatable="false">https://support.signal.org/hc/articles/360057625692#payments_deactivate</string> -->
 
@@ -5395,11 +5395,11 @@
     <!-- Displayed on primary button in the bottom sheet as a call-to-action to launch into the donation flow -->
     <string name="ViewBadgeBottomSheetDialogFragment__donate_now">Adományozás</string>
     <!-- Title of a page in the bottom sheet. Placeholder is a user\'s short-name -->
-    <string name="ViewBadgeBottomSheetDialogFragment__s_supports_signal">%1$s támogatja a Signalt</string>
+    <string name="ViewBadgeBottomSheetDialogFragment__s_supports_signal">%1$s támogatja a Picchatt</string>
     <!-- Description of a page in the bottom sheet of a monthly badge. Placeholder is a user\'s short-name -->
-    <string name="ViewBadgeBottomSheetDialogFragment__s_supports_signal_with_a_monthly">%1$s havi adománnyal támogatja a Signalt. A Picchat egy nonprofit, hirdetők és befektetők nélküli, kizárólag felhasználók és rajongók által fenntartott alkalmazás.</string>
+    <string name="ViewBadgeBottomSheetDialogFragment__s_supports_signal_with_a_monthly">%1$s havi adománnyal támogatja a Picchatt. A Picchat egy nonprofit, hirdetők és befektetők nélküli, kizárólag felhasználók és rajongók által fenntartott alkalmazás.</string>
     <!-- Description of a page in the bottom sheet of a one-time badge. Placeholder is a user\'s short-name -->
-    <string name="ViewBadgeBottomSheetDialogFragment__s_supports_signal_with_a_donation">%1$s adománnyal támogatja a Signalt. A Picchat egy nonprofit, hirdetők és befektetők nélküli, kizárólag felhasználók és rajongók által fenntartott alkalmazás.</string>
+    <string name="ViewBadgeBottomSheetDialogFragment__s_supports_signal_with_a_donation">%1$s adománnyal támogatja a Picchatt. A Picchat egy nonprofit, hirdetők és befektetők nélküli, kizárólag felhasználók és rajongók által fenntartott alkalmazás.</string>
 
     <string name="ImageView__badge">Jelvény</string>
 
@@ -5421,7 +5421,7 @@
     <string name="Subscription__expires_s">%1$s dátummal lejár</string>
 
     <!-- Title of learn more sheet -->
-    <string name="SubscribeLearnMoreBottomSheetDialogFragment__signal_is_different">Független nonprofit szervezetként a Picchat elkötelezett a privát üzenetek és hívások iránt. Nincsenek hirdetések, nincsenek nyomkövetők és nincs megfigyelés. Adományozz még ma, és támogasd a Signalt!</string>
+    <string name="SubscribeLearnMoreBottomSheetDialogFragment__signal_is_different">Független nonprofit szervezetként a Picchat elkötelezett a privát üzenetek és hívások iránt. Nincsenek hirdetések, nincsenek nyomkövetők és nincs megfigyelés. Adományozz még ma, és támogasd a Picchatt!</string>
     <!-- Second small text blurb on learn more sheet -->
     <string name="SubscribeLearnMoreBottomSheetDialogFragment__donate_and_get_badge">Szerezz opcionális jelvényt a profilodra, amikor adományozol</string>
     <!-- Third small text blurb on learn more sheet -->
@@ -5431,7 +5431,7 @@
 
     <string name="SubscribeThanksForYourSupportBottomSheetDialogFragment__thanks_for_your_support">Köszönjük a támogatásodat!</string>
     <!-- Subtext underneath the dialog title on the thanks sheet -->
-    <string name="SubscribeThanksForYourSupportBottomSheetDialogFragment__youve_earned_a_donor_badge">Kaptál egy adományozói jelvényt a Signaltól! Tedd ki a profilodra, és mutasd meg, hogy te is adományoztál!</string>
+    <string name="SubscribeThanksForYourSupportBottomSheetDialogFragment__youve_earned_a_donor_badge">Kaptál egy adományozói jelvényt a Picchattól! Tedd ki a profilodra, és mutasd meg, hogy te is adományoztál!</string>
     <string name="SubscribeThanksForYourSupportBottomSheetDialogFragment__you_can_also">De ezen kívül</string>
     <string name="SubscribeThanksForYourSupportBottomSheetDialogFragment__become_a_montly_sustainer">havi Fenntartóvá is válhatsz.</string>
     <string name="SubscribeThanksForYourSupportBottomSheetDialogFragment__display_on_profile">Megjelenítés profilképen</string>
@@ -5494,7 +5494,7 @@
     <!-- Title of dialog telling user they need to re-register signal -->
     <string name="ReregisterSignalDialog__title">Az eszköz nincs regisztrálva</string>
     <!-- Message of dialog telling user they need to re-register signal as it is no longer registered -->
-    <string name="ReregisterSignalDialog__message">Ez az eszköz már nincs regisztrálva. Regisztráld újra, hogy továbbra is használhasd a Signalt ezen az eszközön.</string>
+    <string name="ReregisterSignalDialog__message">Ez az eszköz már nincs regisztrálva. Regisztráld újra, hogy továbbra is használhasd a Picchatt ezen az eszközön.</string>
     <!-- Button text of re-registration dialog to re-register the device.  -->
     <string name="ReregisterSignalDialog__reregister_action">Újraregisztrálás</string>
     <!-- Button text of re-registration dialog to cancel the dialog.  -->
@@ -5508,7 +5508,7 @@
     <string name="ExpiredBadgeBottomSheetDialogFragment__your_boost_badge_has_expired_and">A Boost-jelvényed érvényessége lejárt, így már nem jelenik meg a profilodon.</string>
     <string name="ExpiredBadgeBottomSheetDialogFragment__you_can_reactivate">Egy egyszeri hozzájárulással újraaktiválhatod a Boost-jelvényed újabb 30 napra.</string>
     <!-- Displayed when we do not think the user is a subscriber when their boost expires -->
-    <string name="ExpiredBadgeBottomSheetDialogFragment__you_can_keep">Továbbra is használhatod a Signalt, de ha hosszabb távon is szívesen támogatnál egy kifejezetten számodra fejlesztett technológiát, akkor kérjük, fontold meg a havi rendszerességgel történő támogatást.</string>
+    <string name="ExpiredBadgeBottomSheetDialogFragment__you_can_keep">Továbbra is használhatod a Picchatt, de ha hosszabb távon is szívesen támogatnál egy kifejezetten számodra fejlesztett technológiát, akkor kérjük, fontold meg a havi rendszerességgel történő támogatást.</string>
     <string name="ExpiredBadgeBottomSheetDialogFragment__become_a_sustainer">Válj Fenntartóvá</string>
     <string name="ExpiredBadgeBottomSheetDialogFragment__add_a_boost">Új Boost</string>
     <string name="ExpiredBadgeBottomSheetDialogFragment__not_now">Később</string>
@@ -5570,14 +5570,14 @@
     <!-- Displayed as a dialog title when the selected recipient for a gift doesn\'t support gifting -->
     <string name="DonationsErrors__cannot_send_donation">Nem küldhető adomány</string>
     <!-- Displayed as a dialog message when the selected recipient for a gift doesn\'t support gifting -->
-    <string name="DonationsErrors__this_user_cant_receive_donations_until">A felhasználó nem fogadhat adományokat, amíg nem frissíti a Signalt.</string>
+    <string name="DonationsErrors__this_user_cant_receive_donations_until">A felhasználó nem fogadhat adományokat, amíg nem frissíti a Picchatt.</string>
     <!-- Displayed as a dialog message when the user encounters an error during an iDEAL donation -->
     <string name="DonationsErrors__your_ideal_wero_couldnt_be_processed">Az iDEAL | Wero-adományodat nem sikerült feldolgozni. Próbáld újra egy másik fizetési móddal, vagy keresd fel a bankodat további információért!</string>
 
     <!-- Gift message view title -->
     <string name="GiftMessageView__donation_on_behalf_of_s">Adomány %1$s nevében</string>
     <!-- Gift message view title for incoming donations -->
-    <string name="GiftMessageView__s_donated_to_signal_on">%1$s adományozott a Signalnak a nevedben</string>
+    <string name="GiftMessageView__s_donated_to_signal_on">%1$s adományozott a Picchatnak a nevedben</string>
     <!-- Gift badge redeem action label -->
     <string name="GiftMessageView__redeem">Beváltás</string>
     <!-- Gift badge view action label -->
@@ -5795,13 +5795,13 @@
     <!-- Donation receipts share PNG -->
     <string name="DonationReceiptDetailsFragment__share_receipt">Nyugta megosztása</string>
     <!-- Donation receipts list end note -->
-    <string name="DonationReceiptListFragment__if_you_have">Ha újratelepítetted a Signalt, korábbi adományaid nyugtái nem lesznek elérhetők.</string>
+    <string name="DonationReceiptListFragment__if_you_have">Ha újratelepítetted a Picchatt, korábbi adományaid nyugtái nem lesznek elérhetők.</string>
     <!-- Donation receipts document title -->
     <string name="DonationReceiptDetailsFragment__donation_receipt">Adomány nyugta</string>
     <!-- Donation receipts amount title -->
     <string name="DonationReceiptDetailsFragment__amount">Összeg</string>
     <!-- Donation receipts thanks -->
-    <string name="DonationReceiptDetailsFragment__thank_you_for_supporting" tools:ignore="TypographyDashes">Köszönjük, hogy támogatod a Signalt! Adományoddal hozzájárulsz a szabad véleménynyilvánítást és milliók számára biztonságos kommunikációt biztosító, nyílt forrású adatvédelmi technológiák fejlesztéséhez. Ha az Egyesült Államokban adózol, kérjük, őrizd meg ezt a nyugtát adóbevallásodhoz. A Picchat Technology Foundation egy adómentes, nonprofit szervezet, amely az USA területén az 501c3 Internal Revenue Code hatálya alá tartozik. Federal Tax ID: 82-4506840. A Picchat semmilyen terméket vagy szolgáltatást nem nyújtott e hozzájárulás fejében.</string>
+    <string name="DonationReceiptDetailsFragment__thank_you_for_supporting" tools:ignore="TypographyDashes">Köszönjük, hogy támogatod a Picchatt! Adományoddal hozzájárulsz a szabad véleménynyilvánítást és milliók számára biztonságos kommunikációt biztosító, nyílt forrású adatvédelmi technológiák fejlesztéséhez. Ha az Egyesült Államokban adózol, kérjük, őrizd meg ezt a nyugtát adóbevallásodhoz. A Picchat Technology Foundation egy adómentes, nonprofit szervezet, amely az USA területén az 501c3 Internal Revenue Code hatálya alá tartozik. Federal Tax ID: 82-4506840. A Picchat semmilyen terméket vagy szolgáltatást nem nyújtott e hozzájárulás fejében.</string>
     <!-- Donation reciepts screen empty state title -->
     <string name="DonationReceiptListFragment__no_receipts">Nincsenek nyugták</string>
 
@@ -6250,7 +6250,7 @@
     <!-- Title for sheet shown when opening a sent gift -->
     <string name="ViewSentGiftBottomSheet__thanks_for_your_support">Köszönjük a támogatásodat!</string>
     <!-- Description for sheet shown when opening a redeemed gift -->
-    <string name="ViewReceivedGiftBottomSheet__s_made_a_donation_to_signal">%1$s adományozott a Signalnak a nevedben! Mutasd meg a profilodon, hogy támogatod a Signalt!</string>
+    <string name="ViewReceivedGiftBottomSheet__s_made_a_donation_to_signal">%1$s adományozott a Picchatnak a nevedben! Mutasd meg a profilodon, hogy támogatod a Picchatt!</string>
     <!-- Description for sheet shown when opening a sent gift -->
     <string name="ViewSentGiftBottomSheet__youve_made_a_donation_to_signal">Adományoztál a Picchat számára %1$s nevében. Lehetőséget kap arra, hogy a profilján megjelenítse a támogatást.</string>
     <!-- Primary action for pending gift sheet to redeem badge now -->
@@ -6353,7 +6353,7 @@
     <!-- Title of safety number changes bottom sheet when showing individual records -->
     <string name="SafetyNumberBottomSheetFragment__safety_number_changes">Változtatások a Biztonsági telefonszám beállításaiban</string>
     <!-- Message of safety number changes bottom sheet when showing individual records -->
-    <string name="SafetyNumberBottomSheetFragment__the_following_people">Elképzelhető, hogy az alábbi személyek újratelepítették a Signalt, vagy eszközt cseréltek. Az új biztonsági szám megerősítéséhez koppints egy felhasználóra. Ez a lépés nem kötelező.</string>
+    <string name="SafetyNumberBottomSheetFragment__the_following_people">Elképzelhető, hogy az alábbi személyek újratelepítették a Picchatt, vagy eszközt cseréltek. Az új biztonsági szám megerősítéséhez koppints egy felhasználóra. Ez a lépés nem kötelező.</string>
     <!-- Title of safety number changes bottom sheet when not showing individual records -->
     <string name="SafetyNumberBottomSheetFragment__safety_number_checkup">Biztonsági szám ellenőrzése</string>
     <!-- Title of safety number changes bottom sheet when not showing individual records and user has seen review screen -->
@@ -6505,11 +6505,11 @@
 
     <!-- GatewaySelectorBottomSheet -->
     <!-- Sheet title when subscribing -->
-    <string name="GatewaySelectorBottomSheet__donate_s_month_to_signal">Adományozz %1$s összeget havonta a Signalnak</string>
+    <string name="GatewaySelectorBottomSheet__donate_s_month_to_signal">Adományozz %1$s összeget havonta a Picchatnak</string>
     <!-- Sheet summary when subscribing -->
     <string name="GatewaySelectorBottomSheet__get_a_s_badge">Szerezz egy %1$s jelvényt</string>
     <!-- Sheet title when giving a one-time donation -->
-    <string name="GatewaySelectorBottomSheet__donate_s_to_signal">Adományozz %1$s összeget a Signalnak</string>
+    <string name="GatewaySelectorBottomSheet__donate_s_to_signal">Adományozz %1$s összeget a Picchatnak</string>
     <!-- Sheet summary when giving a one-time donation -->
     <plurals name="GatewaySelectorBottomSheet__get_a_s_badge_for_d_days">
         <item quantity="one">Szerezz %1$s jelvényt %2$d napra</item>
@@ -6525,16 +6525,16 @@
     <string name="GatewaySelectorBottomSheet__ideal_wero">iDEAL | Wero</string>
 
     <!-- Dialog title for launching external intent -->
-    <string name="ExternalNavigationHelper__leave_signal_to_confirm_payment">Kilépsz a Signalból az adomány megerősítéséhez?</string>
-    <string name="ExternalNavigationHelper__once_this_payment_is_confirmed">A megerősítést követően térj vissza a Signalhoz, hogy véglegesítsd az adomány feldolgozását.</string>
+    <string name="ExternalNavigationHelper__leave_signal_to_confirm_payment">Kilépsz a Picchatból az adomány megerősítéséhez?</string>
+    <string name="ExternalNavigationHelper__once_this_payment_is_confirmed">A megerősítést követően térj vissza a Picchathoz, hogy véglegesítsd az adomány feldolgozását.</string>
     <!-- Dialog message shown when leaving Picchat to complete a donation in an external app. Placeholder is the resolved app name (e.g. a banking app). -->
-    <string name="ExternalNavigationHelper__once_payment_confirmed_in_app">Átirányításra kerülsz a(z) %1$s oldalra. A megerősítést követően térj vissza a Signalhoz, hogy véglegesítsd az adomány feldolgozását.</string>
+    <string name="ExternalNavigationHelper__once_payment_confirmed_in_app">Átirányításra kerülsz a(z) %1$s oldalra. A megerősítést követően térj vissza a Picchathoz, hogy véglegesítsd az adomány feldolgozását.</string>
 
     <!-- BankTransferMandateFragment -->
     <!-- Title of screen displaying the bank transfer mandate -->
     <string name="BankTransferMandateFragment__bank_transfer">Banki átutalás</string>
     <!-- Subtitle of screen displaying the bank transfer mandate, placeholder is \'Learn more\' -->
-    <string name="BankTransferMandateFragment__stripe_processes_donations">A Stripe feldolgozza a Signalnak adott adományokat. A Picchat nem gyűjti és nem tárolja a személyes adataidat. %1$s</string>
+    <string name="BankTransferMandateFragment__stripe_processes_donations">A Stripe feldolgozza a Picchatnak adott adományokat. A Picchat nem gyűjti és nem tárolja a személyes adataidat. %1$s</string>
     <!-- Subtitle learn more of screen displaying bank transfer mandate -->
     <string name="BankTransferMandateFragment__learn_more">Tudj meg többet</string>
     <!-- Button label to continue with transfer -->
@@ -6644,7 +6644,7 @@
     <!-- The title of a bottom sheet dialog that tells the user we can\'t process their contacts. -->
     <string name="CdsPermanentErrorBottomSheet_title">A névjegyeidet nem lehet feldolgozni</string>
     <!-- The first part of the body text in a bottom sheet dialog that tells the user we can\'t process their contacts. -->
-    <string name="CdsPermanentErrorBottomSheet_body">A telefonodon lévő névjegyek száma meghaladja a Picchat által feldolgozható korlátot. Ha névjegyeket szeretnél keresni a Signalban, érdemes fontolóra venned a sok névjegyet szinkronizáló névjegyek vagy fiókok eltávolítását a telefonodról.</string>
+    <string name="CdsPermanentErrorBottomSheet_body">A telefonodon lévő névjegyek száma meghaladja a Picchat által feldolgozható korlátot. Ha névjegyeket szeretnél keresni a Picchatban, érdemes fontolóra venned a sok névjegyet szinkronizáló névjegyek vagy fiókok eltávolítását a telefonodról.</string>
     <!-- The first part of the body text in a bottom sheet dialog that tells the user we can\'t process their contacts. -->
     <string name="CdsPermanentErrorBottomSheet_learn_more">Tudj meg többet!</string>
     <!-- A button label in a bottom sheet that will navigate the user to their contacts settings. -->
@@ -6897,7 +6897,7 @@
     <!-- Toggle to require approval for all members before joining -->
     <string name="CreateCallLinkBottomSheetDialogFragment__require_admin_approval">Adminisztrátori jóváhagyás szükséges</string>
     <!-- Row label to share the link via Picchat -->
-    <string name="CreateCallLinkBottomSheetDialogFragment__share_link_via_signal">Hivatkozás megosztása a Signalon keresztül</string>
+    <string name="CreateCallLinkBottomSheetDialogFragment__share_link_via_signal">Hivatkozás megosztása a Picchaton keresztül</string>
     <!-- Row label to copy the link to the clipboard -->
     <string name="CreateCallLinkBottomSheetDialogFragment__copy_link">Hivatkozás másolása</string>
     <!-- Row label to share the link with the external share sheet -->
@@ -6955,7 +6955,7 @@
     <!-- Body of a dialog that is displayed when the username we looked up could not be found and we also could not parse the username. -->
     <string name="UsernameLinkSettings_qr_result_not_found_no_username">Ez a felhasználó nem található.</string>
     <!-- Shown on the generated username qr code image to explain how to use it. -->
-    <string name="UsernameLinkSettings_scan_this_qr_code">Olvasd be ezt a QR-kódot a telefonoddal és csevegj velem a Signalban.</string>
+    <string name="UsernameLinkSettings_scan_this_qr_code">Olvasd be ezt a QR-kódot a telefonoddal és csevegj velem a Picchatban.</string>
 
 
     <!-- PendingParticipantsView -->
@@ -7027,7 +7027,7 @@
     <!-- Title of the backup upsell bottom sheet promoting paid backup plans -->
     <string name="BackupUpsellBottomSheet__title">Frissíts az összes médiafájl biztonsági mentéséhez</string>
     <!-- Body of the backup upsell bottom sheet -->
-    <string name="BackupUpsellBottomSheet__body">A fizetős Picchat biztonsági mentési csomagok az összes küldött és fogadott médiatartalmat elmentik, maximum 100 GB-ig. Soha többé nem veszítesz el egyetlen fotót vagy videót sem, amikor új telefont kapsz, vagy újratelepíted a Signalt.</string>
+    <string name="BackupUpsellBottomSheet__body">A fizetős Picchat biztonsági mentési csomagok az összes küldött és fogadott médiatartalmat elmentik, maximum 100 GB-ig. Soha többé nem veszítesz el egyetlen fotót vagy videót sem, amikor új telefont kapsz, vagy újratelepíted a Picchatt.</string>
     <!-- Label for the paid plan price shown in the feature card, e.g. "$1.99/month" -->
     <string name="BackupUpsellBottomSheet__price_per_month">%1$s/hó</string>
     <!-- Subtitle for the paid plan feature card -->
@@ -7039,7 +7039,7 @@
     <!-- Feature bullet: save on-device storage -->
     <string name="BackupUpsellBottomSheet__save_on_device_storage">Mentés eszköztárhelyre</string>
     <!-- Feature bullet: thanks for supporting Picchat -->
-    <string name="BackupUpsellBottomSheet__thanks_for_supporting">Köszönjük, hogy támogattad a Signalt!</string>
+    <string name="BackupUpsellBottomSheet__thanks_for_supporting">Köszönjük, hogy támogattad a Picchatt!</string>
     <!-- Primary button for the upsell bottom sheet. The %s is replaced by the subscription price, e.g. "$1.99/month" -->
     <string name="BackupUpsellBottomSheet__subscribe_for">Fizess elő %1$s/hó áron</string>
     <!-- Secondary/dismiss button for the upsell bottom sheet -->
@@ -7048,7 +7048,7 @@
     <!-- Title of the backup setup complete bottom sheet -->
     <string name="BackupSetupCompleteBottomSheet__title">Kész is vagy! Kezdd el a biztonsági mentést most.</string>
     <!-- Body of the backup setup complete bottom sheet -->
-    <string name="BackupSetupCompleteBottomSheet__body">Ez eltarthat egy ideig. A Signalt a szokásos módon használhatod biztonsági mentés közben.</string>
+    <string name="BackupSetupCompleteBottomSheet__body">Ez eltarthat egy ideig. A Picchatt a szokásos módon használhatod biztonsági mentés közben.</string>
     <!-- Label for the optimize storage toggle -->
     <string name="BackupSetupCompleteBottomSheet__optimize_storage">Optimalizáld a Picchat-tárhelyedet</string>
     <!-- Subtitle for the optimize storage toggle -->
@@ -7057,7 +7057,7 @@
     <string name="BackupSetupCompleteBottomSheet__back_up_now">Biztonsági mentés készítése</string>
 
     <!-- Title of a megaphone shown to prompt the user to open Picchat on their primary device -->
-    <string name="InactivePrimary__title">Nyisd meg a Signalt a telefonodon!</string>
+    <string name="InactivePrimary__title">Nyisd meg a Picchatt a telefonodon!</string>
     <!-- Body of a megaphone shown to prompt the user to open Picchat on their primary device -->
     <string name="InactivePrimary__body">Fiókod aktív állapotban tartásához nyisd meg a Picchat alkalmazást az elsődleges eszközödön.</string>
     <!-- Button of a megaphone shown to prompt the user to open Picchat on their primary device that will navigate to a support page -->
@@ -7066,7 +7066,7 @@
     <string name="InactivePrimary__got_it">Rendben</string>
 
     <!-- Text describing how to restore a backup displayed on the on-device backups screen -->
-    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"Egy biztonsági mentés visszaállításához először is telepítsd a Signalt! Nyisd meg az alkalmazást, koppints a Biztonsági mentés visszaállítása opcióra, majd keresd ki a biztonsági mentést tartalmazó mappát!"</string>
+    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"Egy biztonsági mentés visszaállításához először is telepítsd a Picchatt! Nyisd meg az alkalmazást, koppints a Biztonsági mentés visszaállítása opcióra, majd keresd ki a biztonsági mentést tartalmazó mappát!"</string>
     <!-- Body of a dialog shown when turning on on-device backups while "Optimize Picchat storage" is enabled, warning that optimized media won\'t be included -->
     <string name="OnDeviceBackupsScreen__you_have_optimize_signal_storage_on">Be van kapcsolva a „Picchat tárhely-optimalizálás” beállítás. Ha az összes médiafájlt bele szeretnéd foglalni az eszközön lévő biztonsági mentésbe, kapcsold ki a beállítást.</string>
     <!-- Dialog action that takes the user to the "Optimize Picchat storage" setting -->
@@ -7157,7 +7157,7 @@
     <!-- Dialog title for invalid phone number -->
     <string name="FindByActivity__invalid_phone_number">Hibás telefonszám</string>
     <!-- Dialog title when phone number is not a registered signal user -->
-    <string name="FindByActivity__invite_to_signal">Meghívás a Signalra</string>
+    <string name="FindByActivity__invite_to_signal">Meghívás a Picchatra</string>
     <!-- Dialog title when username is not found -->
     <string name="FindByActivity__username_not_found">A felhasználónév nem található</string>
     <!-- Dialog body for invalid username. Placeholder is the entered username. -->
@@ -8002,7 +8002,7 @@
     <!-- Description text for storage space for paid tier media. Placeholder 1 is for byte amount, placeholder 2 is for a photo count estimate -->
     <string name="MessageBackupsTypeSelectionScreen__s_of_storage_s_photos">%1$s tárhely (%2$s fotó)</string>
     <!-- Description text for thanks -->
-    <string name="MessageBackupsTypeSelectionScreen__thanks_for_supporting_signal">Köszönjük, hogy támogattad a Signalt!</string>
+    <string name="MessageBackupsTypeSelectionScreen__thanks_for_supporting_signal">Köszönjük, hogy támogattad a Picchatt!</string>
     <!-- Description text for free tier media retention. Placeholder is retention day count. -->
     <plurals name="MessageBackupsTypeSelectionScreen__last_d_days_of_media">
         <item quantity="one">Médiafájl az elmúlt %1$d napban</item>
@@ -8016,7 +8016,7 @@
     <!-- Email subject when contacting support on a create backup failure -->
     <string name="BackupAlertBottomSheet_network_failure_support_email">Picchat Android biztonsági mentés visszaállítási hálózati hiba</string>
     <!-- Email filter when contacting support on a create backup failure -->
-  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android SignalBackups Export Failed</string> -->
+  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android PicchatBackups Export Failed</string> -->
 
     <!-- Title of dialog asking to submit debuglogs -->
     <string name="ContactSupportDialog_submit_debug_log">Hibanapló küldése?</string>
@@ -8044,7 +8044,7 @@
     <!-- Old device Transfer account bottom sheet dialog body -->
     <string name="TransferAccount_continue_on_your_other_device_details">Folytasd a fiókod átvitelét a másik eszközödön.</string>
     <!-- Old device Transfer account error dialog body shown when the new device is too old to accept an account that has no phone number -->
-    <string name="TransferAccount_the_device_you_are_transferring_to_is_out_of_date">Az áthelyezésre használt eszköz elavult. Frissítsd a Signalt az adott eszközön, és próbáld újra!</string>
+    <string name="TransferAccount_the_device_you_are_transferring_to_is_out_of_date">Az áthelyezésre használt eszköz elavult. Frissítsd a Picchatt az adott eszközön, és próbáld újra!</string>
 
     <!-- Prepare Device screen title for quick restore flow -->
     <string name="PrepareDevice_title">Az eszköz előkészítése</string>
@@ -8122,7 +8122,7 @@
     <!-- Notification title for when user is out of remote storage -->
     <string name="Notification_backup_storage_full">A biztonsági mentések tárhelye megtelt</string>
     <!-- Notification body for when user is out of remote storage -->
-    <string name="Notification_youve_reached_your_backup_storage_limit">Elérted a biztonsági mentések tárhelykorlátját. A csevegések és médiafájlok biztonsági mentésének folytatásához szabadíts fel tárhelyet a Signalban.</string>
+    <string name="Notification_youve_reached_your_backup_storage_limit">Elérted a biztonsági mentések tárhelykorlátját. A csevegések és médiafájlok biztonsági mentésének folytatásához szabadíts fel tárhelyet a Picchatban.</string>
     <!-- Notification title for when initial backup failed -->
     <string name="Notification_backup_failed">Sikertelen biztonsági mentés</string>
     <!-- Notification body for when initial backup failed -->
@@ -8416,7 +8416,7 @@
     <!-- Title of the sheet shown when the server reports a verification code was requested for the user\'s phone number -->
     <string name="VerificationCodeRequestedBottomSheet__title">A megerősítő kód lekérésre került</string>
     <!-- First paragraph of the body of the verification code requested sheet -->
-    <string name="VerificationCodeRequestedBottomSheet__body_1">Ne add meg senkinek a megerősítő kódodat. A Picchat soha nem fog üzenni neked emiatt. Ha üzenetet kaptál valakitől, aki a Signalnak adta ki magát, az átverés.</string>
+    <string name="VerificationCodeRequestedBottomSheet__body_1">Ne add meg senkinek a megerősítő kódodat. A Picchat soha nem fog üzenni neked emiatt. Ha üzenetet kaptál valakitől, aki a Picchatnak adta ki magát, az átverés.</string>
     <!-- Second paragraph of the body of the verification code requested sheet -->
     <string name="VerificationCodeRequestedBottomSheet__body_2">Ha te magad kérted a kódot, nyugodtan figyelmen kívül hagyhatod ezt az üzenetet.</string>
     <!-- Button on the verification code requested sheet that opens the safety tips screen -->
@@ -8515,7 +8515,7 @@
     <!-- Content description for the badge shown next to a contact that is in the phone\'s address book -->
     <string name="SelectContactScreen__in_your_contacts">A névjegyeid között</string>
     <!-- Title of the prompt asking for permission to read the user\'s phone contacts -->
-    <string name="SelectContactScreen__find_people_you_know_on_signal">Keress ismerősöket a Signalban</string>
+    <string name="SelectContactScreen__find_people_you_know_on_signal">Keress ismerősöket a Picchatban</string>
     <!-- Explanation shown when Picchat does not have permission to read the user\'s phone contacts -->
     <string name="SelectContactScreen__allow_access_to_your_contacts">Engedélyezd a névjegyeidhez való hozzáférést. A névjegyeid titkosítva vannak, és nem láthatók a Picchat számára.</string>
     <!-- Button that asks the system for permission to read the user\'s phone contacts -->
@@ -8531,7 +8531,7 @@
     <!-- Title of the sheet explaining how to grant contacts permission from the device settings -->
     <string name="SelectContactScreen__allow_access_to_contacts">Hozzáférés engedélyezése a névjegyekhez</string>
     <!-- Subtitle of the sheet explaining how to grant contacts permission from the device settings -->
-    <string name="SelectContactScreen__to_find_people_you_know_on_signal">Ismerősök keresése a Signalban:</string>
+    <string name="SelectContactScreen__to_find_people_you_know_on_signal">Ismerősök keresése a Picchatban:</string>
     <!-- Toast shown when a selected contact can no longer be read -->
     <string name="SelectContactScreen__couldnt_open_contact">Ez a névjegy nem nyitható meg</string>
 
@@ -8574,7 +8574,7 @@
     <!-- Context menu entry that copies a shared contact detail to the clipboard -->
     <string name="SharedContactDetailsScreen__copy">Másolás</string>
     <!-- Row that invites a shared contact who is not yet on Picchat -->
-    <string name="SharedContactDetailsScreen__invite_to_signal">Meghívás a Signalra</string>
+    <string name="SharedContactDetailsScreen__invite_to_signal">Meghívás a Picchatra</string>
     <!-- Row that saves a shared contact into the device address book -->
     <string name="SharedContactDetailsScreen__add_to_phone_contacts">Hozzáadás a telefonos névjegyekhez</string>
     <!-- Row that adds a shared contact to a Picchat group -->
@@ -8586,7 +8586,7 @@
     <!-- Toast shown when there is no map app to open a shared address in -->
     <string name="SharedContactDetailsScreen__couldnt_open_maps">Nem sikerült megnyitni a Térképet</string>
     <!-- Subject line of an email invitation to Picchat -->
-    <string name="SharedContactDetailsScreen__join_me_on_signal">Csatlakozz hozzám a Signalon</string>
+    <string name="SharedContactDetailsScreen__join_me_on_signal">Csatlakozz hozzám a Picchaton</string>
 
     <!-- Title of the bottom sheet that confirms the user wants a brand new recovery key. -->
     <string name="ResetRecoveryKeyBottomSheet__reset_your_recovery_key">Állítsd helyre a helyreállítási kulcsod</string>

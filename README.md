@@ -5,18 +5,18 @@
 > 💬 « J'ai créé **Picchat** pour converser avec mes proches, simplement et en toute sécurité. »
 
 - 📱 Package : `im.picchat.app` (**100 % autonome** — cohabite avec n'importe quelle autre messagerie)
-- 🎨 Design : palette unique **turquoise océan + corail** — boutons, bulles, écrans clairs et sombres entièrement recolorés
+- 🎨 Design : palette unique **violet aurore + ambre doré** — boutons, bulles, écrans clairs et sombres entièrement recolorés
 - ⚡ Icône exclusive : bulle blanche + éclair corail sur fond turquoise nuit
-- 🛠 Version : 1.0 — basée sur le moteur de messagerie le plus sûr au monde (chiffrement de bout en bout)
+- 🛠 Version : 1.1 — basée sur le moteur de messagerie le plus sûr au monde (chiffrement de bout en bout)
 
 ---
 
 ## ✨ Ce qui rend Picchat différent
 
 1. **Identité propre** : nom, package, icônes et couleurs — rien à voir avec l'original
-2. **Palette « Océan de minuit »** : turquoise éclatant `#12B3A8` + éclair corail `#FF6B57` sur fonds nuit profond
+2. **Palette « Aurore Violette »** : violet aurore `#6D28D9` + éclair ambre `#FFB300` sur fonds nuit profond
 3. **Nouvelles icônes** dans toutes les densités (legacy + adaptatives Android 12+)
-4. **Page créateur intégrée** : Réglages → Aide → coordonnées directes WhatsApp / Gmail
+4. **Page créateur intégrée** : Réglages → Aide → coordonnées directes WhatsApp (wa.me/2250546841168) / Gmail (voldigoanos295@gmail.com)
 5. **Chiffrement de bout en bout** : tes messages, appels et fichiers ne sont lisibles que par toi et ton correspondant
 6. **Autonome** : installation sans toucher à aucune autre application
 
@@ -74,3 +74,15 @@ Les fichiers clés pour faire évoluer l'app :
 ## 📄 Note de droits
 
 Picchat est un projet personnel réalisé à des fins privées et familiales, basé sur le code open source de Signal (AGPL v3). Les marques et contenus originaux restent la propriété de leurs auteurs. **Ne pas redistribuer publiquement** sous le nom « Signal » ni sous une identité prêtant à confusion — c'est l'édition Christus, unique et personnelle. 😎
+
+
+---
+
+## 🆕 Nouveautés v1.1
+
+- 🎨 **Identité visuelle « Aurore Violette »** : violet aurore `#6D28D9` + ambre doré `#FFB300`, fonds nuit violette, formes ultra-arrondies
+- 🔘 **Bouton principal centré** en bas de l'écran (et non plus en bas à droite)
+- 🔗 **Liens d'invitation Picchat** : `https://picchat.group/#…` (les anciens liens signal.group restent acceptés)
+- 🌐 **Page d'invitation officielle** : https://kouassi-christ.github.io/Picchat/ (déployée via GitHub Pages)
+- 🧹 **Dé-branding complet** : aucun « Signal » visible, support redirigé vers le créateur
+- ℹ️ Version affichée : **1.1**

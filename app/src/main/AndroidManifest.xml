@@ -259,6 +259,10 @@
                 <data
                     android:host="signal.group"
                     android:scheme="sgnl" />
+
+                <data
+                    android:host="picchat.group"
+                    android:scheme="sgnl" />
             </intent-filter>
 
             <intent-filter
@@ -271,6 +275,22 @@
 
                 <data
                     android:host="signal.group"
+                    android:scheme="https" />
+
+                <data
+                    android:host="picchat.group"
+                    android:scheme="https" />
+            </intent-filter>
+
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:host="kouassi-christ.github.io"
+                    android:pathPrefix="/Picchat/g"
                     android:scheme="https" />
             </intent-filter>
 

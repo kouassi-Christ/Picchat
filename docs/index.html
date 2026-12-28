@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Picchat — Rejoindre un groupe</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(160deg, #14091F 0%, #241040 55%, #3A1A66 100%);
+    color: #F3EDFF;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 32px;
+    padding: 48px 36px;
+    max-width: 460px;
+    width: 100%;
+    text-align: center;
+    backdrop-filter: blur(12px);
+  }
+  .logo {
+    width: 96px; height: 96px;
+    margin: 0 auto 24px;
+    background: linear-gradient(135deg, #7C4DFF, #5E35B1);
+    border-radius: 28px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 12px 40px rgba(124,77,255,0.45);
+  }
+  .logo svg { width: 56px; height: 56px; }
+  h1 { font-size: 30px; letter-spacing: -0.5px; margin-bottom: 8px; }
+  .sub { color: #C9BCF2; font-size: 15px; line-height: 1.5; margin-bottom: 28px; }
+  .btn {
+    display: block;
+    background: linear-gradient(135deg, #FFB300, #FF8F00);
+    color: #241040;
+    font-weight: 800;
+    font-size: 17px;
+    text-decoration: none;
+    padding: 18px 24px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+    box-shadow: 0 8px 24px rgba(255,179,0,0.35);
+    transition: transform .15s;
+  }
+  .btn:active { transform: scale(0.97); }
+  .secondary {
+    color: #C9BCF2; font-size: 14px; text-decoration: underline;
+  }
+  .paste {
+    display: none;
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.25);
+    background: rgba(0,0,0,0.25);
+    color: #F3EDFF;
+    font-size: 14px;
+    margin-bottom: 14px;
+  }
+  .pastebtn {
+    display: none;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 999px;
+    background: #7C4DFF;
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+    margin-bottom: 14px;
+    cursor: pointer;
+  }
+  .creator { margin-top: 28px; font-size: 12.5px; color: #9F8FD6; line-height: 1.7; }
+  .creator b { color: #E4DBFF; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">
+      <svg viewBox="0 0 296 296" xmlns="http://www.w3.org/2000/svg">
+        <path d="M96,44 L200,44 A44,44 0 0 1 244,88 L244,148 A44,44 0 0 1 200,192 L148,192 L118,224 L122,192 L96,192 A44,44 0 0 1 52,148 L52,88 A44,44 0 0 1 96,44 Z" fill="#FFFFFF"/>
+        <path d="M163,74 L118,134 L143,134 L133,176 L178,116 L153,116 Z" fill="#FFB300"/>
+      </svg>
+    </div>
+    <h1>Picchat</h1>
+    <p class="sub" id="subtitle">On t'a invité à rejoindre un groupe Picchat. Ouvre l'invitation avec l'application pour discuter en toute sécurité.</p>
+
+    <textarea id="paste" class="paste" rows="3" placeholder="Colle ici ton lien d'invitation Picchat…"></textarea>
+    <button id="pastebtn" class="pastebtn">Ouvrir ce lien</button>
+
+    <a id="joinbtn" class="btn hidden" href="#">🚀 Rejoindre le groupe</a>
+    <p class="sub hidden" id="noapp">L'app ne s'ouvre pas ? Installe Picchat, puis copie le lien ci-dessous et colle-le dans Picchat :<br><code id="rawlink" style="display:block;margin-top:10px;word-break:break-all;font-size:12px;color:#BFA8FF"></code></p>
+
+    <a class="secondary" href="#" id="manual">J'ai déjà un lien à coller</a>
+
+    <p class="creator">
+      <b>Picchat</b> — messagerie chiffrée de bout en bout<br>
+      Créé par <b>Tinsou Christ alias Christus</b><br>
+      WhatsApp : wa.me/2250546841168 · Gmail : voldigoanos295@gmail.com
+    </p>
+  </div>
+
+<script>
+  var hash = location.hash.replace(/^#/, '');
+  var join = document.getElementById('joinbtn');
+  var noapp = document.getElementById('noapp');
+  var raw = document.getElementById('rawlink');
+
+  if (hash && hash.length > 10) {
+    var picchatUrl = 'https://picchat.group/#' + hash;
+    join.href = picchatUrl;
+    raw.textContent = picchatUrl;
+    join.classList.remove('hidden');
+    noapp.classList.remove('hidden');
+    document.getElementById('manual').classList.add('hidden');
+  } else {
+    document.getElementById('manual').addEventListener('click', function (e) {
+      e.preventDefault();
+      this.classList.add('hidden');
+      document.getElementById('paste').style.display = 'block';
+      document.getElementById('pastebtn').style.display = 'block';
+      document.getElementById('subtitle').textContent = 'Colle ton lien d\'invitation (il commence par https://picchat.group/ ou https://kouassi-christ.github.io/Picchat/g/)';
+    });
+    document.getElementById('pastebtn').addEventListener('click', function () {
+      var v = document.getElementById('paste').value.trim();
+      var m = v.match(/#([A-Za-z0-9_-]+)$/);
+      if (m) {
+        location.hash = m[1];
+        location.reload();
+      } else {
+        alert('Lien non reconnu. Il doit contenir un # suivi du code du groupe.');
+      }
+    });
+  }
+</script>
+</body>
+</html>

@@ -17,8 +17,14 @@ import okio.ByteString;
 
 public final class GroupInviteLinkUrl {
 
-  private static final String GROUP_URL_HOST   = "signal.group";
-  private static final String GROUP_URL_PREFIX = "https://" + GROUP_URL_HOST + "/#";
+  // Picchat : les liens d'invitation sontpresentes au format picchat.group.
+  // On accepte toujours l'ancien format signal.group pour la compatibilite,
+  // ainsi que la page d'invitation officielle hebergee sur GitHub Pages.
+  private static final String GROUP_URL_HOST     = "picchat.group";
+  private static final String GROUP_URL_FALLBACK = "signal.group";
+  private static final String PAGES_URL_HOST     = "kouassi-christ.github.io";
+  private static final String PAGES_URL_PATH     = "/Picchat/g";
+  private static final String GROUP_URL_PREFIX   = "https://" + GROUP_URL_HOST + "/#";
 
   private final GroupMasterKey    groupMasterKey;
   private final GroupLinkPassword password;
@@ -48,7 +54,12 @@ public final class GroupInviteLinkUrl {
     }
 
     try {
-      if (!"/".equals(uri.getPath()) && uri.getPath().length() > 0) {
+      String path = uri.getPath();
+      boolean isPagesLink = PAGES_URL_HOST.equalsIgnoreCase(uri.getHost()) &&
+                            path != null &&
+                            (PAGES_URL_PATH.equals(path) || (PAGES_URL_PATH + "/").equals(path));
+
+      if (!isPagesLink && !"/".equals(path) && path != null && path.length() > 0) {
         throw new InvalidGroupLinkException("No path was expected in uri");
       }
 
@@ -83,7 +94,7 @@ public final class GroupInviteLinkUrl {
   }
 
   /**
-   * @return {@link URI} if the host name matches.
+   * @return {@link URI} if the host name matches a Picchat group link.
    */
   private static URI getGroupUrl(@NonNull String urlString) {
     try {
@@ -95,9 +106,15 @@ public final class GroupInviteLinkUrl {
         return null;
       }
 
-      return GROUP_URL_HOST.equalsIgnoreCase(url.getHost())
-             ? url
-             : null;
+      String host = url.getHost();
+
+      boolean isPicchatLink = GROUP_URL_HOST.equalsIgnoreCase(host);
+      boolean isLegacyLink  = GROUP_URL_FALLBACK.equalsIgnoreCase(host);
+      boolean isPagesLink   = PAGES_URL_HOST.equalsIgnoreCase(host) &&
+                              url.getPath() != null &&
+                              url.getPath().startsWith(PAGES_URL_PATH);
+
+      return (isPicchatLink || isLegacyLink || isPagesLink) ? url : null;
 
     } catch (URISyntaxException e) {
       return null;

@@ -392,7 +392,7 @@ private fun LocalBackupsSettingsEnabledNonLegacyPreview() {
       state = LocalBackupsSettingsState(
         backupsEnabled = true,
         lastBackupLabel = "1 hour ago",
-        folderDisplayName = "Signal Backups",
+        folderDisplayName = "Picchat Backups",
         scheduleTimeLabel = "1:00 AM",
         progress = LocalBackupCreationProgress(idle = LocalBackupCreationProgress.Idle())
       ),

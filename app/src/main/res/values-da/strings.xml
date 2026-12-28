@@ -4168,11 +4168,11 @@
     <!-- reminder_header -->
     <string name="reminder_header_service_outage_text">Picchat har tekniske problemer. Vi arbejder hårdt på at genoprette servicen så hurtigt som muligt!</string>
     <!-- Body text of a banner that will show at the top of the chat list when we temporarily cannot process the user\'s contacts -->
-    <string name="reminder_cds_warning_body">Signals private kontaktopdagelse kan midlertidigt ikke behandle telefonens kontakter.</string>
+    <string name="reminder_cds_warning_body">Picchats private kontaktopdagelse kan midlertidigt ikke behandle telefonens kontakter.</string>
     <!-- Label for a button in a banner to learn more about why we temporarily can\'t process the user\'s contacts -->
     <string name="reminder_cds_warning_learn_more">Lær mere</string>
     <!-- Body text of a banner that will show at the top of the chat list when the user has so many contacts that we cannot ever process them -->
-    <string name="reminder_cds_permanent_error_body">Signals private kontaktopdagelse kan ikke behandle telefonens kontakter.</string>
+    <string name="reminder_cds_permanent_error_body">Picchats private kontaktopdagelse kan ikke behandle telefonens kontakter.</string>
     <!-- Label for a button in a banner to learn more about why we cannot process the user\'s contacts -->
     <string name="reminder_cds_permanent_error_learn_more">Lær mere</string>
 
@@ -6998,7 +6998,7 @@
     <!-- Title of Megaphone B: upsell to enable backups when user has many messages -->
     <string name="BackupMessagesUpsell__title">Mist aldrig en besked</string>
     <!-- Body of Megaphone B: upsell to enable backups when user has many messages -->
-    <string name="BackupMessagesUpsell__body">Slå Signals \"Sikre sikkerhedskopier\" til for at bevare dine beskeder og medier.</string>
+    <string name="BackupMessagesUpsell__body">Slå Picchats \"Sikre sikkerhedskopier\" til for at bevare dine beskeder og medier.</string>
     <!-- Primary button of Megaphone B -->
     <string name="BackupMessagesUpsell__turn_on">Aktiver</string>
     <!-- Secondary button of Megaphone B -->
@@ -7050,7 +7050,7 @@
     <!-- Body of the backup setup complete bottom sheet -->
     <string name="BackupSetupCompleteBottomSheet__body">Dette kan tage lidt tid. Du kan bruge Picchat normalt, mens du sikkerhedskopierer.</string>
     <!-- Label for the optimize storage toggle -->
-    <string name="BackupSetupCompleteBottomSheet__optimize_storage">Optimer Signals lagerplads</string>
+    <string name="BackupSetupCompleteBottomSheet__optimize_storage">Optimer Picchats lagerplads</string>
     <!-- Subtitle for the optimize storage toggle -->
     <string name="BackupSetupCompleteBottomSheet__optimize_subtitle">Ældre medier vil blive fjernet, men kan downloades fra din sikkerhedskopi når som helst.</string>
     <!-- Primary button on the setup complete bottom sheet -->
@@ -7068,7 +7068,7 @@
     <!-- Text describing how to restore a backup displayed on the on-device backups screen -->
     <string name="OnDeviceBackupsScreen__to_restore_a_backup">"For at gendanne en sikkerhedskopi skal du installere Picchat igen. Åbn appen, og tryk på \"Gendan sikkerhedskopi\". Vælg derefter sikkerhedskopimappen."</string>
     <!-- Body of a dialog shown when turning on on-device backups while "Optimize Picchat storage" is enabled, warning that optimized media won\'t be included -->
-    <string name="OnDeviceBackupsScreen__you_have_optimize_signal_storage_on">Funktionen \"Optimer Signals lagerplads\" er slået til. Hvis du vil inkludere alle medier i sikkerhedskopien på denne enhed, skal du slå indstillingen fra.</string>
+    <string name="OnDeviceBackupsScreen__you_have_optimize_signal_storage_on">Funktionen \"Optimer Picchats lagerplads\" er slået til. Hvis du vil inkludere alle medier i sikkerhedskopien på denne enhed, skal du slå indstillingen fra.</string>
     <!-- Dialog action that takes the user to the "Optimize Picchat storage" setting -->
     <string name="OnDeviceBackupsScreen__view_setting">Vis indstilling</string>
     <!-- Dialog action to proceed with turning on on-device backups without turning off "Optimize Picchat storage" -->
@@ -7516,9 +7516,9 @@
     <!-- Subtitle for row for canceled backup -->
     <string name="BackupsSettingsFragment__subscription_canceled">Abonnement annulleret</string>
     <!-- Subtitle for row for no backup ever created -->
-    <string name="BackupsSettingsFragment_automatic_backups_with_signals">Automatiske sikkerhedskopier med Signals sikre E2E-krypterede lagertjeneste.</string>
+    <string name="BackupsSettingsFragment_automatic_backups_with_signals">Automatiske sikkerhedskopier med Picchats sikre E2E-krypterede lagertjeneste.</string>
     <!-- Subtitle shown on a linked device when backups are off, directing the user to set them up on their phone -->
-    <string name="BackupsSettingsFragment__automatic_backups_get_started_on_your_phone">Automatiske sikkerhedskopier med Signals sikre E2E-krypterede lagertjeneste. Kom i gang på din telefon.</string>
+    <string name="BackupsSettingsFragment__automatic_backups_get_started_on_your_phone">Automatiske sikkerhedskopier med Picchats sikre E2E-krypterede lagertjeneste. Kom i gang på din telefon.</string>
     <!-- Subtitle for row for backups that are active but subscription not found -->
     <string name="BackupsSettingsFragment_subscription_not_found_on_this_device">"Der blev ikke fundet noget abonnement på denne enhed."</string>
     <!-- Action button label to set up backups -->
@@ -7639,7 +7639,7 @@
     <!-- Button label to re-enable backups (launches into checkout flow) -->
     <string name="RemoteBackupsSettingsFragment__reenable_backups">Slå sikkerhedskopiering til igen</string>
     <!-- Notice displayed when backups have been disabled and deleted -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off">Sikkerhedskopiering er slået fra, og dine data er blevet slettet fra Signals sikre lagringstjeneste.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off">Sikkerhedskopiering er slået fra, og dine data er blevet slettet fra Picchats sikre lagringstjeneste.</string>
     <!-- Dialog title for dialog which alerts user their optimized media will be downloaded -->
     <string name="RemoteBackupsSettingsFragment__downloading_your_backup">Downloader din sikkerhedskopi</string>
     <!-- Dialog message for dialog which alerts user their optimized media will be downloaded -->
@@ -7704,17 +7704,17 @@
     <!-- Button label to see more details about redemption error -->
     <string name="RemoteBackupsSettingsFragment__details">Detaljer</string>
     <!-- Text displayed when there was an error deleting backup -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_but_there_was_an_error">Sikkerhedskopiering er slået fra, men der opstod en fejl under sletning af dine data fra Signals sikre lagringstjeneste.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_but_there_was_an_error">Sikkerhedskopiering er slået fra, men der opstod en fejl under sletning af dine data fra Picchats sikre lagringstjeneste.</string>
     <!-- Text displayed as the title in a card when backup fails to delete -->
     <string name="RemoteBackupsSettingsFragment__failed_to_delete_backup">Kunne ikke slette din sikkerhedskopiering</string>
     <!-- Text displayed as the body in a card when backup fails to delete -->
     <string name="RemoteBackupsSettingsFragment__an_error_occurred_please_contact_support">Der opstod en fejl. Kontakt support.</string>
     <!-- Text displayed while we are processing a backup delete but are or need to download optimized media -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_your_data_will_be">Sikkerhedskopier er blevet slået fra. Dine data downloades til din enhed og slettes derefter fra Signals sikre lagringstjeneste.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_your_data_will_be">Sikkerhedskopier er blevet slået fra. Dine data downloades til din enhed og slettes derefter fra Picchats sikre lagringstjeneste.</string>
     <!-- Text displayed while we are processing a backup delete -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_and_your_data">Sikkerhedskopiering er slået fra, og dine data er blevet slettet fra Signals sikre lagringstjeneste.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_and_your_data">Sikkerhedskopiering er slået fra, og dine data er blevet slettet fra Picchats sikre lagringstjeneste.</string>
     <!-- Text displayed after we have deleted a user\'s backup -->
-    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_and_your_data_has_been_deleted">Sikkerhedskopiering er slået fra, og dine data er blevet slettet fra Signals sikre lagringstjeneste.</string>
+    <string name="RemoteBackupsSettingsFragment__backups_have_been_turned_off_and_your_data_has_been_deleted">Sikkerhedskopiering er slået fra, og dine data er blevet slettet fra Picchats sikre lagringstjeneste.</string>
     <!-- Text displayed when user is out of storage space. Placeholder is storage limit in human readable form (ex. 1GB) -->
     <string name="RemoteBackupsSettingsFragment__youve_reached_the_s_storage_limit">Du har opbrugt de %1$s lagerplads, der er inkluderet i dit sikkerhedskopieringsabonnement. Frigør plads for at sikkerhedskopiere nye chats og medier.</string>
     <!-- Button label to open storage management screen -->
@@ -7799,7 +7799,7 @@
 
     <!-- MessageBackupsEducationScreen -->
     <!-- Screen subtitle underneath large headline title -->
-    <string name="MessageBackupsEducationScreen__backup_your_messages_and_media">Opret en sikkerhedskopi af dine beskeder og medier, og brug Signals sikre E2E-krypterede lagringstjeneste. Mist aldrig en besked, når du får en ny telefon eller geninstallerer Picchat.</string>
+    <string name="MessageBackupsEducationScreen__backup_your_messages_and_media">Opret en sikkerhedskopi af dine beskeder og medier, og brug Picchats sikre E2E-krypterede lagringstjeneste. Mist aldrig en besked, når du får en ny telefon eller geninstallerer Picchat.</string>
     <!-- Backups feature label for e2e encryption -->
     <string name="MessageBackupsEducationScreen__end_to_end_encrypted">E2E-krypteret</string>
     <!-- Backups feature label for informing the user that this feature is completely optional -->
@@ -8016,7 +8016,7 @@
     <!-- Email subject when contacting support on a create backup failure -->
     <string name="BackupAlertBottomSheet_network_failure_support_email">Netværksfejl under gendannelse af Picchat Android-sikkerhedskopi</string>
     <!-- Email filter when contacting support on a create backup failure -->
-  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android SignalBackups Export Failed</string> -->
+  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android PicchatBackups Export Failed</string> -->
 
     <!-- Title of dialog asking to submit debuglogs -->
     <string name="ContactSupportDialog_submit_debug_log">Vil du indsende fejlsøgningslog?</string>

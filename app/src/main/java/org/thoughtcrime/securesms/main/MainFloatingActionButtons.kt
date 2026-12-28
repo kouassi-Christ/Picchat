@@ -233,10 +233,10 @@ private fun MainFloatingActionButton(
 ) {
   FilledTonalIconButton(
     onClick = onClick,
-    shape = RoundedCornerShape(18.dp),
+    shape = RoundedCornerShape(24.dp),
     modifier = modifier
-      .size(ACTION_BUTTON_SIZE)
-      .shadow(shadowElevation, RoundedCornerShape(18.dp)),
+      .size(ACTION_BUTTON_SIZE + 8.dp)
+      .shadow(shadowElevation, RoundedCornerShape(24.dp)),
     enabled = true,
     colors = colors
   ) {

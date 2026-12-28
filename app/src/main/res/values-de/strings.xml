@@ -7516,9 +7516,9 @@
     <!-- Subtitle for row for canceled backup -->
     <string name="BackupsSettingsFragment__subscription_canceled">Abo gekündigt</string>
     <!-- Subtitle for row for no backup ever created -->
-    <string name="BackupsSettingsFragment_automatic_backups_with_signals">Automatische Backups mit Signals sicherem Ende-zu-Ende-verschlüsselten Speicherservice.</string>
+    <string name="BackupsSettingsFragment_automatic_backups_with_signals">Automatische Backups mit Picchats sicherem Ende-zu-Ende-verschlüsselten Speicherservice.</string>
     <!-- Subtitle shown on a linked device when backups are off, directing the user to set them up on their phone -->
-    <string name="BackupsSettingsFragment__automatic_backups_get_started_on_your_phone">Automatische Backups mit Signals sicherem Ende-zu-Ende-verschlüsselten Speicherservice. Leg einfach auf deinem Smartphone los.</string>
+    <string name="BackupsSettingsFragment__automatic_backups_get_started_on_your_phone">Automatische Backups mit Picchats sicherem Ende-zu-Ende-verschlüsselten Speicherservice. Leg einfach auf deinem Smartphone los.</string>
     <!-- Subtitle for row for backups that are active but subscription not found -->
     <string name="BackupsSettingsFragment_subscription_not_found_on_this_device">"Kein Abo auf diesem Gerät gefunden."</string>
     <!-- Action button label to set up backups -->
@@ -8016,7 +8016,7 @@
     <!-- Email subject when contacting support on a create backup failure -->
     <string name="BackupAlertBottomSheet_network_failure_support_email">Picchat Android Backup-Export: Netzwerk-Problem</string>
     <!-- Email filter when contacting support on a create backup failure -->
-  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android SignalBackups Export Failed</string> -->
+  <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android PicchatBackups Export Failed</string> -->
 
     <!-- Title of dialog asking to submit debuglogs -->
     <string name="ContactSupportDialog_submit_debug_log">Diagnoseprotokoll übermitteln?</string>

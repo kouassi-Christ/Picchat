@@ -38,7 +38,7 @@ class PasskeySetupRepository(
     private val TAG = Log.tag(PasskeySetupRepository::class)
 
     /** What the passkey provider files the credential under, which is the same for everyone using this app. */
-    private const val RELYING_PARTY_NAME = "Signal"
+    private const val RELYING_PARTY_NAME = "Picchat"
   }
 
   /** How many two-factor methods of every kind the account is allowed at once, which passkeys share with authenticator apps. */
