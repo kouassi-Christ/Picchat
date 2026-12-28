@@ -115,7 +115,7 @@ fun HelpSettingsScreen(
             } catch (_: Exception) {
             }
           },
-          modifier = Modifier.testTag(ROW_CREATOR)
+          modifier = Modifier.testTag(HelpSettingsTestTags.ROW_CREATOR)
         )
       }
 
@@ -129,7 +129,7 @@ fun HelpSettingsScreen(
             } catch (_: Exception) {
             }
           },
-          modifier = Modifier.testTag(ROW_CREATOR_MAIL)
+          modifier = Modifier.testTag(HelpSettingsTestTags.ROW_CREATOR_MAIL)
         )
       }
 
